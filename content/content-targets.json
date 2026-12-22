@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "authority": "Owner override of 2026-12-21 (see docs/STAGED_CONTENT_PLAN.md). It replaces the fixed 200-per-game counts of docs/spec for the current development sequence; the original handoff documents are unchanged.",
+  "batchSize": 20,
+  "batchQuota": { "easy": 6, "medium": 9, "hard": 5 },
+  "eventualTotals": {
+    "cosmic_mystery": 100,
+    "name_that_space": 100,
+    "fact_or_fiction": 100,
+    "space_trivia": 100,
+    "starspell": 100
+  },
+  "packs": {
+    "initial-v1": {
+      "purpose": "Engineering content for backend and frontend development: 180 real, reviewed challenges.",
+      "batches": {
+        "cosmic_mystery": [1, 2, 3, 4, 5],
+        "name_that_space": [1],
+        "fact_or_fiction": [1],
+        "space_trivia": [1],
+        "starspell": [1]
+      }
+    }
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "lastChecked": "2026-12-21T15:44:18.101Z",
+  "targetsFile": "content/content-targets.json",
+  "readiness": {
+    "engineering": {
+      "pack": "initial-v1",
+      "ready": true,
+      "records": 180,
+      "rule": "Every game file in the pack assembled from passed batches, validated against its declared counts, media and dictionary gates passed, manifest reviewed."
+    },
+    "fullBank": {
+      "ready": false,
+      "records": 180,
+      "target": 500,
+      "rule": "Every game reaches its eventual target in content/content-targets.json."
+    }
+  },
+  "games": {
+    "cosmic_mystery": {
+      "status": "complete",
+      "eventualTotal": 100,
+      "eventualQuotas": {
+        "easy": 30,
+        "medium": 45,
+        "hard": 25
+      },
+      "passedRecords": 100,
+      "batches": [
+        {
+          "batch": 1,
+          "pack": "initial-v1",
+          "range": "cm-0001..cm-0020",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "f497cc3dde80f3772f1e7d6e55ed922c4880f6d58a9e22228a05141107cb960f",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-21T15:01:09.738Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 2,
+          "pack": "initial-v1",
+          "range": "cm-0021..cm-0040",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "f1540a812a879dac2e118b7c76742c4fe64a2eabaaaf590d5531e2b91e9c9c44",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-21T15:01:11.195Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 3,
+          "pack": "initial-v1",
+          "range": "cm-0041..cm-0060",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "a8e5488b07e92c657206f371ed5fd3efab589db76a028e731c363007da8e0963",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-21T15:01:12.603Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 4,
+          "pack": "initial-v1",
+          "range": "cm-0061..cm-0080",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "4f43e77a88504f172b72ce3a313f6a9013482fc13f3a66a27c22276bb27b96dd",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-21T15:01:13.971Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 5,
+          "pack": "initial-v1",
+          "range": "cm-0081..cm-0100",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "59e54b98191ff6bc36d287ee3e5b6f5387df72a61995dd7ca65f51c658733b83",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-21T15:01:15.466Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        }
+      ],
+      "remainingIds": [],
+      "packFiles": {
+        "initial-v1": {
+          "file": "content/packs/initial-v1/cosmic-mystery.json",
+          "count": 100,
+          "quotas": {
+            "easy": 30,
+            "medium": 45,
+            "hard": 25
+          },
+          "sha256": "a846d237938398ac04acffbd0b291d4e008a7133f85763a79e01c80090e8f7c7",
+          "validatedAt": "2026-12-21T15:21:12.508Z"
+        }
+      },
+      "notes": [
+        "2026-12-21: Generation paused after batch 5 (cm-0001..cm-0100) at the owner's request (\"stop after 100 questions\"). Batches 6-10 (cm-0101..cm-0200) remain; the game is not assembled and not marked complete.",
+        "Plan change: Heat death and Big Crunch swapped slots (cm-0078 is now Big Crunch, cm-0117 Heat death) because no retrieved source named heat death at the time of batch 4. Recorded in the cm-0078 record notes.",
+        "2026-12-21: Owner override (docs/STAGED_CONTENT_PLAN.md): the eventual target is now 100 per game, so Cosmic Mystery is complete at cm-0001..cm-0100. Topic-plan slots cm-0101..cm-0200 (including Heat death at cm-0117) are unused reserve ideas, not commitments."
+      ]
+    },
+    "name_that_space": {
+      "status": "in_progress",
+      "eventualTotal": 100,
+      "eventualQuotas": {
+        "easy": 30,
+        "medium": 45,
+        "hard": 25
+      },
+      "passedRecords": 20,
+      "batches": [
+        {
+          "batch": 1,
+          "pack": "initial-v1",
+          "range": "nts-0001..nts-0020",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "fad4937b98ecc865b4ad0e193a514891b2014cab138bd9158754317c080f3871",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-21T15:22:06.933Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        }
+      ],
+      "remainingIds": [
+        "nts-0021..nts-0100"
+      ],
+      "packFiles": {
+        "initial-v1": {
+          "file": "content/packs/initial-v1/name-that-space.json",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "fad4937b98ecc865b4ad0e193a514891b2014cab138bd9158754317c080f3871",
+          "validatedAt": "2026-12-21T15:21:51.565Z"
+        }
+      },
+      "notes": [
+        "2026-12-21: Batch 1 (nts-0001..nts-0020) drafted, reviewed, validated, assembled into initial-v1 with 20 processed images (media PASS). Image candidates and rights records are in content/drafts/initial-v1/name-that-space/work/image-research.json. Next: batch 2 (nts-0021..nts-0040) in an extension pack; do not reuse the 20 subjects."
+      ]
+    },
+    "fact_or_fiction": {
+      "status": "in_progress",
+      "eventualTotal": 100,
+      "eventualQuotas": {
+        "easy": 30,
+        "medium": 45,
+        "hard": 25
+      },
+      "passedRecords": 20,
+      "batches": [
+        {
+          "batch": 1,
+          "pack": "initial-v1",
+          "range": "fof-0001..fof-0020",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "76082282056805f04ededc34dd7c3dad90bdfc8d30b8d9a986ea33abae61b0c9",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-21T15:27:52.087Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        }
+      ],
+      "remainingIds": [
+        "fof-0021..fof-0100"
+      ],
+      "packFiles": {
+        "initial-v1": {
+          "file": "content/packs/initial-v1/fact-or-fiction.json",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "76082282056805f04ededc34dd7c3dad90bdfc8d30b8d9a986ea33abae61b0c9",
+          "validatedAt": "2026-12-21T15:27:53.349Z"
+        }
+      },
+      "notes": [
+        "2026-12-21: Batch 1 (fof-0001..fof-0020) drafted, reviewed, validated, assembled into initial-v1 (10 true / 10 false). Next: batch 2 uses the even-batch pattern (Easy 3T/3F, Medium 4T/5F, Hard 3T/2F)."
+      ]
+    },
+    "space_trivia": {
+      "status": "in_progress",
+      "eventualTotal": 100,
+      "eventualQuotas": {
+        "easy": 30,
+        "medium": 45,
+        "hard": 25
+      },
+      "passedRecords": 20,
+      "batches": [
+        {
+          "batch": 1,
+          "pack": "initial-v1",
+          "range": "et-0001..et-0020",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "a4d61aefcdae8e572c9b3fbeb9da411e9aa2311024108bce6cdeaab102a3a469",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-21T15:34:59.399Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        }
+      ],
+      "remainingIds": [
+        "et-0021..et-0100"
+      ],
+      "packFiles": {
+        "initial-v1": {
+          "file": "content/packs/initial-v1/space-trivia.json",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "a4d61aefcdae8e572c9b3fbeb9da411e9aa2311024108bce6cdeaab102a3a469",
+          "validatedAt": "2026-12-21T15:35:00.413Z"
+        }
+      },
+      "notes": [
+        "2026-12-21: Batch 1 (et-0001..et-0020) drafted, reviewed, validated, assembled into initial-v1. Calculation: et-0007 (Medium). Next: batch 2 needs one Medium calculation and 5 correct answers per position."
+      ]
+    },
+    "starspell": {
+      "status": "in_progress",
+      "eventualTotal": 100,
+      "eventualQuotas": {
+        "easy": 30,
+        "medium": 45,
+        "hard": 25
+      },
+      "passedRecords": 20,
+      "batches": [
+        {
+          "batch": 1,
+          "pack": "initial-v1",
+          "range": "ss-0001..ss-0020",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "b3b3257ff3fbba9d8d614b96f5632d1abd32997a767488e51c93f2223a92246f",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-21T15:41:01.925Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        }
+      ],
+      "remainingIds": [
+        "ss-0021..ss-0100"
+      ],
+      "packFiles": {
+        "initial-v1": {
+          "file": "content/packs/initial-v1/starspell.json",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "b3b3257ff3fbba9d8d614b96f5632d1abd32997a767488e51c93f2223a92246f",
+          "validatedAt": "2026-12-21T15:41:44.720Z"
+        }
+      },
+      "notes": [
+        "2026-12-21: Batch 1 (ss-0001..ss-0020) drafted, reviewed, validated, assembled into initial-v1. Dictionary guesses-v1 built from SCOWL 2020.12.07 plus content/wordlists/science-extras.txt and frozen (content/wordlists/guesses-v1.lock.json). Future targets must already be in guesses-v1."
+      ]
+    }
+  }
+}

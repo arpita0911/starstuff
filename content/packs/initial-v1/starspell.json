@@ -1,0 +1,702 @@
+[
+  {
+    "id": "ss-0001",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Moon",
+    "explanation": "Earth's Moon is the only world beyond Earth that people have visited. Its surface gravity is only one-sixth of Earth's, which is why astronauts seemed to bounce as they walked.",
+    "fact": "Apollo astronauts brought back 382 kilograms (842 pounds) of lunar rock and soil, which scientists are still studying.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: one of the most familiar space words, four letters.",
+      "sources": [
+        {
+          "title": "Moon Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth's Moon: Facts",
+          "supportedClaims": [
+            "The Moon is the only celestial body beyond Earth visited by humans; its surface gravity is one-sixth of Earth's; Apollo astronauts brought back 382 kg of lunar rocks and soil."
+          ]
+        }
+      ],
+      "notes": "All claims from NASA Moon facts. Fact differs from cm-0024 (drift), fof-0014 (far side) and et-0006 (hammer and feather)."
+    },
+    "gameId": "starspell",
+    "word": "moon",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0002",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "stellar_physics",
+    "answerLabel": "Star",
+    "explanation": "A star is a giant ball of hot gas that shines because of nuclear fusion in its core. Fusion releases energy that heats the star and stops it from collapsing under its own gravity.",
+    "fact": "Stars are born in cold molecular clouds that can hold up to 10 million times the Sun's mass and span hundreds of light-years.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the most basic astronomy word, four letters.",
+      "sources": [
+        {
+          "title": "Stars - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/",
+          "accessedOn": "2026-12-21",
+          "section": "Stars: Birth and Life",
+          "supportedClaims": [
+            "Nuclear fusion releases energy that heats a star and prevents it from collapsing; stars form in molecular clouds of 1,000 to 10 million solar masses spanning up to hundreds of light-years."
+          ]
+        }
+      ],
+      "notes": "Fusion role and birth in molecular clouds from NASA Stars."
+    },
+    "gameId": "starspell",
+    "word": "star",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0003",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Mars",
+    "explanation": "Mars, the fourth planet from the Sun, is a cold desert world with seasons, polar ice caps, extinct volcanoes and canyons. Its weather can stir up dust that reshapes the landscape over time.",
+    "fact": "Winds on Mars can raise dust storms that cover much of the planet, and the dust can take months to settle.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a familiar planet name, four letters.",
+      "sources": [
+        {
+          "title": "Mars: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mars: Facts, Introduction and Atmosphere",
+          "supportedClaims": [
+            "Mars has seasons, polar ice caps, extinct volcanoes, canyons and weather; winds can create dust storms covering much of the planet, and the dust can take months to settle."
+          ]
+        }
+      ],
+      "notes": "Features and dust storms from NASA Mars facts. Fact differs from cm-0004 (Olympus Mons), nts-0003 (opposition photo), fof-0006/0011 (year, moons) and et-0003 (rust)."
+    },
+    "gameId": "starspell",
+    "word": "mars",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0004",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Comet",
+    "explanation": "Comets are cosmic snowballs of frozen gas, rock and dust. When one nears the Sun it heats up, releasing gas and dust that form a glowing head and a long tail.",
+    "fact": "There are likely billions of comets orbiting the Sun in the Kuiper Belt and the even more distant Oort Cloud.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a familiar sky object, five letters.",
+      "sources": [
+        {
+          "title": "Comets",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/comets/",
+          "accessedOn": "2026-12-21",
+          "section": "Comets: Overview",
+          "supportedClaims": [
+            "Comets are cosmic snowballs of frozen gases, rock and dust that heat up near the Sun and form a glowing head and tail; billions likely orbit the Sun in the Kuiper Belt and the Oort Cloud."
+          ]
+        }
+      ],
+      "notes": "All claims from NASA Comets. Fact differs from cm-0082 (head size) and fof-0010 (tail direction)."
+    },
+    "gameId": "starspell",
+    "word": "comet",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0005",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "gravity",
+    "answerLabel": "Orbit",
+    "explanation": "An orbit is the curved path one object follows around another under gravity. Planets travel on slightly stretched ellipses around the Sun, and their speed changes as their distance from it changes.",
+    "fact": "Kepler found that a line from the Sun to a planet sweeps out equal areas in equal times, so a planet moves fastest when it is closest to the Sun.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a familiar word in any space context, five letters.",
+      "sources": [
+        {
+          "title": "3.1 The Laws of Planetary Motion - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 3.1: The Laws of Planetary Motion",
+          "supportedClaims": [
+            "A planet's orbital speed varies so that a line between the Sun and the planet sweeps out equal areas in equal intervals of time; planetary orbits are ellipses."
+          ]
+        }
+      ],
+      "notes": "Ellipse shape and the equal-areas law from OpenStax 3.1. Faster-when-closer is a direct consequence of equal areas. Fact differs from cm-0085 (Mars ellipse)."
+    },
+    "gameId": "starspell",
+    "word": "orbit",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0006",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "exploration",
+    "answerLabel": "Rocket",
+    "explanation": "A rocket pushes hot exhaust gas out of its back, and by Newton's third law the exhaust pushes the rocket forward with an equal force. That is how rockets can travel through space.",
+    "fact": "A rocket does not need air to push against; it actually works best in a vacuum.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a familiar exploration word, six letters.",
+      "sources": [
+        {
+          "title": "3.2 Newton’s Great Synthesis - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/3-2-newtons-great-synthesis",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 3.2: Newton’s Great Synthesis",
+          "supportedClaims": [
+            "The force that discharges exhaust from the rear of a rocket is matched by a force pushing the rocket forward; exhaust need not push against air, and a rocket operates best in a vacuum."
+          ]
+        }
+      ],
+      "notes": "Third-law principle and best performance in a vacuum from OpenStax 3.2."
+    },
+    "gameId": "starspell",
+    "word": "rocket",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0007",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Venus",
+    "explanation": "Venus is the second planet from the Sun and Earth's closest planetary neighbor. It is similar to Earth in size, but its thick atmosphere, crushing pressure and acid clouds make it a hostile world.",
+    "fact": "After the Sun and the Moon, Venus is the third brightest object in our sky.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a familiar planet, but its five letters give fewer early hints.",
+      "sources": [
+        {
+          "title": "Venus: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/venus/venus-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Venus: Facts",
+          "supportedClaims": [
+            "Venus is the second planet from the Sun and Earth's closest planetary neighbor, similar in size and structure to Earth, with crushing pressure and corrosive acid clouds; it is the third brightest object in the sky after the Sun and Moon."
+          ]
+        }
+      ],
+      "notes": "All claims from NASA Venus facts. Fact differs from cm-0041 (243-day day)."
+    },
+    "gameId": "starspell",
+    "word": "venus",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0008",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Nova",
+    "explanation": "A nova happens in a pair of stars when gas from a companion piles up on a white dwarf and suddenly ignites. To early skywatchers it looked like a new star had appeared, which is how the event got its name.",
+    "fact": "A nova outburst can make a star system appear up to 100,000 times brighter than before.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a short word, but a less everyday term than moon or star.",
+      "sources": [
+        {
+          "title": "23.5 The Evolution of Binary Star Systems - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-5-the-evolution-of-binary-star-systems",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.5: The Evolution of Binary Star Systems",
+          "supportedClaims": [
+            "To observers before telescopes, a new star seemed to suddenly appear, and they called it a nova; every nova occurs in a binary star system."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: cataclysmic variable",
+          "supportedClaims": [
+            "Gas accumulating on a white dwarf can begin fusion, producing a nova outburst that increases the system's brightness by up to 100,000 times."
+          ]
+        }
+      ],
+      "notes": "Binary origin and the \"new star\" name from OpenStax 23.5; brightening up to 100,000 times from the NASA glossary. Fact differs from cm-0069 (repeat novae)."
+    },
+    "gameId": "starspell",
+    "word": "nova",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0009",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Galaxy",
+    "explanation": "A galaxy is a huge system of stars, planets, gas and dust held together by gravity. The largest hold trillions of stars and stretch more than a million light-years, while the smallest have just a few thousand stars.",
+    "fact": "Most galaxies are between 10 billion and 13.6 billion years old, and some are almost as old as the universe itself.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a familiar word with an unusual letter pattern (y ending, one vowel repeated).",
+      "sources": [
+        {
+          "title": "Galaxies - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxies: Galaxy Basics",
+          "supportedClaims": [
+            "Galaxies consist of stars, planets, gas and dust bound by gravity; the largest hold trillions of stars and exceed a million light-years, the smallest a few thousand stars; most are 10 to 13.6 billion years old."
+          ]
+        }
+      ],
+      "notes": "All claims from NASA Galaxies (Galaxy Basics)."
+    },
+    "gameId": "starspell",
+    "word": "galaxy",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0010",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Nebula",
+    "explanation": "A nebula is a cloud of gas and dust in space. Some are nurseries where new stars form, and others are glowing shells of gas blown off by dying stars, called planetary nebulae.",
+    "fact": "The Helix Nebula, a planetary nebula in the constellation Aquarius, lies about 650 light-years away.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a familiar astronomy word, six letters with three vowels.",
+      "sources": [
+        {
+          "title": "Stars - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/",
+          "accessedOn": "2026-12-21",
+          "section": "Stars: Birth and Death",
+          "supportedClaims": [
+            "Molecular clouds full of stellar clusters are stellar nurseries; a dying star's outer layers blow away to form a planetary nebula; the Helix nebula lies 650 light-years away in Aquarius."
+          ]
+        }
+      ],
+      "notes": "Stellar nurseries and planetary nebulae from NASA Stars. Fact differs from cm-0061 (Carina) and cm-0033 (core of a planetary nebula)."
+    },
+    "gameId": "starspell",
+    "word": "nebula",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0011",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "Corona",
+    "explanation": "The corona is the Sun's huge outer atmosphere, named after the Latin word for crown. Flares and giant eruptions called coronal mass ejections happen there, and it shows up as a pale glow during a total solar eclipse.",
+    "fact": "Strangely, the corona gets hotter the farther it is from the Sun's surface, reaching about 2 million °C, while the surface is only about 5,500 °C.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a known word with a specific solar meaning.",
+      "sources": [
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Our Sun: Facts, Structure and Atmosphere",
+          "supportedClaims": [
+            "Above the Sun's surface are the chromosphere and the huge corona (crown), where flares and coronal mass ejections occur; the corona gets hotter farther from the surface, reaching 2 million °C, while the photosphere is about 5,500 °C."
+          ]
+        },
+        {
+          "title": "4.7 Eclipses of the Sun and Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-7-eclipses-of-the-sun-and-moon",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.7: Eclipses of the Sun and Moon",
+          "supportedClaims": [
+            "When the Sun's disk is hidden in a total eclipse, the corona, the Sun's outer atmosphere, flashes into view; it is ordinarily too feeble to see."
+          ]
+        }
+      ],
+      "notes": "Corona (crown), flares and CMEs, temperatures from NASA Sun facts. Visibility during totality from OpenStax 4.7."
+    },
+    "gameId": "starspell",
+    "word": "corona",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0012",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "gravity",
+    "answerLabel": "Gravity",
+    "explanation": "Gravity is the attraction between everything that has mass. It holds the planets in orbit around the Sun and holds galaxies together, and Newton described it as a force between masses.",
+    "fact": "Einstein explained gravity in a different way: massive objects warp spacetime, and other objects follow that curved spacetime.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: familiar word, seven letters.",
+      "sources": [
+        {
+          "title": "24.2 Spacetime and Gravity - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-2-spacetime-and-gravity",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 24.2: Spacetime and Gravity",
+          "supportedClaims": [
+            "Einstein described gravity as the warping of spacetime by massive objects; Newton's gravitational force and Einstein's warped spacetime are different explanations for the same observed accelerations."
+          ]
+        },
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Our Sun: Facts",
+          "supportedClaims": [
+            "The Sun's gravity holds the solar system together."
+          ]
+        }
+      ],
+      "notes": "Newton vs. Einstein views from OpenStax 24.2; holding the solar system together from NASA Sun facts. Fact differs from cm-0023 (gravity weakens but never vanishes)."
+    },
+    "gameId": "starspell",
+    "word": "gravity",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0013",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "Eclipse",
+    "explanation": "An eclipse happens when one body moves into the shadow of another. In a solar eclipse the Moon's shadow falls on Earth and covers the Sun; in a lunar eclipse the Moon passes into Earth's shadow and darkens.",
+    "fact": "The Sun is about 400 times wider than the Moon but also about 400 times farther away, so both look almost the same size in our sky.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: familiar word with a tricky spelling (c, l and silent e).",
+      "sources": [
+        {
+          "title": "4.7 Eclipses of the Sun and Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-7-eclipses-of-the-sun-and-moon",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.7: Eclipses of the Sun and Moon",
+          "supportedClaims": [
+            "When the Moon's shadow strikes Earth people see a solar eclipse; when the Moon passes into Earth's shadow it darkens in a lunar eclipse; the Sun is about 400 times larger than the Moon and about 400 times farther away, so both appear about the same size."
+          ]
+        }
+      ],
+      "notes": "Solar and lunar eclipse definitions and the 400x coincidence from OpenStax 4.7. Fact differs from et-0010 (7-minute limit) and nts-0006 (Baily's beads)."
+    },
+    "gameId": "starspell",
+    "word": "eclipse",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0014",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Asteroid",
+    "explanation": "Asteroids are rocky, airless leftovers from the formation of the solar system about 4.6 billion years ago. Most circle the Sun between Mars and Jupiter.",
+    "fact": "Asteroids range from Vesta, about 530 kilometers across, down to bodies less than 10 meters wide.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: familiar word, eight letters.",
+      "sources": [
+        {
+          "title": "Asteroids",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/asteroids/",
+          "accessedOn": "2026-12-21",
+          "section": "Asteroids: Introduction",
+          "supportedClaims": [
+            "Asteroids are rocky, airless remnants from the solar system's formation about 4.6 billion years ago, mostly in the main belt; they range from Vesta, about 530 km across, to bodies under 10 m."
+          ]
+        }
+      ],
+      "notes": "All claims from NASA Asteroids. Fact differs from cm-0083 (belt mass) and fof-0005 (location, used only in the explanation here)."
+    },
+    "gameId": "starspell",
+    "word": "asteroid",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0015",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Solstice",
+    "explanation": "A solstice is when the Sun reaches its farthest point north or south in our sky. Around June 21, the Sun shines most directly on the Northern Hemisphere, giving its longest day and the start of summer.",
+    "fact": "At the June solstice, every place within 23 degrees of the North Pole gets sunshine for a full 24 hours.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a known calendar-astronomy word, eight letters.",
+      "sources": [
+        {
+          "title": "4.2 The Seasons - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-2-the-seasons",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.2: The Seasons",
+          "supportedClaims": [
+            "On or about June 21, the summer solstice, the Sun shines most directly on the Northern Hemisphere and is as far north as it gets; all places within 23 degrees of the pole have 24 hours of sunshine."
+          ]
+        }
+      ],
+      "notes": "All claims from OpenStax 4.2 (The Seasons). Distinct from fof-0001, which concerns the cause of seasons."
+    },
+    "gameId": "starspell",
+    "word": "solstice",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0016",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "Pulsar",
+    "explanation": "A pulsar is a rapidly spinning neutron star, the collapsed core left after a massive star explodes. Beams of light from its magnetic poles sweep past Earth as it turns, so we see regular pulses.",
+    "fact": "A pulsar's pulses repeat at very regular intervals that range from milliseconds to seconds.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a specialist but well-known word with an uncommon letter combination.",
+      "sources": [
+        {
+          "title": "Neutron Stars - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+          "accessedOn": "2026-12-21",
+          "section": "Neutron Stars",
+          "supportedClaims": [
+            "Pulsars are rotating neutron stars with pulses at very regular intervals from milliseconds to seconds; strong magnetic fields funnel particles out along the magnetic poles to produce powerful beams."
+          ]
+        },
+        {
+          "title": "23.4 Pulsars and the Discovery of Neutron Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-4-pulsars-and-the-discovery-of-neutron-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.4: Pulsars and the Discovery of Neutron Stars",
+          "supportedClaims": [
+            "After a type II supernova fades, a neutron star or a black hole is left behind; pulsars and neutron stars are linked to supernovae."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: pulsar",
+          "supportedClaims": [
+            "A pulsar is a rapidly rotating neutron star whose pulses come from features rotating in and out of our line of sight."
+          ]
+        }
+      ],
+      "notes": "Definition and pulse intervals from Imagine the Universe Neutron Stars; origin in supernovae from OpenStax 23.4; NASA glossary confirms the rotating-beam picture. Fact differs from cm-0034 (Bell 1967)."
+    },
+    "gameId": "starspell",
+    "word": "pulsar",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0017",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "Quasar",
+    "explanation": "A quasar is the brilliant core of a distant galaxy, powered by matter falling toward a supermassive black hole. Even from vast distances, a quasar can outshine its entire host galaxy.",
+    "fact": "Many quasar host galaxies turn out to be colliding with another galaxy, which can feed fresh material to the central black hole.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a familiar enthusiast word, but q and a rare letter pattern make it tough to guess.",
+      "sources": [
+        {
+          "title": "27.1 Quasars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/27-1-quasars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 27.1: Quasars",
+          "supportedClaims": [
+            "Quasars are far away and must produce enormous energy to be much brighter than their galaxies; many quasar host galaxies are colliding with a second galaxy."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: active galactic nucleus",
+          "supportedClaims": [
+            "Supermassive black holes at the centers of active galaxies produce energy as matter from accretion disks falls in; quasars are active galactic nuclei."
+          ]
+        }
+      ],
+      "notes": "Distance and brightness compared with host and the collisions from OpenStax 27.1; black hole accretion powering AGN including quasars from NASA glossary. The feeding link is a plain-language gloss of OpenStax's \"important clue.\" Fact differs from cm-0067 (name origin)."
+    },
+    "gameId": "starspell",
+    "word": "quasar",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0018",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "observation",
+    "answerLabel": "Equinox",
+    "explanation": "At an equinox, around March 21 and September 21, the Sun sits on the celestial equator and favors neither hemisphere. Almost every place on Earth then gets roughly 12 hours of daylight and 12 hours of night.",
+    "fact": "At the North Pole, the Sun rises at the March equinox and does not set until the September equinox, giving six months of daylight.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: known term, but the q and x make it difficult to reach in six guesses.",
+      "sources": [
+        {
+          "title": "4.2 The Seasons - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-2-the-seasons",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.2: The Seasons",
+          "supportedClaims": [
+            "At the equinoxes the Sun is on the celestial equator and every place gets roughly 12 hours of sunshine and 12 of night; at the North Pole the Sun rises at the vernal equinox and sets at the autumnal equinox, giving 6 months of sunshine."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: right ascension",
+          "supportedClaims": [
+            "Right ascension is measured eastward along the celestial equator from the vernal equinox."
+          ]
+        }
+      ],
+      "notes": "Equinox dates, 12/12 hours and polar daylight from OpenStax 4.2; NASA glossary uses the vernal equinox as the zero point of right ascension, confirming the term."
+    },
+    "gameId": "starspell",
+    "word": "equinox",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0019",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "observation",
+    "answerLabel": "Parallax",
+    "explanation": "Parallax is the apparent shift of a nearby object against a distant background when you change your viewing position. As Earth orbits the Sun, nearby stars shift slightly, and measuring that tiny angle gives their distance.",
+    "fact": "The parsec, a common astronomy distance unit of about 3.26 light-years, gets its name from \"parallax of one arcsecond.\"",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a known measurement term with a double l and an x ending.",
+      "sources": [
+        {
+          "title": "19.2 Surveying the Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/19-2-surveying-the-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 19.2: Surveying the Stars",
+          "supportedClaims": [
+            "The apparent change in direction of a remote object due to a change in the observer's vantage point is called parallax; the parsec is derived from the distance at which a parallax is one arcsecond."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: parallax, parsec",
+          "supportedClaims": [
+            "Astronomically, parallax is half the angle a star appears to move as Earth orbits from one side of the Sun to the other; a parsec equals 3.262 light-years."
+          ]
+        }
+      ],
+      "notes": "Definition and triangulation from OpenStax 19.2; Earth-orbit parallax and parsec definition from NASA glossary; parsec naming from OpenStax 19.2."
+    },
+    "gameId": "starspell",
+    "word": "parallax",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0020",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Supernova",
+    "explanation": "A supernova is the explosion of a star. These blasts heat the gas between the stars, spread heavy elements through the Galaxy and can leave behind a neutron star or a black hole.",
+    "fact": "In February 1987, astronomer Ian Shelton spotted a supernova in the Large Magellanic Cloud, one of the Milky Way's nearest neighbor galaxies.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: nine letters, the maximum length, though the word is well known.",
+      "sources": [
+        {
+          "title": "Supernovae - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/supernovae1.html",
+          "accessedOn": "2026-12-21",
+          "section": "Supernovae",
+          "supportedClaims": [
+            "A supernova is the explosion of a star; supernovae heat the interstellar medium, distribute heavy elements throughout the Galaxy and accelerate cosmic rays."
+          ]
+        },
+        {
+          "title": "23.3 Supernova Observations - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-3-supernova-observations",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.3: Supernova Observations",
+          "supportedClaims": [
+            "On February 24, 1987, Canadian astronomer Ian Shelton found a bright new spot in a photograph of the Large Magellanic Cloud: Supernova 1987A."
+          ]
+        },
+        {
+          "title": "23.4 Pulsars and the Discovery of Neutron Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-4-pulsars-and-the-discovery-of-neutron-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.4: Pulsars and the Discovery of Neutron Stars",
+          "supportedClaims": [
+            "After a type II supernova fades, either a neutron star or a black hole is left behind."
+          ]
+        }
+      ],
+      "notes": "Definition and roles from Imagine the Universe Supernovae; remnant from OpenStax 23.4; SN 1987A discovery from OpenStax 23.3. Fact differs from cm-0003 (rate in the Milky Way)."
+    },
+    "gameId": "starspell",
+    "word": "supernova",
+    "dictionaryVersion": "guesses-v1"
+  }
+]

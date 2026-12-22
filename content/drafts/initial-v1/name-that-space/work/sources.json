@@ -1,0 +1,263 @@
+{
+  "esahubble-copyright": {
+    "url": "https://esahubble.org/copyright/",
+    "finalUrl": "https://esahubble.org/copyright/",
+    "title": "Copyright Information | ESA/Hubble | ESA/Hubble",
+    "publisher": "ESA/Hubble",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 6491
+  },
+  "hubble-m104": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-104/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-104/",
+    "title": "Messier 104 (The Sombrero Galaxy) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 3736
+  },
+  "hubble-m16": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-16/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-16/",
+    "title": "Messier 16 (The Eagle Nebula) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4733
+  },
+  "hubble-m42": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/",
+    "title": "Messier 42 (The Orion Nebula) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 5434
+  },
+  "hubble-m51": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/",
+    "title": "Messier 51 (The Whirlpool Galaxy) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 6375
+  },
+  "hubble-m57": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/",
+    "title": "Messier 57 (The Ring Nebula) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 3665
+  },
+  "hubble-m80": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-80/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-80/",
+    "title": "Messier 80 - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 3765
+  },
+  "hubble-m87": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+    "title": "Messier 87 - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 3787
+  },
+  "img-nts-0001": {
+    "url": "https://images.nasa.gov/details/PIA06193",
+    "finalUrl": "https://images.nasa.gov/details/PIA06193",
+    "title": "The Greatest Saturn Portrait ...Yet - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2002
+  },
+  "img-nts-0002": {
+    "url": "https://images.nasa.gov/details/PIA04866",
+    "finalUrl": "https://images.nasa.gov/details/PIA04866",
+    "title": "Cassini Jupiter Portrait - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 382
+  },
+  "img-nts-0003": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000332",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000332",
+    "title": "Hubble Takes Mars Portrait Near Close Approach - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2408
+  },
+  "img-nts-0004": {
+    "url": "https://images.nasa.gov/details/as17-148-22727",
+    "finalUrl": "https://images.nasa.gov/details/as17-148-22727",
+    "title": "View of the Earth seen by the Apollo 17 crew traveling toward the moon - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 1220
+  },
+  "img-nts-0006": {
+    "url": "https://images.nasa.gov/details/AFRC2017-0233-005",
+    "finalUrl": "https://images.nasa.gov/details/AFRC2017-0233-005",
+    "title": "2017 Total Solar Eclipse - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 557
+  },
+  "img-nts-0011": {
+    "url": "https://images.nasa.gov/details/carina_nebula",
+    "finalUrl": "https://images.nasa.gov/details/carina_nebula",
+    "title": "James Webb Space Telescope NIRCam Image of the “Cosmic Cliffs” in Carina Nebula - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2579
+  },
+  "img-nts-0012": {
+    "url": "https://images.nasa.gov/details/PIA04215",
+    "finalUrl": "https://images.nasa.gov/details/PIA04215",
+    "title": "Horsehead Nebula - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 434
+  },
+  "img-nts-0013": {
+    "url": "https://images.nasa.gov/details/PIA02308",
+    "finalUrl": "https://images.nasa.gov/details/PIA02308",
+    "title": "Global image of Io true color - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 204
+  },
+  "img-nts-0014": {
+    "url": "https://images.nasa.gov/details/PIA19952",
+    "finalUrl": "https://images.nasa.gov/details/PIA19952",
+    "title": "The Rich Color Variations of Pluto - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 884
+  },
+  "img-nts-0015": {
+    "url": "https://images.nasa.gov/details/iss066e146457",
+    "finalUrl": "https://images.nasa.gov/details/iss066e146457",
+    "title": "iss066e146457 - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 304
+  },
+  "img-nts-0016": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002154",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002154",
+    "title": "Barred Spiral Galaxy - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 778
+  },
+  "img-nts-0018": {
+    "url": "https://images.nasa.gov/details/webb_first_deep_field",
+    "finalUrl": "https://images.nasa.gov/details/webb_first_deep_field",
+    "title": "Webb_first_deep_field_SMACS_0723 - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 3240
+  },
+  "img-nts-0019": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001327",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001327",
+    "title": "NASA Hubble Sees Sparring Antennae Galaxies - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2421
+  },
+  "nasa-earth": {
+    "url": "https://science.nasa.gov/earth/",
+    "finalUrl": "https://science.nasa.gov/earth/",
+    "title": "Earth - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7086
+  },
+  "nasa-earth-facts": {
+    "url": "https://science.nasa.gov/earth/facts/",
+    "finalUrl": "https://science.nasa.gov/earth/facts/",
+    "title": "Facts About Earth",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 10616
+  },
+  "nasa-eclipses": {
+    "url": "https://science.nasa.gov/eclipses/types/",
+    "finalUrl": "https://science.nasa.gov/eclipses/types/",
+    "title": "Types of Solar Eclipses - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 3958
+  },
+  "nasa-io-facts": {
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+    "finalUrl": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+    "title": "Io: Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 5340
+  },
+  "nasa-media-guidelines": {
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "finalUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "title": "Guidelines for using NASA Images and Media Guidelines",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 11361
+  },
+  "nasa-pluto": {
+    "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+    "finalUrl": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+    "title": "Pluto: Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9657
+  },
+  "nasa-webb-deep-field": {
+    "url": "https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet/",
+    "finalUrl": "https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet/",
+    "title": "NASA’s Webb Delivers Deepest Infrared Image of Universe Yet - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8831
+  },
+  "webb-copyright": {
+    "url": "https://webbtelescope.org/copyright",
+    "finalUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "title": "Guidelines for using NASA Images and Media Guidelines",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 11361
+  }
+}

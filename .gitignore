@@ -1,0 +1,22 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+# Original sourced media is kept out of git; processed assets in public/astro are tracked.
+content/incoming-media/
+# Raw cached copies of third-party source pages used during research (not redistributed).
+content/drafts/**/work/cache/
+.DS_Store
+
+# SCOWL download and extraction for the Starspell dictionary (pinned in content/licenses/wordlist-source.json).
+content/incoming-wordlist/
+
+# Local dev/test tooling: embedded Postgres data, pinned pgTAP download, scratch output.
+.local/
+supabase/.temp/
+.env.functions.local
+playwright-report/
+test-results/

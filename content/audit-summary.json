@@ -1,0 +1,226 @@
+{
+  "pack": "initial-v1",
+  "generatedAt": "2026-12-21T15:44:17.798Z",
+  "games": {
+    "cosmic_mystery": {
+      "status": "complete",
+      "records": 100,
+      "packRecords": 100,
+      "packFileValidated": true,
+      "eventualTotal": 100,
+      "difficulty": {
+        "easy": 30,
+        "medium": 45,
+        "hard": 25
+      },
+      "topics": {
+        "stellar_physics": 17,
+        "compact_objects": 9,
+        "galaxies": 12,
+        "cosmology": 7,
+        "gravity": 11,
+        "planetary": 22,
+        "observation": 10,
+        "solar": 6,
+        "exploration": 6
+      },
+      "passedBatches": 5,
+      "batchHashes": [
+        {
+          "batch": 1,
+          "sha256": "f497cc3dde80f3772f1e7d6e55ed922c4880f6d58a9e22228a05141107cb960f",
+          "result": "passed"
+        },
+        {
+          "batch": 2,
+          "sha256": "f1540a812a879dac2e118b7c76742c4fe64a2eabaaaf590d5531e2b91e9c9c44",
+          "result": "passed"
+        },
+        {
+          "batch": 3,
+          "sha256": "a8e5488b07e92c657206f371ed5fd3efab589db76a028e731c363007da8e0963",
+          "result": "passed"
+        },
+        {
+          "batch": 4,
+          "sha256": "4f43e77a88504f172b72ce3a313f6a9013482fc13f3a66a27c22276bb27b96dd",
+          "result": "passed"
+        },
+        {
+          "batch": 5,
+          "sha256": "59e54b98191ff6bc36d287ee3e5b6f5387df72a61995dd7ca65f51c658733b83",
+          "result": "passed"
+        }
+      ],
+      "finalSha256": "a846d237938398ac04acffbd0b291d4e008a7133f85763a79e01c80090e8f7c7",
+      "remainingIds": [],
+      "duplicateCandidates": [],
+      "sourcesCited": 101,
+      "answerWordCounts": {
+        "one": 52,
+        "two": 48,
+        "other": 0
+      }
+    },
+    "name_that_space": {
+      "status": "in_progress",
+      "records": 20,
+      "packRecords": 20,
+      "packFileValidated": true,
+      "eventualTotal": 100,
+      "difficulty": {
+        "easy": 6,
+        "medium": 9,
+        "hard": 5
+      },
+      "topics": {
+        "stellar_physics": 5,
+        "galaxies": 6,
+        "gravity": 1,
+        "planetary": 6,
+        "solar": 2
+      },
+      "passedBatches": 1,
+      "batchHashes": [
+        {
+          "batch": 1,
+          "sha256": "fad4937b98ecc865b4ad0e193a514891b2014cab138bd9158754317c080f3871",
+          "result": "passed"
+        }
+      ],
+      "finalSha256": "fad4937b98ecc865b4ad0e193a514891b2014cab138bd9158754317c080f3871",
+      "remainingIds": [
+        "nts-0021..nts-0100"
+      ],
+      "duplicateCandidates": [],
+      "sourcesCited": 34
+    },
+    "fact_or_fiction": {
+      "status": "in_progress",
+      "records": 20,
+      "packRecords": 20,
+      "packFileValidated": true,
+      "eventualTotal": 100,
+      "difficulty": {
+        "easy": 6,
+        "medium": 9,
+        "hard": 5
+      },
+      "topics": {
+        "stellar_physics": 2,
+        "compact_objects": 2,
+        "gravity": 2,
+        "planetary": 9,
+        "observation": 2,
+        "solar": 2,
+        "astrobiology": 1
+      },
+      "passedBatches": 1,
+      "batchHashes": [
+        {
+          "batch": 1,
+          "sha256": "76082282056805f04ededc34dd7c3dad90bdfc8d30b8d9a986ea33abae61b0c9",
+          "result": "passed"
+        }
+      ],
+      "finalSha256": "76082282056805f04ededc34dd7c3dad90bdfc8d30b8d9a986ea33abae61b0c9",
+      "remainingIds": [
+        "fof-0021..fof-0100"
+      ],
+      "duplicateCandidates": [],
+      "sourcesCited": 21
+    },
+    "space_trivia": {
+      "status": "in_progress",
+      "records": 20,
+      "packRecords": 20,
+      "packFileValidated": true,
+      "eventualTotal": 100,
+      "difficulty": {
+        "easy": 6,
+        "medium": 9,
+        "hard": 5
+      },
+      "topics": {
+        "stellar_physics": 1,
+        "compact_objects": 1,
+        "galaxies": 1,
+        "cosmology": 1,
+        "gravity": 3,
+        "planetary": 4,
+        "observation": 4,
+        "solar": 2,
+        "exploration": 2,
+        "astrobiology": 1
+      },
+      "passedBatches": 1,
+      "batchHashes": [
+        {
+          "batch": 1,
+          "sha256": "a4d61aefcdae8e572c9b3fbeb9da411e9aa2311024108bce6cdeaab102a3a469",
+          "result": "passed"
+        }
+      ],
+      "finalSha256": "a4d61aefcdae8e572c9b3fbeb9da411e9aa2311024108bce6cdeaab102a3a469",
+      "remainingIds": [
+        "et-0021..et-0100"
+      ],
+      "duplicateCandidates": [],
+      "sourcesCited": 25
+    },
+    "starspell": {
+      "status": "in_progress",
+      "records": 20,
+      "packRecords": 20,
+      "packFileValidated": true,
+      "eventualTotal": 100,
+      "difficulty": {
+        "easy": 6,
+        "medium": 9,
+        "hard": 5
+      },
+      "topics": {
+        "stellar_physics": 4,
+        "compact_objects": 1,
+        "galaxies": 2,
+        "gravity": 2,
+        "planetary": 5,
+        "observation": 3,
+        "solar": 2,
+        "exploration": 1
+      },
+      "passedBatches": 1,
+      "batchHashes": [
+        {
+          "batch": 1,
+          "sha256": "b3b3257ff3fbba9d8d614b96f5632d1abd32997a767488e51c93f2223a92246f",
+          "result": "passed"
+        }
+      ],
+      "finalSha256": "b3b3257ff3fbba9d8d614b96f5632d1abd32997a767488e51c93f2223a92246f",
+      "remainingIds": [
+        "ss-0021..ss-0100"
+      ],
+      "duplicateCandidates": [],
+      "sourcesCited": 21
+    }
+  },
+  "readiness": {
+    "engineering": {
+      "pack": "initial-v1",
+      "ready": true,
+      "records": 180,
+      "rule": "Every game file in the pack assembled from passed batches, validated against its declared counts, media and dictionary gates passed, manifest reviewed."
+    },
+    "fullBank": {
+      "ready": false,
+      "records": 180,
+      "target": 500,
+      "rule": "Every game reaches its eventual target in content/content-targets.json."
+    }
+  },
+  "ledgers": {
+    "sourceLedgerEntries": 278,
+    "assetLedgerEntries": 20
+  }
+}

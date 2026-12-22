@@ -1,0 +1,46 @@
+{
+  "note": "Cosmic Mystery topic plan input (not reviewed content). Lists are per difficulty, grouped by topic; scripts/research/plan-mystery.ts deals them into ten 6/9/5 batches.",
+  "easy": {
+    "planetary": ["Saturn", "Mars", "Jupiter", "Moon", "Venus", "Mercury", "Neptune", "Pluto", "Comet", "Asteroid belt", "Meteor", "Uranus", "Crater", "Asteroid", "Halley's Comet", "Meteorite", "Gas giant", "Exoplanet", "Dwarf planet", "Titan", "Olympus Mons"],
+    "stellar_physics": ["Supernova", "Red giant", "Nebula", "Polaris", "Sirius", "Betelgeuse", "Pleiades", "Orion Nebula", "Nuclear fusion"],
+    "compact_objects": ["Black hole", "Neutron star"],
+    "galaxies": ["Milky Way", "Andromeda", "Spiral galaxy", "Galaxy"],
+    "observation": ["Telescope", "Light-year", "Constellation", "Lunar eclipse", "Big Dipper", "Lunar phases", "Light pollution"],
+    "gravity": ["Gravity", "Orbit", "Tides"],
+    "cosmology": ["Big Bang", "Hydrogen"],
+    "solar": ["Sun", "Sunspot", "Solar eclipse"],
+    "exploration": ["Hubble", "Apollo 11", "Sputnik", "Satellite", "Astronaut", "Space station", "Voyager 1", "James Webb", "Perseverance"]
+  },
+  "medium": {
+    "planetary": ["Europa", "Io", "Ganymede", "Enceladus", "Ceres", "Kuiper Belt", "Hot Jupiter", "Triton", "Phobos", "Ice giant", "Super-Earth", "Charon", "Callisto"],
+    "stellar_physics": ["Red dwarf", "Protostar", "Main sequence", "Planetary nebula", "Binary star", "Proxima Centauri", "Nova", "Crab Nebula", "Vega", "Rigel", "Globular cluster", "Eagle Nebula", "Alpha Centauri", "Ring Nebula", "Variable star", "Open cluster", "Red supergiant", "Stellar wind", "Antares", "Horsehead Nebula"],
+    "compact_objects": ["White dwarf", "Pulsar", "Quasar", "Event horizon", "Sagittarius A*", "Singularity", "Accretion disk", "Supernova remnant"],
+    "galaxies": ["Elliptical galaxy", "Magellanic Clouds", "Irregular galaxy", "Barred spiral", "Local Group", "Galaxy cluster", "Whirlpool Galaxy", "Sombrero Galaxy", "Dwarf galaxy", "Galaxy collision", "Spiral arm", "Interstellar medium"],
+    "observation": ["Redshift", "Infrared", "Spectrum", "Transit", "Radio telescope", "Astronomical unit", "Doppler effect", "Equinox", "Parallax", "Retrograde motion", "Magnitude"],
+    "gravity": ["Escape velocity", "Microgravity", "Gravitational waves", "Spacetime", "General relativity", "Gravity assist", "Geostationary orbit", "Free fall", "Kepler's laws", "Perihelion"],
+    "cosmology": ["Dark matter", "Dark energy", "Hubble constant", "Observable universe", "Deep field", "Cosmic expansion"],
+    "solar": ["Aurora", "Solar wind", "Solar flare", "Corona", "Photosphere", "Solar cycle"],
+    "exploration": ["Cassini", "New Horizons", "Kepler", "Rosetta"]
+  },
+  "hard": {
+    "planetary": ["Oort Cloud", "Valles Marineris", "Rogue planet", "Eris", "Cryovolcano", "Shepherd moon", "Deimos", "Planetesimal"],
+    "stellar_physics": ["Brown dwarf", "Cepheid", "Eta Carinae", "Eclipsing binary", "Helium flash", "Iron"],
+    "compact_objects": ["Magnetar", "Spaghettification", "Hawking radiation", "Kilonova", "Millisecond pulsar", "Blazar", "Relativistic jet", "Black dwarf"],
+    "galaxies": ["Triangulum", "Starburst galaxy", "Supercluster", "Active galaxy", "Lenticular galaxy", "Molecular cloud", "Galactic year", "Tuning fork", "Galactic halo"],
+    "observation": ["Blueshift", "Adaptive optics", "Occultation", "Cosmic rays"],
+    "gravity": ["Time dilation", "Gravitational lensing", "Tidal locking", "Lagrange point", "Roche limit", "Barycenter", "Precession"],
+    "cosmology": ["Inflation", "Cosmic web", "Big Crunch", "Heat death", "Dark ages", "Standard candle", "Ordinary matter"],
+    "solar": ["Heliosphere"]
+  },
+  "replacements": {
+    "planetary": ["Earth", "Miranda", "Iapetus", "Haumea", "Meteor shower", "Mini-Neptune"],
+    "stellar_physics": ["Hypernova", "Blue giant", "Star cluster", "Helium"],
+    "compact_objects": ["Tidal disruption", "Binary pulsar", "Vela Pulsar", "Hypernova"],
+    "galaxies": ["Radio galaxy", "Galactic bulge", "Ring galaxy", "Laniakea"],
+    "observation": ["Interferometry", "Ultraviolet", "Gamma rays", "Solstice"],
+    "gravity": ["Frame dragging", "Einstein ring", "Orbital period"],
+    "cosmology": ["Big Rip", "Cosmic dawn"],
+    "solar": ["Prominence", "Solar maximum", "Granulation"],
+    "exploration": ["Juno", "Gaia", "Chandra", "Spitzer", "Galileo"]
+  }
+}

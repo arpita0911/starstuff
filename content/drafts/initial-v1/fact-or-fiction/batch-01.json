@@ -1,0 +1,722 @@
+[
+  {
+    "id": "fof-0001",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Seasons",
+    "explanation": "Earth's distance from the Sun changes by only about 3 percent, too little to cause seasons. The 23.5-degree tilt of Earth's axis changes how directly sunlight strikes each hemisphere and how long the days last.",
+    "fact": "If distance caused the seasons, both hemispheres would have summer at the same time, but their seasons are opposite.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a very common misconception about a familiar everyday topic.",
+      "sources": [
+        {
+          "title": "4.2 The Seasons - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-2-the-seasons",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.2: The Seasons",
+          "supportedClaims": [
+            "Earth's distance from the Sun varies by only about 3%, not enough to cause seasons; Earth is closest to the Sun in January; opposite seasons in the two hemispheres rule out distance; the 23.5-degree axial tilt causes the seasons."
+          ]
+        }
+      ],
+      "notes": "All claims from OpenStax 4.2, which addresses this misconception directly. Worded as a causal claim (\"mainly because\") so it is false for both hemispheres; southern summer happening near closest approach does not make distance the cause."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Earth has seasons mainly because its distance from the Sun changes during the year.",
+    "isTrue": false,
+    "correctedStatement": "Seasons come mainly from the tilt of Earth's axis; Earth is actually closest to the Sun in January, during northern winter."
+  },
+  {
+    "id": "fof-0002",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "solar",
+    "answerLabel": "Sun's composition",
+    "explanation": "The Sun is a huge, hot ball of hydrogen and helium held together by its own gravity. Hydrogen fusing into helium in its core produces the energy that lights our solar system.",
+    "fact": "The Sun is about 4.5 billion years old and is the only star in our solar system.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: basic, widely taught fact about our own star.",
+      "sources": [
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Our Sun: Facts",
+          "supportedClaims": [
+            "The Sun is a 4.5 billion-year-old yellow dwarf star, a hot glowing ball of hydrogen and helium, and our solar system's only star."
+          ]
+        }
+      ],
+      "notes": "Composition and age from NASA Sun facts. Fusion detail is general background in the explanation, stated plainly."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Our Sun is made mostly of hydrogen and helium.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0003",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Planetary rings",
+    "explanation": "Saturn's rings are the brightest and easiest to see, but they are not unique. Jupiter's faint, dark rings were discovered by Voyager 1 in 1979, and Neptune has at least five main rings.",
+    "fact": "Jupiter's rings are made of small, dark particles and are hard to see unless sunlight shines through them from behind.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a familiar planet fact with a common, plausible misconception.",
+      "sources": [
+        {
+          "title": "Jupiter Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Jupiter: Facts, Rings",
+          "supportedClaims": [
+            "Jupiter's rings, discovered in 1979 by Voyager 1, are made of small dark particles and are hard to see except when backlit by the Sun."
+          ]
+        },
+        {
+          "title": "Neptune: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/neptune/neptune-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Neptune: Facts, Rings",
+          "supportedClaims": [
+            "Neptune has at least five main rings and four ring arcs."
+          ]
+        }
+      ],
+      "notes": "Jupiter rings from NASA Jupiter facts; Neptune rings from NASA Neptune facts. Uranus also has rings but is not cited, so the correction names only sourced examples."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Saturn is the only planet in our solar system that has rings.",
+    "isTrue": false,
+    "correctedStatement": "Other giant planets, including Jupiter and Neptune, have rings too; they are just much fainter than Saturn's."
+  },
+  {
+    "id": "fof-0004",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "Sunlight travel time",
+    "explanation": "Light is the fastest thing there is, but the Sun is about 150 million kilometers away. Covering that distance takes light about 8.3 minutes.",
+    "fact": "Because sunlight takes about eight minutes to arrive, we always see the Sun as it was a few minutes in the past.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a familiar \"light takes time\" fact with a simple everyday number.",
+      "sources": [
+        {
+          "title": "Facts About Earth",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/earth/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth: Quick Facts",
+          "supportedClaims": [
+            "The one-way light time from the Sun to Earth is about 8.35 minutes; Earth is about 150 million kilometers from the Sun."
+          ]
+        }
+      ],
+      "notes": "NASA Earth facts give the one-way light time to the Sun as 8.35 minutes and the distance. The past-view consequence follows directly from the travel time."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Sunlight takes a little over eight minutes to travel from the Sun to Earth.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0005",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Asteroids and comets",
+    "explanation": "Comets are icy bodies, so sunlight heats them and drives off gas and dust that form a glowing head and tail. Asteroids are rocky, airless leftovers from the early solar system and usually show no tail.",
+    "fact": "Most asteroids orbit the Sun between Mars and Jupiter, in the main asteroid belt.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: distinguishing asteroids from comets is a basic, familiar idea.",
+      "sources": [
+        {
+          "title": "Asteroids",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/asteroids/",
+          "accessedOn": "2026-12-21",
+          "section": "Asteroids: Introduction",
+          "supportedClaims": [
+            "Asteroids are rocky, airless remnants from the early solar system, and most orbit between Mars and Jupiter in the main belt."
+          ]
+        },
+        {
+          "title": "Comets",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/comets/",
+          "accessedOn": "2026-12-21",
+          "section": "Comets: Overview",
+          "supportedClaims": [
+            "Comets are frozen gas, rock and dust; heated by the Sun they release dust and gases that form a glowing head and a tail."
+          ]
+        }
+      ],
+      "notes": "Asteroid nature and location from NASA Asteroids; comet tail formation from NASA Comets. A few unusual \"active asteroids\" exist; the statement's claim that asteroids generally grow tails is false."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Asteroids grow long glowing tails whenever they come close to the Sun.",
+    "isTrue": false,
+    "correctedStatement": "Comets grow glowing tails near the Sun; asteroids are rocky, airless bodies that do not."
+  },
+  {
+    "id": "fof-0006",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Martian year",
+    "explanation": "Mars orbits farther from the Sun than Earth does, so it takes longer to complete one trip around it. One Martian year is 687 Earth days, almost twice as long as ours.",
+    "fact": "A Martian day, called a sol, is only a little longer than an Earth day, and a Martian year lasts 669.6 sols.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: simple reasoning from a planet being farther from the Sun.",
+      "sources": [
+        {
+          "title": "Mars: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mars: Facts, Orbit and Rotation",
+          "supportedClaims": [
+            "A year on Mars lasts 669.6 sols, the same as 687 Earth days; Martian days are called sols."
+          ]
+        }
+      ],
+      "notes": "Year length in sols and Earth days from NASA Mars facts. The sol comparison is from the same page."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "A year on Mars lasts longer than a year on Earth.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0007",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "Solar wind",
+    "explanation": "Sunlight is light, while the solar wind is material: a gas of electrically charged particles called plasma. It flows past all the planets and blows a giant bubble around the solar system called the heliosphere.",
+    "fact": "The solar wind travels to about three times Pluto's distance before the material between the stars slows it down.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a common mix-up between light and particles that the bank spec names as a medium calibration.",
+      "sources": [
+        {
+          "title": "Heliosphere - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/heliophysics/focus-areas/heliosphere/",
+          "accessedOn": "2026-12-21",
+          "section": "Heliosphere",
+          "supportedClaims": [
+            "The Sun sends out a constant flow of charged particles called the solar wind, a plasma that travels about three times Pluto's distance before the interstellar medium stops it."
+          ]
+        }
+      ],
+      "notes": "Solar wind as charged particles/plasma and its reach from NASA Heliosphere page."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The solar wind is sunlight streaming away from the Sun.",
+    "isTrue": false,
+    "correctedStatement": "The solar wind is a constant flow of charged particles from the Sun, not light."
+  },
+  {
+    "id": "fof-0008",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Star colors",
+    "explanation": "Stars are not all the same color because they do not all have the same temperature. Blue-white stars are much hotter than the Sun, while red stars are cooler.",
+    "fact": "Even with the naked eye you can spot star colors: some bright stars look reddish and others bluish-white.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a practical observing idea that many people have not connected to temperature.",
+      "sources": [
+        {
+          "title": "17.2 Colors of Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/17-2-colors-of-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 17.2: Colors of Stars",
+          "supportedClaims": [
+            "Stars are not all the same color because they do not all have identical temperatures; the color of a star indicates its temperature; blue-white stars are much hotter than the Sun, red stars cooler."
+          ]
+        }
+      ],
+      "notes": "Color-temperature link and blue-white vs. red comparison from OpenStax 17.2. The naked-eye color point is a light paraphrase of the same section's description of colored stars."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "A star's color tells astronomers roughly how hot its surface is.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0009",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Neptune's discovery",
+    "explanation": "Uranus was not moving exactly as expected, so mathematician Urbain Le Verrier calculated where an unseen planet pulling on it should be. Astronomers then found Neptune close to the predicted spot.",
+    "fact": "Galileo actually saw Neptune in 1612 and 1613 but recorded it as a fixed star, more than 200 years before its discovery.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: an interesting, accessible history-of-science fact without obscure numbers.",
+      "sources": [
+        {
+          "title": "Neptune: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/neptune/neptune-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Neptune: Facts, Discovery and Namesake",
+          "supportedClaims": [
+            "Galileo recorded Neptune as a fixed star in 1612 and 1613; more than 200 years later it became the first planet located through mathematical predictions, after Le Verrier predicted its position from Uranus's motion."
+          ]
+        }
+      ],
+      "notes": "All claims from NASA Neptune facts (Discovery and Namesake)."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Neptune was the first planet located through mathematical predictions rather than by searching the sky.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0010",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Comet tails",
+    "explanation": "Sunlight and the Sun's outflow push gas and dust away from a comet's head, so the tail points away from the Sun. When a comet heads back out of the inner solar system, its tail can even lead the way.",
+    "fact": "Observers noticed as early as the 1500s that comet tails point away from the Sun, and Newton suggested sunlight pushes the particles.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: an intuitive but wrong mental picture (like a car's exhaust) that needs a moment of thought.",
+      "sources": [
+        {
+          "title": "13.3 The “Long-Haired” Comets - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.3: The \"Long-Haired\" Comets",
+          "supportedClaims": [
+            "Since the sixteenth century observers have known comet tails always point away from the Sun, not back along the orbit; Newton proposed that sunlight drives the particles away."
+          ]
+        },
+        {
+          "title": "Comets",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/comets/",
+          "accessedOn": "2026-12-21",
+          "section": "Comets: Overview",
+          "supportedClaims": [
+            "A comet's dust and gases form a tail that stretches away from the Sun."
+          ]
+        }
+      ],
+      "notes": "Direction of tails and historical note from OpenStax 13.3; tail formation from NASA Comets. \"Lead the way\" follows directly from the tail pointing away from the Sun on the outbound leg."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "A comet's tail always streams out behind it, along the path the comet has traveled.",
+    "isTrue": false,
+    "correctedStatement": "A comet's tail always points away from the Sun, not back along the comet's path."
+  },
+  {
+    "id": "fof-0011",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Moons of Mars",
+    "explanation": "Mars has two moons, Phobos and Deimos. They are small and potato-shaped, because they have too little mass for their gravity to pull them into spheres.",
+    "fact": "Phobos and Deimos may be captured asteroids, and their names come from the horses that pulled the chariot of the Greek god of war.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a familiar planet, but many people guess Mars has no moons or only one.",
+      "sources": [
+        {
+          "title": "Mars: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mars: Facts, Moons",
+          "supportedClaims": [
+            "Mars has two small, potato-shaped moons, Phobos and Deimos, which may be captured asteroids and are named for horses that pulled the war god's chariot."
+          ]
+        }
+      ],
+      "notes": "All claims from NASA Mars facts (Moons)."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Mars has two small moons.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0012",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Twinkling stars",
+    "explanation": "Moving pockets of air in Earth's atmosphere bend starlight slightly differently many times a second, so a star seems to jump and change brightness. Above the atmosphere, the light of stars is steady.",
+    "fact": "Space telescopes avoid twinkling altogether, so the detail they can see is limited mainly by the size of the telescope.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a familiar observation with a widely misunderstood cause.",
+      "sources": [
+        {
+          "title": "6.2 Telescopes Today - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/6-2-telescopes-today",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 6.2: Telescopes Today",
+          "supportedClaims": [
+            "Turbulent air cells blur and bend starlight many times a second, which we notice as twinkling; in space starlight is steady."
+          ]
+        },
+        {
+          "title": "6.5 Observations outside Earth’s Atmosphere - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/6-5-observations-outside-earths-atmosphere",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 6.5: Observations outside Earth’s Atmosphere",
+          "supportedClaims": [
+            "Stars do not twinkle in space, so a space telescope's detail is limited only by its size."
+          ]
+        }
+      ],
+      "notes": "Cause of twinkling from OpenStax 6.2; steady starlight in space and the space-telescope advantage from OpenStax 6.5."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Stars twinkle because their brightness really flickers from moment to moment.",
+    "isTrue": false,
+    "correctedStatement": "Twinkling is caused by Earth's moving air bending starlight; seen from space, starlight is steady."
+  },
+  {
+    "id": "fof-0013",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Jupiter's surface",
+    "explanation": "Jupiter is a gas giant made mostly of hydrogen and helium. Its gases simply get denser and hotter with depth, with no solid ground at the cloud tops or anywhere a spacecraft could reach.",
+    "fact": "Jupiter's core seems to be partly dissolved into its surroundings, so researchers describe it as dilute or \"fuzzy.\"",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: tests the gas-giant concept rather than a memorized number.",
+      "sources": [
+        {
+          "title": "Jupiter Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Jupiter: Facts, Structure and Surface",
+          "supportedClaims": [
+            "As a gas giant, Jupiter does not have a true surface; its core appears partly dissolved, so researchers call it dilute or fuzzy."
+          ]
+        }
+      ],
+      "notes": "No true surface and fuzzy core from NASA Jupiter facts (Structure, Surface). \"Mostly hydrogen and helium\" is standard gas-giant composition, consistent with the same page."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Jupiter has no true solid surface for a spacecraft to land on.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0014",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Far side of the Moon",
+    "explanation": "As the Moon orbits Earth, different parts of it are in sunlight or darkness at different times. At new moon, the side facing us is dark and the far side is in full sunlight.",
+    "fact": "Nobody saw the Moon's far side until a Soviet spacecraft flew past it in 1959.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: the \"dark side of the Moon\" phrase makes this a common misconception.",
+      "sources": [
+        {
+          "title": "Moon Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth's Moon: Facts",
+          "supportedClaims": [
+            "Calling the far side the \"dark side\" is misleading: as the Moon orbits, different parts are in sunlight or darkness; humans first saw the far side when a Soviet spacecraft flew past in 1959."
+          ]
+        },
+        {
+          "title": "4.5 Phases and Motions of the Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-5-phases-and-motions-of-the-moon",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.5: Phases and Motions of the Moon",
+          "supportedClaims": [
+            "At new moon, the Moon's illuminated side is turned away from us."
+          ]
+        }
+      ],
+      "notes": "NASA Moon facts explicitly call the \"dark side\" label misleading and give the 1959 first view; OpenStax 4.5 explains the new-moon geometry."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The side of the Moon we never see from Earth stays in darkness all the time.",
+    "isTrue": false,
+    "correctedStatement": "The Moon's far side gets sunlight as the Moon orbits; it is hidden from us, not permanently dark."
+  },
+  {
+    "id": "fof-0015",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "astrobiology",
+    "answerLabel": "Liquid water on Earth",
+    "explanation": "Other worlds have ice or may hide oceans underground, but Earth is the only planet with liquid water on its surface. It is also the only place we know of that is home to living things.",
+    "fact": "Earth is only the fifth largest planet, just slightly larger than its neighbor Venus.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs care to separate surface water from ice or hidden underground oceans elsewhere.",
+      "sources": [
+        {
+          "title": "Facts About Earth",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/earth/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth: Facts",
+          "supportedClaims": [
+            "Earth is the only planet in our solar system with liquid water on the surface; it is the fifth largest planet, slightly larger than Venus."
+          ]
+        }
+      ],
+      "notes": "Both claims from NASA Earth facts. The statement says \"surface\" and \"planet\" on purpose: some moons may have underground oceans."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Earth is the only planet in our solar system with liquid water on its surface.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0016",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "Black hole gravity",
+    "explanation": "Black holes are not cosmic vacuum cleaners. From far enough away, a black hole's gravity acts like that of any other object with the same mass, so the planets would keep orbiting, though the solar system would get very cold.",
+    "fact": "The idea of black holes as giant monsters sucking in material from great distances is a popular myth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: requires reasoning that gravity depends on mass, not on what kind of object it is.",
+      "sources": [
+        {
+          "title": "Black Holes - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Holes: Black Holes Are Not..., Gravity's the same",
+          "supportedClaims": [
+            "If the Sun were replaced by a black hole of the same mass, the solar system would get colder but the planets would stay in their orbits; black holes do not suck in other matter."
+          ]
+        },
+        {
+          "title": "24.5 Black Holes - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-5-black-holes",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 24.5: Black Holes",
+          "supportedClaims": [
+            "The popular notion of black holes as great sucking monsters that ingest material at great distances is erroneous."
+          ]
+        }
+      ],
+      "notes": "NASA Black Holes states the replacement thought experiment directly; OpenStax 24.5 calls the \"sucking monster\" idea erroneous."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "If the Sun were replaced by a black hole with the same mass, the planets would keep moving in their orbits.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0017",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Fate of the Sun",
+    "explanation": "Only stars much more massive than the Sun end in supernova explosions. In about 5 billion years the Sun will swell into a red giant and then settle down as a white dwarf.",
+    "fact": "As a red giant, the Sun will grow so large that it will engulf Mercury and Venus, and possibly Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: requires knowing that a star's mass decides its fate; \"the Sun explodes\" is a popular idea.",
+      "sources": [
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Our Sun: Facts, Formation",
+          "supportedClaims": [
+            "The Sun will become a red giant that may engulf Mercury, Venus and possibly Earth, and in about 5 billion years it becomes a white dwarf."
+          ]
+        },
+        {
+          "title": "White Dwarfs - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html",
+          "accessedOn": "2026-12-21",
+          "section": "White Dwarfs",
+          "supportedClaims": [
+            "A low or medium mass star, below about 8 times the Sun's mass, becomes a white dwarf; stars with a lot of mass may become black holes or neutron stars."
+          ]
+        }
+      ],
+      "notes": "Sun's future (red giant, engulfing inner planets, white dwarf) from NASA Sun facts; the under-8-solar-mass white dwarf rule from Imagine the Universe White Dwarfs."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Sun will end its life by exploding as a supernova.",
+    "isTrue": false,
+    "correctedStatement": "The Sun is not massive enough to explode; after a red giant stage it will become a white dwarf."
+  },
+  {
+    "id": "fof-0018",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "Moon's rotation",
+    "explanation": "The Moon turns once on its axis in exactly the time it takes to orbit Earth, about 27 days. Because the spin and the orbit match, the same side always faces us; a Moon that did not spin at all would show us all its sides.",
+    "fact": "You can act this out: circle a friend while turning your shoulders once per lap, and you will face them the whole time.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a subtle but accessible idea; many people conclude the Moon does not rotate.",
+      "sources": [
+        {
+          "title": "Moon Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth's Moon: Facts, Orbit and Rotation",
+          "supportedClaims": [
+            "The Moon rotates at the same rate that it revolves around Earth (synchronous rotation), completing an orbit and a spin in about 27 days, so the same hemisphere faces Earth."
+          ]
+        },
+        {
+          "title": "4.5 Phases and Motions of the Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-5-phases-and-motions-of-the-moon",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.5: Phases and Motions of the Moon",
+          "supportedClaims": [
+            "The Moon rotates on its axis in the same time it takes to revolve about Earth, so it keeps the same face toward Earth, which can be simulated by orbiting a person while turning once."
+          ]
+        }
+      ],
+      "notes": "Synchronous rotation and the 27-day period from NASA Moon facts; equal rotation and revolution and the roommate demonstration from OpenStax 4.5."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Moon spins on its axis, even though it always keeps the same face toward Earth.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0019",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "Gravitational lensing",
+    "explanation": "General relativity says all mass warps spacetime, so light passing any massive object bends a little. Stars, galaxies and whole galaxy clusters act as gravitational lenses, distorting and magnifying what lies behind them.",
+    "fact": "Light bending by massive objects was one of the key early tests that supported Einstein's general theory of relativity.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: plausible because black holes are famous for bending light, but the effect is general.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: gravitational lensing",
+          "supportedClaims": [
+            "Gravitational lensing occurs when a concentration of matter, such as a star or galaxy cluster, distorts and magnifies the light of more distant objects."
+          ]
+        },
+        {
+          "title": "24.3 Tests of General Relativity - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 24.3: Tests of General Relativity",
+          "supportedClaims": [
+            "Evidence for light rays being bent by massive objects was predicted by general relativity and is one of its tests."
+          ]
+        }
+      ],
+      "notes": "Lensing by stars and galaxy clusters from NASA glossary (gravitational lensing); light bending by massive objects as a test of general relativity from OpenStax 24.3."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Only black holes have enough gravity to bend light from objects behind them.",
+    "isTrue": false,
+    "correctedStatement": "Any concentration of mass, such as a star, a galaxy or a galaxy cluster, can bend and magnify light from more distant objects."
+  },
+  {
+    "id": "fof-0020",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "White dwarf size",
+    "explanation": "A white dwarf is the leftover core of a star like the Sun. It packs roughly the Sun's mass into a ball only slightly bigger than Earth, which makes it one of the densest forms of matter.",
+    "fact": "Only neutron stars and black holes are denser than white dwarfs.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: the \"dwarf\" name hints small, but the real scale (Earth-sized with a Sun's mass) takes reasoning.",
+      "sources": [
+        {
+          "title": "White Dwarfs - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html",
+          "accessedOn": "2026-12-21",
+          "section": "White Dwarfs",
+          "supportedClaims": [
+            "A typical white dwarf is about as massive as the Sun yet only slightly bigger than Earth, one of the densest forms of matter, surpassed only by neutron stars and black holes."
+          ]
+        },
+        {
+          "title": "23.1 The Death of Low-Mass Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.1: The Death of Low-Mass Stars",
+          "supportedClaims": [
+            "A dying low-mass star sheds its outer layers, leaving its core behind."
+          ]
+        }
+      ],
+      "notes": "Mass, size and density ranking from Imagine the Universe White Dwarfs; leftover-core origin from OpenStax 23.1 (low-mass star death)."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "A white dwarf star is about as big as the Sun.",
+    "isTrue": false,
+    "correctedStatement": "A white dwarf can hold about as much mass as the Sun, but it is only slightly larger than Earth."
+  }
+]

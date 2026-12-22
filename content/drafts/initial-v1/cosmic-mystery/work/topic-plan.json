@@ -1,0 +1,1235 @@
+{
+  "topicTotals": {
+    "planetary": 42,
+    "exploration": 13,
+    "stellar_physics": 35,
+    "observation": 22,
+    "galaxies": 25,
+    "solar": 10,
+    "gravity": 20,
+    "cosmology": 15,
+    "compact_objects": 18
+  },
+  "batches": [
+    [
+      {
+        "id": "cm-0001",
+        "target": "Saturn",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0002",
+        "target": "Hubble",
+        "topic": "exploration",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0003",
+        "target": "Supernova",
+        "topic": "stellar_physics",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0004",
+        "target": "Mars",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0005",
+        "target": "Telescope",
+        "topic": "observation",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0006",
+        "target": "Jupiter",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0007",
+        "target": "Red dwarf",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0008",
+        "target": "Europa",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0009",
+        "target": "Elliptical galaxy",
+        "topic": "galaxies",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0010",
+        "target": "Redshift",
+        "topic": "observation",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0011",
+        "target": "Escape velocity",
+        "topic": "gravity",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0012",
+        "target": "White dwarf",
+        "topic": "compact_objects",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0013",
+        "target": "Protostar",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0014",
+        "target": "Aurora",
+        "topic": "solar",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0015",
+        "target": "Dark matter",
+        "topic": "cosmology",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0016",
+        "target": "Triangulum",
+        "topic": "galaxies",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0017",
+        "target": "Oort Cloud",
+        "topic": "planetary",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0018",
+        "target": "Magnetar",
+        "topic": "compact_objects",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0019",
+        "target": "Time dilation",
+        "topic": "gravity",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0020",
+        "target": "Inflation",
+        "topic": "cosmology",
+        "difficulty": "hard"
+      }
+    ],
+    [
+      {
+        "id": "cm-0021",
+        "target": "Milky Way",
+        "topic": "galaxies",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0022",
+        "target": "Sun",
+        "topic": "solar",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0023",
+        "target": "Gravity",
+        "topic": "gravity",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0024",
+        "target": "Moon",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0025",
+        "target": "Apollo 11",
+        "topic": "exploration",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0026",
+        "target": "Red giant",
+        "topic": "stellar_physics",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0027",
+        "target": "Io",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0028",
+        "target": "Magellanic Clouds",
+        "topic": "galaxies",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0029",
+        "target": "Cassini",
+        "topic": "exploration",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0030",
+        "target": "Main sequence",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0031",
+        "target": "Infrared",
+        "topic": "observation",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0032",
+        "target": "Microgravity",
+        "topic": "gravity",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0033",
+        "target": "Planetary nebula",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0034",
+        "target": "Pulsar",
+        "topic": "compact_objects",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0035",
+        "target": "Ganymede",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0036",
+        "target": "Brown dwarf",
+        "topic": "stellar_physics",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0037",
+        "target": "Blueshift",
+        "topic": "observation",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0038",
+        "target": "Starburst galaxy",
+        "topic": "galaxies",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0039",
+        "target": "Valles Marineris",
+        "topic": "planetary",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0040",
+        "target": "Spaghettification",
+        "topic": "compact_objects",
+        "difficulty": "hard"
+      }
+    ],
+    [
+      {
+        "id": "cm-0041",
+        "target": "Venus",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0042",
+        "target": "Light-year",
+        "topic": "observation",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0043",
+        "target": "Big Bang",
+        "topic": "cosmology",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0044",
+        "target": "Black hole",
+        "topic": "compact_objects",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0045",
+        "target": "Mercury",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0046",
+        "target": "Sputnik",
+        "topic": "exploration",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0047",
+        "target": "Irregular galaxy",
+        "topic": "galaxies",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0048",
+        "target": "Binary star",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0049",
+        "target": "Spectrum",
+        "topic": "observation",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0050",
+        "target": "Solar wind",
+        "topic": "solar",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0051",
+        "target": "Gravitational waves",
+        "topic": "gravity",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0052",
+        "target": "Dark energy",
+        "topic": "cosmology",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0053",
+        "target": "Enceladus",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0054",
+        "target": "Proxima Centauri",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0055",
+        "target": "Barred spiral",
+        "topic": "galaxies",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0056",
+        "target": "Gravitational lensing",
+        "topic": "gravity",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0057",
+        "target": "Cosmic web",
+        "topic": "cosmology",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0058",
+        "target": "Cepheid",
+        "topic": "stellar_physics",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0059",
+        "target": "Supercluster",
+        "topic": "galaxies",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0060",
+        "target": "Rogue planet",
+        "topic": "planetary",
+        "difficulty": "hard"
+      }
+    ],
+    [
+      {
+        "id": "cm-0061",
+        "target": "Nebula",
+        "topic": "stellar_physics",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0062",
+        "target": "Neptune",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0063",
+        "target": "Pluto",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0064",
+        "target": "Constellation",
+        "topic": "observation",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0065",
+        "target": "Andromeda",
+        "topic": "galaxies",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0066",
+        "target": "Satellite",
+        "topic": "exploration",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0067",
+        "target": "Quasar",
+        "topic": "compact_objects",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0068",
+        "target": "Transit",
+        "topic": "observation",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0069",
+        "target": "Nova",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0070",
+        "target": "Ceres",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0071",
+        "target": "Spacetime",
+        "topic": "gravity",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0072",
+        "target": "Local Group",
+        "topic": "galaxies",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0073",
+        "target": "New Horizons",
+        "topic": "exploration",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0074",
+        "target": "Crab Nebula",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0075",
+        "target": "Radio telescope",
+        "topic": "observation",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0076",
+        "target": "Hawking radiation",
+        "topic": "compact_objects",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0077",
+        "target": "Tidal locking",
+        "topic": "gravity",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0078",
+        "target": "Big Crunch",
+        "topic": "cosmology",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0079",
+        "target": "Adaptive optics",
+        "topic": "observation",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0080",
+        "target": "Active galaxy",
+        "topic": "galaxies",
+        "difficulty": "hard"
+      }
+    ],
+    [
+      {
+        "id": "cm-0081",
+        "target": "Polaris",
+        "topic": "stellar_physics",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0082",
+        "target": "Comet",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0083",
+        "target": "Asteroid belt",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0084",
+        "target": "Sunspot",
+        "topic": "solar",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0085",
+        "target": "Orbit",
+        "topic": "gravity",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0086",
+        "target": "Meteor",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0087",
+        "target": "Solar flare",
+        "topic": "solar",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0088",
+        "target": "Hubble constant",
+        "topic": "cosmology",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0089",
+        "target": "Kuiper Belt",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0090",
+        "target": "Vega",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0091",
+        "target": "Event horizon",
+        "topic": "compact_objects",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0092",
+        "target": "General relativity",
+        "topic": "gravity",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0093",
+        "target": "Galaxy cluster",
+        "topic": "galaxies",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0094",
+        "target": "Rigel",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0095",
+        "target": "Hot Jupiter",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0096",
+        "target": "Eta Carinae",
+        "topic": "stellar_physics",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0097",
+        "target": "Eris",
+        "topic": "planetary",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0098",
+        "target": "Kilonova",
+        "topic": "compact_objects",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0099",
+        "target": "Heliosphere",
+        "topic": "solar",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0100",
+        "target": "Lagrange point",
+        "topic": "gravity",
+        "difficulty": "hard"
+      }
+    ],
+    [
+      {
+        "id": "cm-0101",
+        "target": "Lunar eclipse",
+        "topic": "observation",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0102",
+        "target": "Astronaut",
+        "topic": "exploration",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0103",
+        "target": "Sirius",
+        "topic": "stellar_physics",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0104",
+        "target": "Uranus",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0105",
+        "target": "Crater",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0106",
+        "target": "Space station",
+        "topic": "exploration",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0107",
+        "target": "Astronomical unit",
+        "topic": "observation",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0108",
+        "target": "Globular cluster",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0109",
+        "target": "Whirlpool Galaxy",
+        "topic": "galaxies",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0110",
+        "target": "Gravity assist",
+        "topic": "gravity",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0111",
+        "target": "Sagittarius A*",
+        "topic": "compact_objects",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0112",
+        "target": "Eagle Nebula",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0113",
+        "target": "Triton",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0114",
+        "target": "Corona",
+        "topic": "solar",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0115",
+        "target": "Observable universe",
+        "topic": "cosmology",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0116",
+        "target": "Lenticular galaxy",
+        "topic": "galaxies",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0117",
+        "target": "Heat death",
+        "topic": "cosmology",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0118",
+        "target": "Cryovolcano",
+        "topic": "planetary",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0119",
+        "target": "Millisecond pulsar",
+        "topic": "compact_objects",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0120",
+        "target": "Eclipsing binary",
+        "topic": "stellar_physics",
+        "difficulty": "hard"
+      }
+    ],
+    [
+      {
+        "id": "cm-0121",
+        "target": "Betelgeuse",
+        "topic": "stellar_physics",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0122",
+        "target": "Spiral galaxy",
+        "topic": "galaxies",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0123",
+        "target": "Asteroid",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0124",
+        "target": "Big Dipper",
+        "topic": "observation",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0125",
+        "target": "Halley's Comet",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0126",
+        "target": "Voyager 1",
+        "topic": "exploration",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0127",
+        "target": "Doppler effect",
+        "topic": "observation",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0128",
+        "target": "Sombrero Galaxy",
+        "topic": "galaxies",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0129",
+        "target": "Kepler",
+        "topic": "exploration",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0130",
+        "target": "Alpha Centauri",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0131",
+        "target": "Geostationary orbit",
+        "topic": "gravity",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0132",
+        "target": "Phobos",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0133",
+        "target": "Ring Nebula",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0134",
+        "target": "Equinox",
+        "topic": "observation",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0135",
+        "target": "Singularity",
+        "topic": "compact_objects",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0136",
+        "target": "Molecular cloud",
+        "topic": "galaxies",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0137",
+        "target": "Occultation",
+        "topic": "observation",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0138",
+        "target": "Roche limit",
+        "topic": "gravity",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0139",
+        "target": "Dark ages",
+        "topic": "cosmology",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0140",
+        "target": "Shepherd moon",
+        "topic": "planetary",
+        "difficulty": "hard"
+      }
+    ],
+    [
+      {
+        "id": "cm-0141",
+        "target": "Pleiades",
+        "topic": "stellar_physics",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0142",
+        "target": "Meteorite",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0143",
+        "target": "Hydrogen",
+        "topic": "cosmology",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0144",
+        "target": "Neutron star",
+        "topic": "compact_objects",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0145",
+        "target": "Gas giant",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0146",
+        "target": "Lunar phases",
+        "topic": "observation",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0147",
+        "target": "Dwarf galaxy",
+        "topic": "galaxies",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0148",
+        "target": "Variable star",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0149",
+        "target": "Ice giant",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0150",
+        "target": "Photosphere",
+        "topic": "solar",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0151",
+        "target": "Free fall",
+        "topic": "gravity",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0152",
+        "target": "Deep field",
+        "topic": "cosmology",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0153",
+        "target": "Parallax",
+        "topic": "observation",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0154",
+        "target": "Open cluster",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0155",
+        "target": "Galaxy collision",
+        "topic": "galaxies",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0156",
+        "target": "Blazar",
+        "topic": "compact_objects",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0157",
+        "target": "Galactic year",
+        "topic": "galaxies",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0158",
+        "target": "Helium flash",
+        "topic": "stellar_physics",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0159",
+        "target": "Barycenter",
+        "topic": "gravity",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0160",
+        "target": "Standard candle",
+        "topic": "cosmology",
+        "difficulty": "hard"
+      }
+    ],
+    [
+      {
+        "id": "cm-0161",
+        "target": "Solar eclipse",
+        "topic": "solar",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0162",
+        "target": "Tides",
+        "topic": "gravity",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0163",
+        "target": "Exoplanet",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0164",
+        "target": "James Webb",
+        "topic": "exploration",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0165",
+        "target": "Orion Nebula",
+        "topic": "stellar_physics",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0166",
+        "target": "Galaxy",
+        "topic": "galaxies",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0167",
+        "target": "Super-Earth",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0168",
+        "target": "Accretion disk",
+        "topic": "compact_objects",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0169",
+        "target": "Red supergiant",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0170",
+        "target": "Kepler's laws",
+        "topic": "gravity",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0171",
+        "target": "Retrograde motion",
+        "topic": "observation",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0172",
+        "target": "Spiral arm",
+        "topic": "galaxies",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0173",
+        "target": "Rosetta",
+        "topic": "exploration",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0174",
+        "target": "Stellar wind",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0175",
+        "target": "Charon",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0176",
+        "target": "Deimos",
+        "topic": "planetary",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0177",
+        "target": "Relativistic jet",
+        "topic": "compact_objects",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0178",
+        "target": "Tuning fork",
+        "topic": "galaxies",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0179",
+        "target": "Cosmic rays",
+        "topic": "observation",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0180",
+        "target": "Iron",
+        "topic": "stellar_physics",
+        "difficulty": "hard"
+      }
+    ],
+    [
+      {
+        "id": "cm-0181",
+        "target": "Dwarf planet",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0182",
+        "target": "Titan",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0183",
+        "target": "Light pollution",
+        "topic": "observation",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0184",
+        "target": "Perseverance",
+        "topic": "exploration",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0185",
+        "target": "Nuclear fusion",
+        "topic": "stellar_physics",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0186",
+        "target": "Olympus Mons",
+        "topic": "planetary",
+        "difficulty": "easy"
+      },
+      {
+        "id": "cm-0187",
+        "target": "Solar cycle",
+        "topic": "solar",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0188",
+        "target": "Cosmic expansion",
+        "topic": "cosmology",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0189",
+        "target": "Antares",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0190",
+        "target": "Supernova remnant",
+        "topic": "compact_objects",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0191",
+        "target": "Perihelion",
+        "topic": "gravity",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0192",
+        "target": "Magnitude",
+        "topic": "observation",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0193",
+        "target": "Interstellar medium",
+        "topic": "galaxies",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0194",
+        "target": "Callisto",
+        "topic": "planetary",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0195",
+        "target": "Horsehead Nebula",
+        "topic": "stellar_physics",
+        "difficulty": "medium"
+      },
+      {
+        "id": "cm-0196",
+        "target": "Precession",
+        "topic": "gravity",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0197",
+        "target": "Ordinary matter",
+        "topic": "cosmology",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0198",
+        "target": "Planetesimal",
+        "topic": "planetary",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0199",
+        "target": "Black dwarf",
+        "topic": "compact_objects",
+        "difficulty": "hard"
+      },
+      {
+        "id": "cm-0200",
+        "target": "Galactic halo",
+        "topic": "galaxies",
+        "difficulty": "hard"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "cm-0041",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Venus",
+    "explanation": "Venus, second from the Sun, is close to Earth in size and makeup but wrapped in a thick atmosphere that traps heat in a runaway greenhouse effect, making it the hottest planet.",
+    "fact": "A single day on Venus lasts about 243 Earth days, longer than its year.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the hottest-planet clue identifies it for most players.",
+      "sources": [
+        {
+          "title": "Venus: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/venus/venus-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Venus Facts: Introduction; Orbit and Rotation",
+          "supportedClaims": [
+            "Venus is the second planet from the Sun and the hottest planet, sometimes called Earth's twin.",
+            "It spins slowly in the opposite direction from most planets.",
+            "A runaway greenhouse effect makes it the hottest planet.",
+            "A Venus day lasts 243 Earth days."
+          ]
+        }
+      ],
+      "notes": "Order, twin comparison, retrograde spin, heat and day length checked on NASA Venus facts. Mercury (closest to Sun, not hottest) rejected."
+    },
+    "clues": [
+      "This planet is similar to Earth in size and structure, and is sometimes called its twin.",
+      "It is the second planet from the Sun and spins slowly in the opposite direction from most planets.",
+      "A runaway greenhouse effect makes it the hottest planet in the solar system."
+    ],
+    "canonicalAnswer": "Venus",
+    "acceptedAnswers": [
+      "Venus",
+      "planet Venus"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "Mercury",
+      "Mars",
+      "Earth",
+      "Jupiter"
+    ]
+  },
+  {
+    "id": "cm-0042",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "Light-year",
+    "explanation": "A light-year is the distance light covers in a year, about 9.5 trillion kilometers (5.9 trillion miles). Because its name includes a unit of time, it is often mistaken for one.",
+    "fact": "If a star is 100 light-years away, the light we see tonight left it 100 years ago, so we see the star as it was then.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a household astronomy unit; the third clue defines it.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: light-year",
+          "supportedClaims": [
+            "A light-year is the distance light travels in a year, about 5.8 trillion miles."
+          ]
+        },
+        {
+          "title": "1.5 Consequences of Light Travel Time - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/1-5-consequences-of-light-travel-time",
+          "accessedOn": "2026-12-21",
+          "section": "1.5 Consequences of Light Travel Time",
+          "supportedClaims": [
+            "Light from a star 100 light-years away left it 100 years ago."
+          ]
+        }
+      ],
+      "notes": "Definition and look-back idea checked in NASA Universe glossary and OpenStax 1.5. Parsec (3.26 light-years) and astronomical unit rejected."
+    },
+    "clues": [
+      "Astronomers use this unit to describe the huge distances to stars.",
+      "Despite part of its name, it measures distance rather than time.",
+      "It equals how far light travels in one year, nearly 10 trillion kilometers."
+    ],
+    "canonicalAnswer": "Light-year",
+    "acceptedAnswers": [
+      "Light-year",
+      "light years",
+      "lightyear",
+      "lightyears",
+      "ly"
+    ],
+    "typoTolerantAliases": [
+      "Light-year",
+      "light years"
+    ],
+    "rejectedAnswers": [
+      "parsec",
+      "astronomical unit",
+      "speed of light",
+      "year"
+    ]
+  },
+  {
+    "id": "cm-0043",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "cosmology",
+    "answerLabel": "Big Bang",
+    "explanation": "The Big Bang model holds that the universe began about 13.8 billion years ago as a tiny, superdense, rapidly expanding fireball. It explains the expansion of space and the afterglow radiation we observe.",
+    "fact": "The Big Bang model also explains the ratio of hydrogen, helium and other light elements observed throughout the universe.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a household term; the third clue gives its explosive-sounding name.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: big bang",
+          "supportedClaims": [
+            "The big bang model postulates the universe originated as a tiny, superdense, rapidly expanding fireball about 13.8 billion years ago.",
+            "It explains the microwave background, the expansion of space and the ratio of light elements."
+          ]
+        }
+      ],
+      "notes": "Definition, age and supporting evidence checked in the NASA Universe glossary. Inflation (an early phase within the model) rejected."
+    },
+    "clues": [
+      "This widely accepted model explains how the universe began.",
+      "It says the cosmos started extremely hot and dense and has been expanding ever since.",
+      "Its name sounds like an explosion, and it happened about 13.8 billion years ago."
+    ],
+    "canonicalAnswer": "Big Bang",
+    "acceptedAnswers": [
+      "Big Bang",
+      "the Big Bang",
+      "Big Bang theory",
+      "big bang model"
+    ],
+    "typoTolerantAliases": [
+      "Big Bang",
+      "Big Bang theory"
+    ],
+    "rejectedAnswers": [
+      "inflation",
+      "Big Crunch",
+      "supernova",
+      "cosmic expansion"
+    ]
+  },
+  {
+    "id": "cm-0044",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "compact_objects",
+    "answerLabel": "Black hole",
+    "explanation": "A black hole has gravity so strong that, inside its event horizon, nothing, not even light, can escape. It is described only by its mass, spin and electric charge.",
+    "fact": "All black holes spin, and the fastest known one rotates more than 1,000 times per second.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the third clue is the classic definition.",
+      "sources": [
+        {
+          "title": "Black Holes - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Holes: overview; Spin",
+          "supportedClaims": [
+            "Gravity beneath the event horizon is strong enough that nothing, not even light, can escape.",
+            "All black holes spin; the fastest known exceeds 1,000 rotations per second."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: black hole",
+          "supportedClaims": [
+            "A black hole's gravity is so strong that not even light can escape; it is characterized by mass, rotation and charge."
+          ]
+        }
+      ],
+      "notes": "Definition and spin fact checked on NASA Black Holes and the Universe glossary. Neutron star (light escapes) and wormhole (hypothetical) rejected; \"black\" alone not accepted."
+    },
+    "clues": [
+      "This object is incredibly dense, packing a lot of mass into a small space.",
+      "Its gravity is so strong that beyond a certain boundary, nothing can climb back out.",
+      "Not even light can escape it, which is why it looks dark."
+    ],
+    "canonicalAnswer": "Black hole",
+    "acceptedAnswers": [
+      "Black hole",
+      "black holes",
+      "blackhole",
+      "blackholes"
+    ],
+    "typoTolerantAliases": [
+      "Black hole",
+      "black holes"
+    ],
+    "rejectedAnswers": [
+      "neutron star",
+      "wormhole",
+      "white dwarf",
+      "dark matter",
+      "quasar"
+    ]
+  },
+  {
+    "id": "cm-0045",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Mercury",
+    "explanation": "Mercury is the smallest planet and the nearest to the Sun. It completes an orbit every 88 days, moving faster than any other planet.",
+    "fact": "From Mercury's surface the Sun would look more than three times larger than it does from Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the third clue is decisive.",
+      "sources": [
+        {
+          "title": "Mercury: Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mercury/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mercury Facts: Introduction; Orbit and Rotation",
+          "supportedClaims": [
+            "Mercury is the smallest planet and nearest to the Sun, slightly larger than the Moon.",
+            "It orbits every 88 days, faster than any other planet.",
+            "From Mercury the Sun would look more than three times as large."
+          ]
+        }
+      ],
+      "notes": "Size, orbital period, speed and Sun appearance checked on NASA Mercury facts. Venus (hotter but farther) and Pluto (dwarf planet) rejected."
+    },
+    "clues": [
+      "This rocky planet is only slightly larger than Earth's Moon.",
+      "It races around the Sun every 88 days, faster than any other planet.",
+      "It is the smallest planet in the solar system and the one closest to the Sun."
+    ],
+    "canonicalAnswer": "Mercury",
+    "acceptedAnswers": [
+      "Mercury",
+      "planet Mercury"
+    ],
+    "typoTolerantAliases": [
+      "Mercury"
+    ],
+    "rejectedAnswers": [
+      "Venus",
+      "Mars",
+      "Moon",
+      "Pluto"
+    ]
+  },
+  {
+    "id": "cm-0046",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "exploration",
+    "answerLabel": "Sputnik",
+    "explanation": "Sputnik 1, launched by the Soviet Union on October 4, 1957, was the first artificial satellite. Its success shocked the world and began the space age.",
+    "fact": "Sputnik was a pressurized aluminum-alloy sphere, and one of its goals was to measure the density of the upper atmosphere from how long it stayed in orbit.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a landmark of space history; clue 2 and the name meaning settle it.",
+      "sources": [
+        {
+          "title": "Sputnik 1 - NASA",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/image-article/sputnik-1/",
+          "accessedOn": "2026-12-21",
+          "section": "Sputnik 1 (image article)",
+          "supportedClaims": [
+            "Sputnik 1 launched Oct. 4, 1957 and entered orbit, beginning the space age.",
+            "It was the first human-made object in space, launched by the Soviet Union.",
+            "Sputnik meant \"fellow traveler\".",
+            "It was an aluminum-alloy sphere; one objective was measuring atmospheric density from its orbital lifetime."
+          ]
+        }
+      ],
+      "notes": "Date, first artificial satellite, name meaning and design checked on NASA \"Sputnik 1\". Explorer 1 (first US satellite) and Vostok (first crewed flight) rejected."
+    },
+    "clues": [
+      "This small metal sphere was launched by the Soviet Union.",
+      "On October 4, 1957, it became the first human-made object to orbit Earth.",
+      "Its launch started the space age, and its Russian name means \"fellow traveler.\""
+    ],
+    "canonicalAnswer": "Sputnik",
+    "acceptedAnswers": [
+      "Sputnik",
+      "Sputnik 1",
+      "Sputnik I",
+      "Sputnik one"
+    ],
+    "typoTolerantAliases": [
+      "Sputnik"
+    ],
+    "rejectedAnswers": [
+      "Vostok",
+      "Explorer 1",
+      "Vanguard",
+      "Apollo 11",
+      "Mir"
+    ]
+  },
+  {
+    "id": "cm-0047",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Irregular galaxy",
+    "explanation": "Irregular galaxies lack the organized structure of spirals or ellipticals. They are often small and gas-rich, and the Large and Small Magellanic Clouds are well-known nearby examples.",
+    "fact": "Many smaller galaxies have irregular shapes, while most large galaxies are either spirals or ellipticals.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: galaxy-shape vocabulary; the \"shapeless\" clue is generous.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: irregular galaxy",
+          "supportedClaims": [
+            "Irregular galaxies are usually rich in interstellar dust and gas.",
+            "The Large and Small Magellanic Clouds are nearby irregular galaxies."
+          ]
+        },
+        {
+          "title": "26.2 Types of Galaxies - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/26-2-types-of-galaxies",
+          "accessedOn": "2026-12-21",
+          "section": "26.2 Types of Galaxies",
+          "supportedClaims": [
+            "Larger galaxies are mostly spirals or ellipticals; many smaller galaxies are irregular."
+          ]
+        }
+      ],
+      "notes": "Gas-rich nature and Magellanic examples from NASA Universe glossary; basic classes from OpenStax 26.2. Spiral/elliptical rejected."
+    },
+    "clues": [
+      "This kind of galaxy is usually rich in gas and dust.",
+      "It has no clear spiral arms or smooth oval shape.",
+      "It looks chaotic and shapeless; the Magellanic Clouds are nearby examples."
+    ],
+    "canonicalAnswer": "Irregular galaxy",
+    "acceptedAnswers": [
+      "Irregular galaxy",
+      "irregular",
+      "irregulars",
+      "irregular galaxies",
+      "dwarf irregular"
+    ],
+    "typoTolerantAliases": [
+      "Irregular galaxy"
+    ],
+    "rejectedAnswers": [
+      "spiral galaxy",
+      "elliptical galaxy",
+      "lenticular galaxy",
+      "starburst galaxy"
+    ]
+  },
+  {
+    "id": "cm-0048",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Binary star",
+    "explanation": "A binary star is a pair of stars gravitationally bound and orbiting their common center of mass. Measuring their orbits lets astronomers calculate the stars' masses.",
+    "fact": "Binary stars are the main way astronomers measure stellar masses, using the same physics that gives the Sun's mass from planetary orbits.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: the two-star clue is plain, but the term needs recall.",
+      "sources": [
+        {
+          "title": "18.2 Measuring Stellar Masses - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses",
+          "accessedOn": "2026-12-21",
+          "section": "18.2 Measuring Stellar Masses",
+          "supportedClaims": [
+            "About half the stars are binary stars, two stars orbiting each other bound by gravity.",
+            "Their masses can be calculated from their orbits."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: binary star",
+          "supportedClaims": [
+            "A binary star is two stars gravitationally bound orbiting their common center of mass."
+          ]
+        }
+      ],
+      "notes": "Definition and half-of-stars estimate checked in OpenStax 18.2 and NASA glossary. \"Double star\" accepted as common usage (though some double stars are only chance alignments). Eclipsing binary rejected as a specific subtype."
+    },
+    "clues": [
+      "About half of all stars are thought to live this way.",
+      "It consists of two stars held together by gravity.",
+      "The pair orbit a shared center of mass, which lets astronomers weigh the stars."
+    ],
+    "canonicalAnswer": "Binary star",
+    "acceptedAnswers": [
+      "Binary star",
+      "binary stars",
+      "binary",
+      "binary system",
+      "binary star system",
+      "double star"
+    ],
+    "typoTolerantAliases": [
+      "Binary star",
+      "binary system"
+    ],
+    "rejectedAnswers": [
+      "star cluster",
+      "variable star",
+      "eclipsing binary",
+      "triple star"
+    ]
+  },
+  {
+    "id": "cm-0049",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Spectrum",
+    "explanation": "A spectrum shows light spread out by wavelength. Passing white light through a prism, or sunlight through raindrops in a rainbow, separates it into a band of colors that astronomers study with spectrometers.",
+    "fact": "The instrument astronomers use to spread light out and record its spectrum is called a spectrometer or spectrograph.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a familiar word, but connecting it to astronomy takes a moment; the rainbow clue helps.",
+      "sources": [
+        {
+          "title": "5.3 Spectroscopy in Astronomy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy",
+          "accessedOn": "2026-12-21",
+          "section": "5.3 Spectroscopy in Astronomy: Properties of Light",
+          "supportedClaims": [
+            "White light through a prism forms a rainbow-colored band called a continuous spectrum.",
+            "A rainbow forms by dispersion through raindrops.",
+            "The instrument that forms the spectrum is a spectrometer."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: spectrum",
+          "supportedClaims": [
+            "A spectrum shows the distribution of light by wavelength captured by a spectrometer or spectrograph."
+          ]
+        }
+      ],
+      "notes": "Prism, rainbow and spectrometer claims checked in OpenStax 5.3 and NASA glossary. \"Electromagnetic spectrum\" accepted as a natural longer answer. Prism (the tool) and rainbow (one example) rejected."
+    },
+    "clues": [
+      "Astronomers split starlight into this to learn what the star is made of.",
+      "A prism produces one by spreading white light into its colors.",
+      "A rainbow in the sky is a natural example of this band of colors."
+    ],
+    "canonicalAnswer": "Spectrum",
+    "acceptedAnswers": [
+      "Spectrum",
+      "spectra",
+      "light spectrum",
+      "electromagnetic spectrum"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "prism",
+      "spectrometer",
+      "redshift",
+      "rainbow"
+    ]
+  },
+  {
+    "id": "cm-0050",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "Solar wind",
+    "explanation": "The solar wind is a steady outflow of charged particles from the Sun's hot outer atmosphere. When it reaches Earth it squeezes and stretches the magnetosphere and feeds space weather.",
+    "fact": "Gaps in the Sun's magnetic field called coronal holes let the solar wind stream away especially freely.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: common space-weather term; the description in clue 2 is fairly direct.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: solar wind, stellar wind",
+          "supportedClaims": [
+            "The solar wind is a constant outflow of charged particles, mainly protons and electrons, with magnetic fields, streaming off the Sun in all directions."
+          ]
+        },
+        {
+          "title": "15.4 Space Weather - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/15-4-space-weather",
+          "accessedOn": "2026-12-21",
+          "section": "15.4 Space Weather",
+          "supportedClaims": [
+            "Coronal holes let the solar wind flow freely away from the Sun.",
+            "The solar wind makes Earth's magnetosphere contract and expand."
+          ]
+        }
+      ],
+      "notes": "Composition and effects checked in NASA glossary, OpenStax 15.1 and 15.4. Solar flare (sudden burst) and coronal mass ejections (eruptions) rejected; stellar wind rejected as the general term for other stars."
+    },
+    "clues": [
+      "This flows away from the Sun constantly, in all directions.",
+      "It is a stream of charged particles, mostly protons and electrons, carrying magnetic fields.",
+      "When it buffets Earth's magnetic field, it can help spark auroras."
+    ],
+    "canonicalAnswer": "Solar wind",
+    "acceptedAnswers": [
+      "Solar wind",
+      "solar winds",
+      "the solar wind"
+    ],
+    "typoTolerantAliases": [
+      "Solar wind"
+    ],
+    "rejectedAnswers": [
+      "solar flare",
+      "stellar wind",
+      "cosmic rays",
+      "aurora",
+      "coronal mass ejection"
+    ]
+  },
+  {
+    "id": "cm-0051",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "gravity",
+    "answerLabel": "Gravitational waves",
+    "explanation": "Gravitational waves are ripples in spacetime from accelerating masses, predicted by general relativity. LIGO first caught them in 2015, from two black holes merging.",
+    "fact": "LIGO detects these waves using two 4-kilometer-long, L-shaped arms in which laser light measures tiny stretches and squeezes of space.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: widely reported discovery; the LIGO clue is decisive.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: gravitational waves",
+          "supportedClaims": [
+            "Gravitational waves are ripples in space-time caused by accelerating massive objects, first directly detected from merging black holes or neutron stars."
+          ]
+        },
+        {
+          "title": "24.7 Gravitational Wave Astronomy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy",
+          "accessedOn": "2026-12-21",
+          "section": "24.7 Gravitational Wave Astronomy",
+          "supportedClaims": [
+            "Advanced LIGO began operating in 2015 and almost immediately detected gravitational waves from merging black holes.",
+            "Each LIGO station has two 4-kilometer arms in an L shape."
+          ]
+        }
+      ],
+      "notes": "Definition and first detection checked in NASA glossary and OpenStax 24.7. \"Gravity waves\" accepted as the common informal name (in meteorology it means something else, but in this context the meaning is clear). Gravitational lensing rejected."
+    },
+    "clues": [
+      "Einstein's general relativity predicted these.",
+      "They are ripples in spacetime produced when massive objects accelerate, such as merging black holes.",
+      "The LIGO observatories first directly detected them in 2015."
+    ],
+    "canonicalAnswer": "Gravitational waves",
+    "acceptedAnswers": [
+      "Gravitational waves",
+      "gravitational wave",
+      "gravity waves",
+      "gravity wave"
+    ],
+    "typoTolerantAliases": [
+      "Gravitational waves",
+      "gravitational wave"
+    ],
+    "rejectedAnswers": [
+      "gravitational lensing",
+      "radio waves",
+      "cosmic rays",
+      "time dilation"
+    ]
+  },
+  {
+    "id": "cm-0052",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "cosmology",
+    "answerLabel": "Dark energy",
+    "explanation": "Dark energy is the unknown cause of cosmic acceleration: the universe's expansion is speeding up. It accounts for roughly 68 to 70 percent of the universe's total energy content.",
+    "fact": "Dark energy was inferred in 1998, when two teams found that distant supernovae looked dimmer than expected for a steadily expanding universe.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a familiar cosmology term; the accelerating-expansion clue is the signature.",
+      "sources": [
+        {
+          "title": "What is Dark Energy? Inside Our Accelerating, Expanding Universe - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dark-energy/",
+          "accessedOn": "2026-12-21",
+          "section": "What is Dark Energy?: A Brief History",
+          "supportedClaims": [
+            "We do not know what dark energy is, but it makes the universe expand at an accelerating rate.",
+            "About 68.3 to 70% of the universe is dark energy.",
+            "In 1998 two teams found distant supernovae dimmer than expected."
+          ]
+        }
+      ],
+      "notes": "Acceleration, share and 1998 discovery checked on NASA \"What is Dark Energy?\". Dark matter (clumps, attracts) rejected."
+    },
+    "clues": [
+      "Scientists still do not know what this is.",
+      "It is causing the expansion of the universe to speed up.",
+      "It makes up roughly 68 to 70 percent of the universe, and its name sounds like a mysterious power source."
+    ],
+    "canonicalAnswer": "Dark energy",
+    "acceptedAnswers": [
+      "Dark energy",
+      "darkenergy"
+    ],
+    "typoTolerantAliases": [
+      "Dark energy"
+    ],
+    "rejectedAnswers": [
+      "dark matter",
+      "antimatter",
+      "gravity",
+      "vacuum"
+    ]
+  },
+  {
+    "id": "cm-0053",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Enceladus",
+    "explanation": "Enceladus is a small, icy moon of Saturn whose geysers vent its subsurface saltwater ocean into space. Samples from the plumes show it has most of the chemical ingredients needed for life.",
+    "fact": "Unlike other ocean moons, Enceladus sprays its ocean into space, so a spacecraft can sample it without landing or drilling.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: an increasingly famous ocean moon; the Saturn clue separates it from Europa.",
+      "sources": [
+        {
+          "title": "Enceladus - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+          "accessedOn": "2026-12-21",
+          "section": "Enceladus: Overview",
+          "supportedClaims": [
+            "Saturn's moon Enceladus is a small icy world with geyser-like jets of water vapor and ice.",
+            "Its subsurface saltwater ocean could be a habitat for life.",
+            "Enceladus sprays its ocean into space where spacecraft can sample it; samples show most of the chemical ingredients for life."
+          ]
+        }
+      ],
+      "notes": "Ocean, geysers and habitability ingredients checked on NASA Enceladus. Europa (Jupiter) rejected; the plume and Saturn clues distinguish them."
+    },
+    "clues": [
+      "This small, icy moon has a salty ocean hidden beneath its frozen shell.",
+      "Geyser-like jets spray water vapor and ice from it into space, where spacecraft can sample them.",
+      "It orbits Saturn and is considered a possible habitat for life."
+    ],
+    "canonicalAnswer": "Enceladus",
+    "acceptedAnswers": [
+      "Enceladus",
+      "Saturn's moon Enceladus"
+    ],
+    "typoTolerantAliases": [
+      "Enceladus"
+    ],
+    "rejectedAnswers": [
+      "Europa",
+      "Titan",
+      "Ganymede",
+      "Triton"
+    ]
+  },
+  {
+    "id": "cm-0054",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Proxima Centauri",
+    "explanation": "Proxima Centauri is a red dwarf just over 4 light-years away, the closest star to the Sun. It belongs to the Alpha Centauri system but is far too dim to see with the naked eye.",
+    "fact": "Proxima Centauri has at least one planet, a little more massive than Earth, that orbits in about 11 days and may lie in the star's habitable zone.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: famous as the closest star; the third clue states it outright.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Types of Stars: Red Dwarfs",
+          "supportedClaims": [
+            "Proxima Centauri, our closest stellar neighbor, is a red dwarf just over 4 light-years away in Centaurus."
+          ]
+        },
+        {
+          "title": "18.1 A Stellar Census - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/18-1-a-stellar-census",
+          "accessedOn": "2026-12-21",
+          "section": "18.1 A Stellar Census",
+          "supportedClaims": [
+            "Proxima Centauri, nearest of three close stars in one system, cannot be seen without a telescope."
+          ]
+        },
+        {
+          "title": "30.3 Searching for Life beyond Earth - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/30-3-searching-for-life-beyond-earth",
+          "accessedOn": "2026-12-21",
+          "section": "30.3 Searching for Life beyond Earth",
+          "supportedClaims": [
+            "Proxima Centauri has a planet of at least 1.3 Earth masses orbiting in about 11 days, possibly in the habitable zone."
+          ]
+        }
+      ],
+      "notes": "Distance, type, invisibility to the naked eye and planet checked on NASA star types, OpenStax 18.1 and 30.3. Alpha Centauri (the bright pair) rejected; \"Alpha Centauri C\" accepted as its designation."
+    },
+    "clues": [
+      "This faint star cannot be seen without a telescope, despite being very close to us.",
+      "It is a red dwarf just over 4 light-years away in the southern sky.",
+      "It is the nearest star to the Sun, part of a triple system with a famous bright pair."
+    ],
+    "canonicalAnswer": "Proxima Centauri",
+    "acceptedAnswers": [
+      "Proxima Centauri",
+      "Proxima",
+      "Alpha Centauri C"
+    ],
+    "typoTolerantAliases": [
+      "Proxima Centauri"
+    ],
+    "rejectedAnswers": [
+      "Alpha Centauri",
+      "Sirius",
+      "Barnard's Star",
+      "Rigil Kentaurus",
+      "Sun"
+    ]
+  },
+  {
+    "id": "cm-0055",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Barred spiral",
+    "explanation": "Barred spirals have a bright bar of stars, gas and dust across their centers, with spiral arms beginning near the bar's ends. The Milky Way and Andromeda are both barred spirals.",
+    "fact": "Barred spirals make up about two-thirds of spiral galaxies, and scientists think a bar may mark a galaxy that has reached full maturity.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs galaxy-type recall; the Milky Way clue helps.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxy Types: Spiral Galaxies",
+          "supportedClaims": [
+            "The Milky Way and Andromeda belong to the subtype barred spirals, about two-thirds of spirals.",
+            "Barred spirals have ribbons of stars, gas and dust across their centers.",
+            "A bar may indicate a galaxy has reached full maturity."
+          ]
+        }
+      ],
+      "notes": "Bar description, two-thirds share and maturity idea checked on NASA galaxy types. Plain \"spiral galaxy\" rejected as the broader class since clue 2 specifies the bar."
+    },
+    "clues": [
+      "This is a common subtype of a familiar galaxy shape.",
+      "A straight band of stars, gas and dust cuts across its center, with arms winding out from its ends.",
+      "Both the Milky Way and Andromeda are this kind of galaxy."
+    ],
+    "canonicalAnswer": "Barred spiral",
+    "acceptedAnswers": [
+      "Barred spiral",
+      "barred spiral galaxy",
+      "barred spirals",
+      "barred spiral galaxies",
+      "barred galaxy"
+    ],
+    "typoTolerantAliases": [
+      "Barred spiral",
+      "barred spiral galaxy"
+    ],
+    "rejectedAnswers": [
+      "spiral galaxy",
+      "elliptical galaxy",
+      "lenticular galaxy",
+      "ring galaxy"
+    ]
+  },
+  {
+    "id": "cm-0056",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "Gravitational lensing",
+    "explanation": "Mass curves spacetime, so light passing a massive object such as a galaxy cluster is bent. The foreground mass acts like a lens, distorting and magnifying more distant galaxies.",
+    "fact": "Lensing lets astronomers map dark matter, because the amount of bending reveals all the mass in a cluster, visible or not.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a relativity effect, but \"natural telescope\" and \"magnify\" point toward the lens idea.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: gravitational lensing",
+          "supportedClaims": [
+            "A concentration of matter such as a galaxy cluster distorts and magnifies light from more distant objects."
+          ]
+        },
+        {
+          "title": "28.4 The Challenge of Dark Matter - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter",
+          "accessedOn": "2026-12-21",
+          "section": "28.4 The Challenge of Dark Matter",
+          "supportedClaims": [
+            "Mass bends spacetime and light follows the bends; lensing measures cluster masses in agreement with galaxy velocities."
+          ]
+        },
+        {
+          "title": "Dark Matter - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dark-matter/",
+          "accessedOn": "2026-12-21",
+          "section": "Dark Matter: Evidence",
+          "supportedClaims": [
+            "Mass warps spacetime, creating warped and magnified images of background galaxies."
+          ]
+        }
+      ],
+      "notes": "Definition from NASA glossary; mechanism and dark-matter mapping in OpenStax 28.4 and NASA Dark Matter. Einstein ring rejected as one specific shape the effect can produce; gravitational waves rejected."
+    },
+    "clues": [
+      "This effect lets astronomers use a massive object as a natural telescope.",
+      "Mass bends spacetime, so light from a more distant object is bent as it passes by.",
+      "A galaxy cluster can distort and magnify background galaxies this way, sometimes into arcs and rings."
+    ],
+    "canonicalAnswer": "Gravitational lensing",
+    "acceptedAnswers": [
+      "Gravitational lensing",
+      "gravitational lens",
+      "gravitational lenses",
+      "lensing",
+      "gravity lensing",
+      "gravitational lensing effect"
+    ],
+    "typoTolerantAliases": [
+      "Gravitational lensing",
+      "gravitational lens"
+    ],
+    "rejectedAnswers": [
+      "gravitational waves",
+      "redshift",
+      "refraction",
+      "time dilation",
+      "Einstein ring"
+    ]
+  },
+  {
+    "id": "cm-0057",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "cosmology",
+    "answerLabel": "Cosmic web",
+    "explanation": "On the largest scales, galaxies are not spread evenly. Superclusters, filaments and walls surround huge voids, forming a network astronomers call the cosmic web.",
+    "fact": "Superclusters, the strands of this web, are not gravitationally bound as single objects; they are loose collections of galaxy groups and clusters.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: an abstract large-scale concept; the spider clue is generous.",
+      "sources": [
+        {
+          "title": "Galaxies - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxies: groups, clusters and superclusters",
+          "supportedClaims": [
+            "Superclusters, voids, walls of galaxies and other structures make up the cosmic web.",
+            "Superclusters are not gravitationally bound."
+          ]
+        },
+        {
+          "title": "28.5 The Formation and Evolution of Galaxies and Structure in the Universe - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/28-5-the-formation-and-evolution-of-galaxies-and-structure-in-the-universe",
+          "accessedOn": "2026-12-21",
+          "section": "28.5 The Formation and Evolution of Galaxies and Structure in the Universe",
+          "supportedClaims": [
+            "Galaxies form large filaments surrounding voids."
+          ]
+        }
+      ],
+      "notes": "Term and components checked on NASA Galaxies; filaments and voids in OpenStax 28.5. Supercluster rejected as one component of the web."
+    },
+    "clues": [
+      "This describes the largest pattern of matter in the universe.",
+      "Galaxies are strung along enormous filaments and walls surrounding vast, nearly empty voids.",
+      "The overall structure looks like a gigantic spider's creation spanning the cosmos."
+    ],
+    "canonicalAnswer": "Cosmic web",
+    "acceptedAnswers": [
+      "Cosmic web",
+      "the cosmic web"
+    ],
+    "typoTolerantAliases": [
+      "Cosmic web"
+    ],
+    "rejectedAnswers": [
+      "supercluster",
+      "Local Group",
+      "galaxy cluster",
+      "observable universe",
+      "void"
+    ]
+  },
+  {
+    "id": "cm-0058",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Cepheid",
+    "explanation": "Cepheid variables pulsate in size and brightness. Because their pulsation period reveals their true luminosity, comparing it with apparent brightness gives their distance.",
+    "fact": "Henrietta Leavitt found the period-luminosity link while studying variable stars in the Magellanic Clouds, working as a low-paid assistant at Harvard College Observatory.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a specialist-sounding name; the Leavitt and Cephei clues give it away.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: Cepheid",
+          "supportedClaims": [
+            "A Cepheid undergoes repeating brightness cycles as it expands and contracts; the cycle length relates to its luminosity."
+          ]
+        },
+        {
+          "title": "19.3 Variable Stars: One Key to Cosmic Distances - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/19-3-variable-stars-one-key-to-cosmic-distances",
+          "accessedOn": "2026-12-21",
+          "section": "19.3 Variable Stars: One Key to Cosmic Distances",
+          "supportedClaims": [
+            "Henrietta Leavitt discovered the period-luminosity relation in 1908 at Harvard College Observatory.",
+            "She studied variables in the Large and Small Magellanic Clouds."
+          ]
+        }
+      ],
+      "notes": "Pulsation and period-luminosity relation checked in NASA glossary and OpenStax 19.3. Clue 3 name origin (Delta Cephei) is standard nomenclature; \"Cephei\" does not leak the accepted answers. RR Lyrae (another pulsator) and \"standard candle\" (the broader class) rejected."
+    },
+    "clues": [
+      "This kind of star regularly brightens and dims as it expands and contracts.",
+      "Its true brightness is tied to the length of its pulsation cycle, a link found by Henrietta Leavitt in 1908.",
+      "It is a key cosmic yardstick, named after the star Delta Cephei."
+    ],
+    "canonicalAnswer": "Cepheid",
+    "acceptedAnswers": [
+      "Cepheid",
+      "Cepheids",
+      "Cepheid variable",
+      "Cepheid variables",
+      "Cepheid star",
+      "Cepheid variable star"
+    ],
+    "typoTolerantAliases": [
+      "Cepheid variable",
+      "Cepheid variables"
+    ],
+    "rejectedAnswers": [
+      "RR Lyrae",
+      "pulsar",
+      "nova",
+      "eclipsing binary",
+      "standard candle"
+    ]
+  },
+  {
+    "id": "cm-0059",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "Supercluster",
+    "explanation": "Galaxy groups and clusters gather into superclusters, enormous filamentary collections that are not gravitationally bound. The Local Group lies in the Virgo Supercluster.",
+    "fact": "Mapping showed superclusters form vast arcs, which OpenStax compares to inkblots splattered across a page.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: large-scale structure vocabulary; the Virgo clue and \"super\" scale hint make it reachable.",
+      "sources": [
+        {
+          "title": "28.3 The Distribution of Galaxies in Space - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space",
+          "accessedOn": "2026-12-21",
+          "section": "28.3 The Distribution of Galaxies in Space",
+          "supportedClaims": [
+            "Clusters are found in huge filamentary superclusters that look like arcs of inkblots.",
+            "The Local Group is part of the Virgo Supercluster."
+          ]
+        },
+        {
+          "title": "Galaxies - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxies: groups, clusters and superclusters",
+          "supportedClaims": [
+            "Groups and clusters can be arranged in superclusters, which are not gravitationally bound."
+          ]
+        }
+      ],
+      "notes": "Structure and Virgo membership checked in OpenStax 28.3 and NASA Galaxies. Galaxy cluster (smaller, bound) and cosmic web (the whole network) rejected."
+    },
+    "clues": [
+      "This is one of the largest structures in the universe.",
+      "It is a huge, loose grouping of many galaxy groups and clusters, not held together as a single unit.",
+      "Our Local Group belongs to one named after Virgo."
+    ],
+    "canonicalAnswer": "Supercluster",
+    "acceptedAnswers": [
+      "Supercluster",
+      "superclusters",
+      "galaxy supercluster",
+      "supercluster of galaxies"
+    ],
+    "typoTolerantAliases": [
+      "Supercluster",
+      "superclusters"
+    ],
+    "rejectedAnswers": [
+      "galaxy cluster",
+      "Local Group",
+      "cosmic web",
+      "globular cluster"
+    ]
+  },
+  {
+    "id": "cm-0060",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Rogue planet",
+    "explanation": "A rogue planet is a free-floating planetary-mass object that orbits no star. Such worlds may form like planets and then be ejected, or form alone like tiny stars.",
+    "fact": "NASA describes our galaxy as home to trillions of worlds, most of which may drift through space as rogue planets rather than orbiting stars.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a newer concept, but \"untethered\" and \"outlaw\" are generous hints.",
+      "sources": [
+        {
+          "title": "Rogue Planets - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/roman-space-telescope/rogue-planets/",
+          "accessedOn": "2026-12-21",
+          "section": "Roman: Rogue Planets",
+          "supportedClaims": [
+            "The galaxy is home to trillions of worlds, most drifting untethered to a star as rogue planets.",
+            "Rogue planets don't orbit a star."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: isolated planetary-mass object",
+          "supportedClaims": [
+            "An isolated planetary-mass object has a planet's mass but does not orbit a star; some may be free-floating planets."
+          ]
+        }
+      ],
+      "notes": "Definition and abundance checked on NASA Roman \"Rogue Planets\" and the Universe glossary (isolated planetary-mass object). Brown dwarf rejected; the glossary notes some free-floating objects may be brown dwarfs, so clues stress planetary mass."
+    },
+    "clues": [
+      "This kind of world has the mass of a planet.",
+      "It does not orbit any star, drifting alone through the galaxy.",
+      "NASA expects its Roman telescope to find many of these untethered, wandering worlds, whose name suggests an outlaw."
+    ],
+    "canonicalAnswer": "Rogue planet",
+    "acceptedAnswers": [
+      "Rogue planet",
+      "rogue planets",
+      "free-floating planet",
+      "free-floating planets",
+      "rogue world",
+      "orphan planet",
+      "nomad planet"
+    ],
+    "typoTolerantAliases": [
+      "Rogue planet",
+      "free floating planet"
+    ],
+    "rejectedAnswers": [
+      "brown dwarf",
+      "exoplanet",
+      "dwarf planet",
+      "comet",
+      "hot Jupiter"
+    ]
+  }
+]

@@ -1,0 +1,1910 @@
+{
+  "hubble-m1": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+    "title": "Messier 1 (The Crab Nebula) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4591
+  },
+  "hubble-m31": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+    "title": "Messier 31 (The Andromeda Galaxy) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8532
+  },
+  "hubble-m33": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/",
+    "title": "Messier 33 (The Triangulum Galaxy) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 6237
+  },
+  "hubble-m82": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+    "title": "Messier 82 (The Cigar Galaxy) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4971
+  },
+  "imagine-black-holes": {
+    "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html",
+    "finalUrl": "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html",
+    "title": "National Aeronautics and Space Administration - Imagine the Universe!",
+    "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7546
+  },
+  "imagine-dwarfs": {
+    "url": "https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html",
+    "finalUrl": "https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html",
+    "title": "National Aeronautics and Space Administration - Imagine the Universe!",
+    "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7704
+  },
+  "imagine-neutron-stars": {
+    "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+    "finalUrl": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+    "title": "National Aeronautics and Space Administration - Imagine the Universe!",
+    "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 5371
+  },
+  "imagine-supernovae": {
+    "url": "https://imagine.gsfc.nasa.gov/science/objects/supernovae1.html",
+    "finalUrl": "https://imagine.gsfc.nasa.gov/science/objects/supernovae1.html",
+    "title": "National Aeronautics and Space Administration - Imagine the Universe!",
+    "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4795
+  },
+  "nasa-apollo11": {
+    "url": "https://www.nasa.gov/mission/apollo-11/",
+    "finalUrl": "https://www.nasa.gov/mission/apollo-11/",
+    "title": "Apollo 11 - NASA",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7920
+  },
+  "nasa-asteroids": {
+    "url": "https://science.nasa.gov/solar-system/asteroids/",
+    "finalUrl": "https://science.nasa.gov/solar-system/asteroids/",
+    "title": "Asteroids",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2061
+  },
+  "nasa-auroras": {
+    "url": "https://science.nasa.gov/sun/auroras/",
+    "finalUrl": "https://science.nasa.gov/sun/auroras/",
+    "title": "Auroras - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 19455
+  },
+  "nasa-bh-anatomy": {
+    "url": "https://science.nasa.gov/universe/black-holes/anatomy/",
+    "finalUrl": "https://science.nasa.gov/universe/black-holes/anatomy/",
+    "title": "Anatomy - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 5892
+  },
+  "nasa-bh-types": {
+    "url": "https://science.nasa.gov/universe/black-holes/types/",
+    "finalUrl": "https://science.nasa.gov/universe/black-holes/types/",
+    "title": "Types - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 5585
+  },
+  "nasa-black-holes": {
+    "url": "https://science.nasa.gov/universe/black-holes/",
+    "finalUrl": "https://science.nasa.gov/universe/black-holes/",
+    "title": "Black Holes - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4815
+  },
+  "nasa-cassini": {
+    "url": "https://science.nasa.gov/mission/cassini/",
+    "finalUrl": "https://science.nasa.gov/mission/cassini/",
+    "title": "Cassini-Huygens - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4700
+  },
+  "nasa-ceres": {
+    "url": "https://science.nasa.gov/dwarf-planets/ceres/",
+    "finalUrl": "https://science.nasa.gov/dwarf-planets/ceres/",
+    "title": "Ceres",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2271
+  },
+  "nasa-comets": {
+    "url": "https://science.nasa.gov/solar-system/comets/",
+    "finalUrl": "https://science.nasa.gov/solar-system/comets/",
+    "title": "Comets",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 1905
+  },
+  "nasa-dark-energy": {
+    "url": "https://science.nasa.gov/dark-energy/",
+    "finalUrl": "https://science.nasa.gov/dark-energy/",
+    "title": "What is Dark Energy? Inside Our Accelerating, Expanding Universe - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15658
+  },
+  "nasa-dark-matter": {
+    "url": "https://science.nasa.gov/dark-matter/",
+    "finalUrl": "https://science.nasa.gov/dark-matter/",
+    "title": "Dark Matter - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 13896
+  },
+  "nasa-enceladus": {
+    "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+    "finalUrl": "https://science.nasa.gov/saturn/moons/enceladus/",
+    "title": "Enceladus - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 6364
+  },
+  "nasa-eris": {
+    "url": "https://science.nasa.gov/dwarf-planets/eris/",
+    "finalUrl": "https://science.nasa.gov/dwarf-planets/eris/",
+    "title": "Eris",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 5444
+  },
+  "nasa-europa": {
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
+    "finalUrl": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
+    "title": "Europa - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4026
+  },
+  "nasa-exo-glossary": {
+    "url": "https://science.nasa.gov/exoplanets/glossary/",
+    "finalUrl": "https://science.nasa.gov/exoplanets/glossary/",
+    "title": "Glossary - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 5272
+  },
+  "nasa-exo-types": {
+    "url": "https://science.nasa.gov/exoplanets/planet-types/",
+    "finalUrl": "https://science.nasa.gov/exoplanets/planet-types/",
+    "title": "Overview - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7392
+  },
+  "nasa-exo-what": {
+    "url": "https://science.nasa.gov/exoplanets/what-is-an-exoplanet/",
+    "finalUrl": "https://science.nasa.gov/exoplanets/what-is-an-exoplanet/",
+    "title": "What is an exoplanet? - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 1182
+  },
+  "nasa-galaxies": {
+    "url": "https://science.nasa.gov/universe/galaxies/",
+    "finalUrl": "https://science.nasa.gov/universe/galaxies/",
+    "title": "Galaxies - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2676
+  },
+  "nasa-galaxy-types": {
+    "url": "https://science.nasa.gov/universe/galaxies/types/",
+    "finalUrl": "https://science.nasa.gov/universe/galaxies/types/",
+    "title": "Types - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9572
+  },
+  "nasa-ganymede": {
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+    "finalUrl": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+    "title": "Ganymede",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 3765
+  },
+  "nasa-gas-giant": {
+    "url": "https://science.nasa.gov/exoplanets/gas-giant/",
+    "finalUrl": "https://science.nasa.gov/exoplanets/gas-giant/",
+    "title": "Gas Giant - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8388
+  },
+  "nasa-glossary": {
+    "url": "https://science.nasa.gov/universe/glossary/",
+    "finalUrl": "https://science.nasa.gov/universe/glossary/",
+    "title": "Universe glossary - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 148246
+  },
+  "nasa-heliosphere": {
+    "url": "https://science.nasa.gov/heliophysics/focus-areas/heliosphere/",
+    "finalUrl": "https://science.nasa.gov/heliophysics/focus-areas/heliosphere/",
+    "title": "Heliosphere - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 3607
+  },
+  "nasa-hubble-about": {
+    "url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+    "title": "About Hubble - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8839
+  },
+  "nasa-hubble-observatory": {
+    "url": "https://science.nasa.gov/mission/hubble/observatory/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/observatory/",
+    "title": "Hubble Observatory - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9416
+  },
+  "nasa-io": {
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
+    "finalUrl": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
+    "title": "Io - Io",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2349
+  },
+  "nasa-jupiter-facts": {
+    "url": "https://science.nasa.gov/jupiter/facts/",
+    "finalUrl": "https://science.nasa.gov/jupiter/jupiter-facts/",
+    "title": "Jupiter Facts",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 11881
+  },
+  "nasa-kuiper": {
+    "url": "https://science.nasa.gov/solar-system/kuiper-belt/",
+    "finalUrl": "https://science.nasa.gov/solar-system/kuiper-belt/",
+    "title": "Kuiper Belt",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2483
+  },
+  "nasa-lagrange": {
+    "url": "https://science.nasa.gov/resource/what-is-a-lagrange-point/",
+    "finalUrl": "https://science.nasa.gov/resource/what-is-a-lagrange-point/",
+    "title": "What is a Lagrange Point? - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4955
+  },
+  "nasa-mars-facts": {
+    "url": "https://science.nasa.gov/mars/facts/",
+    "finalUrl": "https://science.nasa.gov/mars/facts/",
+    "title": "Mars: Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9554
+  },
+  "nasa-mercury-facts": {
+    "url": "https://science.nasa.gov/mercury/facts/",
+    "finalUrl": "https://science.nasa.gov/mercury/facts/",
+    "title": "Mercury: Facts",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 6618
+  },
+  "nasa-meteors": {
+    "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+    "finalUrl": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+    "title": "Meteors and Meteorites - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4061
+  },
+  "nasa-microgravity": {
+    "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+    "finalUrl": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/",
+    "title": "What Is Microgravity? - NASA",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 5928
+  },
+  "nasa-moon-facts": {
+    "url": "https://science.nasa.gov/moon/facts/",
+    "finalUrl": "https://science.nasa.gov/moon/facts/",
+    "title": "Moon Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9343
+  },
+  "nasa-neptune-facts": {
+    "url": "https://science.nasa.gov/neptune/facts/",
+    "finalUrl": "https://science.nasa.gov/neptune/neptune-facts/",
+    "title": "Neptune: Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9069
+  },
+  "nasa-new-horizons": {
+    "url": "https://science.nasa.gov/mission/new-horizons/",
+    "finalUrl": "https://science.nasa.gov/mission/new-horizons/",
+    "title": "New Horizons",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15558
+  },
+  "nasa-oort": {
+    "url": "https://science.nasa.gov/solar-system/oort-cloud/",
+    "finalUrl": "https://science.nasa.gov/solar-system/oort-cloud/",
+    "title": "Oort Cloud",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 1609
+  },
+  "nasa-pluto-facts": {
+    "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+    "finalUrl": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+    "title": "Pluto: Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9657
+  },
+  "nasa-roman-rogue": {
+    "url": "https://science.nasa.gov/mission/roman-space-telescope/rogue-planets/",
+    "finalUrl": "https://science.nasa.gov/mission/roman-space-telescope/rogue-planets/",
+    "title": "Rogue Planets - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 5719
+  },
+  "nasa-satellite": {
+    "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-satellite-grades-5-8/",
+    "finalUrl": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-satellite-2/",
+    "title": "What Is a Satellite? - NASA",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 6323
+  },
+  "nasa-saturn-facts": {
+    "url": "https://science.nasa.gov/saturn/facts/",
+    "finalUrl": "https://science.nasa.gov/saturn/facts/",
+    "title": "Saturn: Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8465
+  },
+  "nasa-sputnik-b": {
+    "url": "https://www.nasa.gov/image-article/sputnik-1/",
+    "finalUrl": "https://www.nasa.gov/image-article/sputnik-1/",
+    "title": "Sputnik 1 - NASA",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 1345
+  },
+  "nasa-star-types": {
+    "url": "https://science.nasa.gov/universe/stars/types/",
+    "finalUrl": "https://science.nasa.gov/universe/stars/types/",
+    "title": "Types - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9019
+  },
+  "nasa-stars": {
+    "url": "https://science.nasa.gov/universe/stars/",
+    "finalUrl": "https://science.nasa.gov/universe/stars/",
+    "title": "Stars - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 6041
+  },
+  "nasa-sun-facts": {
+    "url": "https://science.nasa.gov/sun/facts/",
+    "finalUrl": "https://science.nasa.gov/sun/facts/",
+    "title": "Sun: Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 17629
+  },
+  "nasa-transit": {
+    "url": "https://science.nasa.gov/exoplanets/whats-a-transit/",
+    "finalUrl": "https://science.nasa.gov/exoplanets/whats-a-transit/",
+    "title": "What’s a transit? - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2617
+  },
+  "nasa-venus-facts": {
+    "url": "https://science.nasa.gov/venus/facts/",
+    "finalUrl": "https://science.nasa.gov/venus/venus-facts/",
+    "title": "Venus: Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15255
+  },
+  "ox-1-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/1-1-the-nature-of-astronomy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/1-1-the-nature-of-astronomy",
+    "title": "1.1 The Nature of Astronomy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 1104
+  },
+  "ox-1-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/1-2-the-nature-of-science",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/1-2-the-nature-of-science",
+    "title": "1.2 The Nature of Science - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 6833
+  },
+  "ox-1-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/1-3-the-laws-of-nature",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/1-3-the-laws-of-nature",
+    "title": "1.3 The Laws of Nature - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2754
+  },
+  "ox-1-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/1-4-numbers-in-astronomy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/1-4-numbers-in-astronomy",
+    "title": "1.4 Numbers in Astronomy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4253
+  },
+  "ox-1-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/1-5-consequences-of-light-travel-time",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/1-5-consequences-of-light-travel-time",
+    "title": "1.5 Consequences of Light Travel Time - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2748
+  },
+  "ox-1-6": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/1-6-a-tour-of-the-universe",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/1-6-a-tour-of-the-universe",
+    "title": "1.6 A Tour of the Universe - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 10794
+  },
+  "ox-1-7": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/1-7-the-universe-on-the-large-scale",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/1-7-the-universe-on-the-large-scale",
+    "title": "1.7 The Universe on the Large Scale - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4927
+  },
+  "ox-1-8": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/1-8-the-universe-of-the-very-small",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/1-8-the-universe-of-the-very-small",
+    "title": "1.8 The Universe of the Very Small - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 3706
+  },
+  "ox-1-9": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/1-9-a-conclusion-and-a-beginning",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/1-9-a-conclusion-and-a-beginning",
+    "title": "1.9 A Conclusion and a Beginning - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 3270
+  },
+  "ox-10-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/10-1-the-nearest-planets-an-overview",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/10-1-the-nearest-planets-an-overview",
+    "title": "10.1 The Nearest Planets: An Overview - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 13757
+  },
+  "ox-10-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/10-2-the-geology-of-venus",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/10-2-the-geology-of-venus",
+    "title": "10.2 The Geology of Venus - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 13957
+  },
+  "ox-10-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/10-3-the-massive-atmosphere-of-venus",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/10-3-the-massive-atmosphere-of-venus",
+    "title": "10.3 The Massive Atmosphere of Venus - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7711
+  },
+  "ox-10-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/10-4-the-geology-of-mars",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/10-4-the-geology-of-mars",
+    "title": "10.4 The Geology of Mars - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 23086
+  },
+  "ox-10-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/10-5-water-and-life-on-mars",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/10-5-water-and-life-on-mars",
+    "title": "10.5 Water and Life on Mars - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 33253
+  },
+  "ox-10-6": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/10-6-divergent-planetary-evolution",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/10-6-divergent-planetary-evolution",
+    "title": "10.6 Divergent Planetary Evolution - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 2033
+  },
+  "ox-11-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/11-1-exploring-the-outer-planets",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/11-1-exploring-the-outer-planets",
+    "title": "11.1 Exploring the Outer Planets - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 13507
+  },
+  "ox-11-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/11-2-the-giant-planets",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/11-2-the-giant-planets",
+    "title": "11.2 The Giant Planets - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 17349
+  },
+  "ox-11-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/11-3-atmospheres-of-the-giant-planets",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/11-3-atmospheres-of-the-giant-planets",
+    "title": "11.3 Atmospheres of the Giant Planets - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 24992
+  },
+  "ox-12-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/12-1-ring-and-moon-systems-introduced",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/12-1-ring-and-moon-systems-introduced",
+    "title": "12.1 Ring and Moon Systems Introduced - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4445
+  },
+  "ox-12-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/12-2-the-galilean-moons-of-jupiter",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/12-2-the-galilean-moons-of-jupiter",
+    "title": "12.2 The Galilean Moons of Jupiter - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 22821
+  },
+  "ox-12-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/12-3-titan-and-triton",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/12-3-titan-and-triton",
+    "title": "12.3 Titan and Triton - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 10818
+  },
+  "ox-12-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/12-4-pluto-and-charon",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/12-4-pluto-and-charon",
+    "title": "12.4 Pluto and Charon - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 19343
+  },
+  "ox-12-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/12-5-planetary-rings-and-enceladus",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/12-5-planetary-rings-and-enceladus",
+    "title": "12.5 Planetary Rings (and Enceladus) - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 21509
+  },
+  "ox-13-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/13-1-asteroids",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/13-1-asteroids",
+    "title": "13.1 Asteroids - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 26628
+  },
+  "ox-13-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/13-2-asteroids-and-planetary-defense",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/13-2-asteroids-and-planetary-defense",
+    "title": "13.2 Asteroids and Planetary Defense - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 11762
+  },
+  "ox-13-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets",
+    "title": "13.3 The “Long-Haired” Comets - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 21822
+  },
+  "ox-13-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/13-4-the-origin-and-fate-of-comets-and-related-objects",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/13-4-the-origin-and-fate-of-comets-and-related-objects",
+    "title": "13.4 The Origin and Fate of Comets and Related Objects - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 20995
+  },
+  "ox-14-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/14-1-meteors",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/14-1-meteors",
+    "title": "14.1 Meteors - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 10635
+  },
+  "ox-14-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/14-2-meteorites-stones-from-heaven",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/14-2-meteorites-stones-from-heaven",
+    "title": "14.2 Meteorites: Stones from Heaven - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 16156
+  },
+  "ox-14-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system",
+    "title": "14.3 Formation of the Solar System - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 17928
+  },
+  "ox-14-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/14-4-comparison-with-other-planetary-systems",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/14-4-comparison-with-other-planetary-systems",
+    "title": "14.4 Comparison with Other Planetary Systems - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 14829
+  },
+  "ox-14-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/14-5-planetary-evolution",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/14-5-planetary-evolution",
+    "title": "14.5 Planetary Evolution - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 13949
+  },
+  "ox-15-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/15-1-the-structure-and-composition-of-the-sun",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/15-1-the-structure-and-composition-of-the-sun",
+    "title": "15.1 The Structure and Composition of the Sun - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 24828
+  },
+  "ox-15-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/15-2-the-solar-cycle",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/15-2-the-solar-cycle",
+    "title": "15.2 The Solar Cycle - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 13670
+  },
+  "ox-15-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/15-3-solar-activity-above-the-photosphere",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/15-3-solar-activity-above-the-photosphere",
+    "title": "15.3 Solar Activity above the Photosphere - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8100
+  },
+  "ox-15-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/15-4-space-weather",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/15-4-space-weather",
+    "title": "15.4 Space Weather - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 17805
+  },
+  "ox-16-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/16-1-sources-of-sunshine-thermal-and-gravitational-energy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/16-1-sources-of-sunshine-thermal-and-gravitational-energy",
+    "title": "16.1 Sources of Sunshine: Thermal and Gravitational Energy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8136
+  },
+  "ox-16-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/16-2-mass-energy-and-the-theory-of-relativity",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/16-2-mass-energy-and-the-theory-of-relativity",
+    "title": "16.2 Mass, Energy, and the Theory of Relativity - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 30407
+  },
+  "ox-16-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/16-3-the-solar-interior-theory",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/16-3-the-solar-interior-theory",
+    "title": "16.3 The Solar Interior: Theory - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15784
+  },
+  "ox-16-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/16-4-the-solar-interior-observations",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/16-4-the-solar-interior-observations",
+    "title": "16.4 The Solar Interior: Observations - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15061
+  },
+  "ox-17-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/17-1-the-brightness-of-stars",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/17-1-the-brightness-of-stars",
+    "title": "17.1 The Brightness of Stars - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 11409
+  },
+  "ox-17-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/17-2-colors-of-stars",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/17-2-colors-of-stars",
+    "title": "17.2 Colors of Stars - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 5633
+  },
+  "ox-17-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/17-3-the-spectra-of-stars-and-brown-dwarfs",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/17-3-the-spectra-of-stars-and-brown-dwarfs",
+    "title": "17.3 The Spectra of Stars (and Brown Dwarfs) - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 21950
+  },
+  "ox-17-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/17-4-using-spectra-to-measure-stellar-radius-composition-and-motion",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/17-4-using-spectra-to-measure-stellar-radius-composition-and-motion",
+    "title": "17.4 Using Spectra to Measure Stellar Radius, Composition, and Motion - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 19415
+  },
+  "ox-18-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/18-1-a-stellar-census",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/18-1-a-stellar-census",
+    "title": "18.1 A Stellar Census - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9607
+  },
+  "ox-18-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses",
+    "title": "18.2 Measuring Stellar Masses - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 20116
+  },
+  "ox-18-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/18-3-diameters-of-stars",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/18-3-diameters-of-stars",
+    "title": "18.3 Diameters of Stars - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 16279
+  },
+  "ox-18-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram",
+    "title": "18.4 The H–R Diagram - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 24139
+  },
+  "ox-19-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/19-1-fundamental-units-of-distance",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/19-1-fundamental-units-of-distance",
+    "title": "19.1 Fundamental Units of Distance - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8866
+  },
+  "ox-19-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/19-2-surveying-the-stars",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/19-2-surveying-the-stars",
+    "title": "19.2 Surveying the Stars - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 25784
+  },
+  "ox-19-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/19-3-variable-stars-one-key-to-cosmic-distances",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/19-3-variable-stars-one-key-to-cosmic-distances",
+    "title": "19.3 Variable Stars: One Key to Cosmic Distances - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15062
+  },
+  "ox-19-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/19-4-the-h-r-diagram-and-cosmic-distances",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/19-4-the-h-r-diagram-and-cosmic-distances",
+    "title": "19.4 The H–R Diagram and Cosmic Distances - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8743
+  },
+  "ox-2-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above",
+    "title": "2.1 The Sky Above - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 22861
+  },
+  "ox-2-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/2-2-ancient-astronomy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/2-2-ancient-astronomy",
+    "title": "2.2 Ancient Astronomy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 21832
+  },
+  "ox-2-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/2-3-astrology-and-astronomy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/2-3-astrology-and-astronomy",
+    "title": "2.3 Astrology and Astronomy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 13089
+  },
+  "ox-2-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/2-4-the-birth-of-modern-astronomy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/2-4-the-birth-of-modern-astronomy",
+    "title": "2.4 The Birth of Modern Astronomy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 20852
+  },
+  "ox-20-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/20-1-the-interstellar-medium",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/20-1-the-interstellar-medium",
+    "title": "20.1 The Interstellar Medium - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 10229
+  },
+  "ox-20-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/20-2-interstellar-gas",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/20-2-interstellar-gas",
+    "title": "20.2 Interstellar Gas - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 22882
+  },
+  "ox-20-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/20-3-cosmic-dust",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/20-3-cosmic-dust",
+    "title": "20.3 Cosmic Dust - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 20059
+  },
+  "ox-20-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/20-4-cosmic-rays",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/20-4-cosmic-rays",
+    "title": "20.4 Cosmic Rays - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 6458
+  },
+  "ox-20-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/20-5-the-life-cycle-of-cosmic-material",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/20-5-the-life-cycle-of-cosmic-material",
+    "title": "20.5 The Life Cycle of Cosmic Material - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7456
+  },
+  "ox-20-6": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/20-6-interstellar-matter-around-the-sun",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/20-6-interstellar-matter-around-the-sun",
+    "title": "20.6 Interstellar Matter around the Sun - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4774
+  },
+  "ox-21-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/21-1-star-formation",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/21-1-star-formation",
+    "title": "21.1 Star Formation - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 23999
+  },
+  "ox-21-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/21-2-the-h-r-diagram-and-the-study-of-stellar-evolution",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/21-2-the-h-r-diagram-and-the-study-of-stellar-evolution",
+    "title": "21.2 The H–R Diagram and the Study of Stellar Evolution - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8098
+  },
+  "ox-21-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/21-3-evidence-that-planets-form-around-other-stars",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/21-3-evidence-that-planets-form-around-other-stars",
+    "title": "21.3 Evidence That Planets Form around Other Stars - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 12684
+  },
+  "ox-21-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/21-4-planets-beyond-the-solar-system-search-and-discovery",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/21-4-planets-beyond-the-solar-system-search-and-discovery",
+    "title": "21.4 Planets beyond the Solar System: Search and Discovery - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 22931
+  },
+  "ox-21-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/21-5-exoplanets-everywhere-what-we-are-learning",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/21-5-exoplanets-everywhere-what-we-are-learning",
+    "title": "21.5 Exoplanets Everywhere: What We Are Learning - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 14335
+  },
+  "ox-21-6": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/21-6-new-perspectives-on-planet-formation",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/21-6-new-perspectives-on-planet-formation",
+    "title": "21.6 New Perspectives on Planet Formation - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 10251
+  },
+  "ox-22-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/22-1-evolution-from-the-main-sequence-to-red-giants",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/22-1-evolution-from-the-main-sequence-to-red-giants",
+    "title": "22.1 Evolution from the Main Sequence to Red Giants - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 14832
+  },
+  "ox-22-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/22-2-star-clusters",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/22-2-star-clusters",
+    "title": "22.2 Star Clusters - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9154
+  },
+  "ox-22-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/22-3-checking-out-the-theory",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/22-3-checking-out-the-theory",
+    "title": "22.3 Checking Out the Theory - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9342
+  },
+  "ox-22-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/22-4-further-evolution-of-stars",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/22-4-further-evolution-of-stars",
+    "title": "22.4 Further Evolution of Stars - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 27278
+  },
+  "ox-22-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/22-5-the-evolution-of-more-massive-stars",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/22-5-the-evolution-of-more-massive-stars",
+    "title": "22.5 The Evolution of More Massive Stars - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9897
+  },
+  "ox-23-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars",
+    "title": "23.1 The Death of Low-Mass Stars - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 16213
+  },
+  "ox-23-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/23-2-evolution-of-massive-stars-an-explosive-finish",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/23-2-evolution-of-massive-stars-an-explosive-finish",
+    "title": "23.2 Evolution of Massive Stars: An Explosive Finish - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 20138
+  },
+  "ox-23-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/23-3-supernova-observations",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/23-3-supernova-observations",
+    "title": "23.3 Supernova Observations - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 21742
+  },
+  "ox-23-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/23-4-pulsars-and-the-discovery-of-neutron-stars",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/23-4-pulsars-and-the-discovery-of-neutron-stars",
+    "title": "23.4 Pulsars and the Discovery of Neutron Stars - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 17422
+  },
+  "ox-23-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/23-5-the-evolution-of-binary-star-systems",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/23-5-the-evolution-of-binary-star-systems",
+    "title": "23.5 The Evolution of Binary Star Systems - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 12876
+  },
+  "ox-23-6": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/23-6-the-mystery-of-the-gamma-ray-bursts",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/23-6-the-mystery-of-the-gamma-ray-bursts",
+    "title": "23.6 The Mystery of the Gamma-Ray Bursts - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 26719
+  },
+  "ox-24-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/24-1-introducing-general-relativity",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/24-1-introducing-general-relativity",
+    "title": "24.1 Introducing General Relativity - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 14358
+  },
+  "ox-24-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/24-2-spacetime-and-gravity",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/24-2-spacetime-and-gravity",
+    "title": "24.2 Spacetime and Gravity - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9143
+  },
+  "ox-24-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity",
+    "title": "24.3 Tests of General Relativity - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7961
+  },
+  "ox-24-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/24-4-time-in-general-relativity",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/24-4-time-in-general-relativity",
+    "title": "24.4 Time in General Relativity - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8022
+  },
+  "ox-24-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/24-5-black-holes",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/24-5-black-holes",
+    "title": "24.5 Black Holes - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 23615
+  },
+  "ox-24-6": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/24-6-evidence-for-black-holes",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/24-6-evidence-for-black-holes",
+    "title": "24.6 Evidence for Black Holes - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 10698
+  },
+  "ox-24-7": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy",
+    "title": "24.7 Gravitational Wave Astronomy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15338
+  },
+  "ox-25-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/25-1-the-architecture-of-the-galaxy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/25-1-the-architecture-of-the-galaxy",
+    "title": "25.1 The Architecture of the Galaxy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 21549
+  },
+  "ox-25-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/25-2-spiral-structure",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/25-2-spiral-structure",
+    "title": "25.2 Spiral Structure - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7082
+  },
+  "ox-25-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/25-3-the-mass-of-the-galaxy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/25-3-the-mass-of-the-galaxy",
+    "title": "25.3 The Mass of the Galaxy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 11098
+  },
+  "ox-25-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/25-4-the-center-of-the-galaxy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/25-4-the-center-of-the-galaxy",
+    "title": "25.4 The Center of the Galaxy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 16832
+  },
+  "ox-25-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/25-5-stellar-populations-in-the-galaxy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/25-5-stellar-populations-in-the-galaxy",
+    "title": "25.5 Stellar Populations in the Galaxy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8971
+  },
+  "ox-25-6": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/25-6-the-formation-of-the-galaxy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/25-6-the-formation-of-the-galaxy",
+    "title": "25.6 The Formation of the Galaxy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9429
+  },
+  "ox-26-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/26-1-the-discovery-of-galaxies",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/26-1-the-discovery-of-galaxies",
+    "title": "26.1 The Discovery of Galaxies - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7586
+  },
+  "ox-26-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/26-2-types-of-galaxies",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/26-2-types-of-galaxies",
+    "title": "26.2 Types of Galaxies - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 13043
+  },
+  "ox-26-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/26-3-properties-of-galaxies",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/26-3-properties-of-galaxies",
+    "title": "26.3 Properties of Galaxies - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8459
+  },
+  "ox-26-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/26-4-the-extragalactic-distance-scale",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/26-4-the-extragalactic-distance-scale",
+    "title": "26.4 The Extragalactic Distance Scale - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9807
+  },
+  "ox-26-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe",
+    "title": "26.5 The Expanding Universe - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 21272
+  },
+  "ox-27-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/27-1-quasars",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/27-1-quasars",
+    "title": "27.1 Quasars - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 20304
+  },
+  "ox-27-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/27-2-supermassive-black-holes-what-quasars-really-are",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/27-2-supermassive-black-holes-what-quasars-really-are",
+    "title": "27.2 Supermassive Black Holes: What Quasars Really Are - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 25136
+  },
+  "ox-27-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/27-3-quasars-as-probes-of-evolution-in-the-universe",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/27-3-quasars-as-probes-of-evolution-in-the-universe",
+    "title": "27.3 Quasars as Probes of Evolution in the Universe - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 18672
+  },
+  "ox-28-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/28-1-observations-of-distant-galaxies",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/28-1-observations-of-distant-galaxies",
+    "title": "28.1 Observations of Distant Galaxies - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 22522
+  },
+  "ox-28-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/28-2-galaxy-mergers-and-active-galactic-nuclei",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/28-2-galaxy-mergers-and-active-galactic-nuclei",
+    "title": "28.2 Galaxy Mergers and Active Galactic Nuclei - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 16146
+  },
+  "ox-28-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space",
+    "title": "28.3 The Distribution of Galaxies in Space - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 34435
+  },
+  "ox-28-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter",
+    "title": "28.4 The Challenge of Dark Matter - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 21210
+  },
+  "ox-28-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/28-5-the-formation-and-evolution-of-galaxies-and-structure-in-the-universe",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/28-5-the-formation-and-evolution-of-galaxies-and-structure-in-the-universe",
+    "title": "28.5 The Formation and Evolution of Galaxies and Structure in the Universe - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 14028
+  },
+  "ox-29-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/29-1-the-age-of-the-universe",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/29-1-the-age-of-the-universe",
+    "title": "29.1 The Age of the Universe - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 21772
+  },
+  "ox-29-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/29-2-a-model-of-the-universe",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/29-2-a-model-of-the-universe",
+    "title": "29.2 A Model of the Universe - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 26371
+  },
+  "ox-29-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/29-3-the-beginning-of-the-universe",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/29-3-the-beginning-of-the-universe",
+    "title": "29.3 The Beginning of the Universe - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 16580
+  },
+  "ox-29-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background",
+    "title": "29.4 The Cosmic Microwave Background - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 22761
+  },
+  "ox-29-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/29-5-what-is-the-universe-really-made-of",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/29-5-what-is-the-universe-really-made-of",
+    "title": "29.5 What Is the Universe Really Made Of? - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 14873
+  },
+  "ox-29-6": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/29-6-the-inflationary-universe",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/29-6-the-inflationary-universe",
+    "title": "29.6 The Inflationary Universe - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15523
+  },
+  "ox-29-7": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/29-7-the-anthropic-principle",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/29-7-the-anthropic-principle",
+    "title": "29.7 The Anthropic Principle - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7834
+  },
+  "ox-3-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+    "title": "3.1 The Laws of Planetary Motion - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 16608
+  },
+  "ox-3-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/3-2-newtons-great-synthesis",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/3-2-newtons-great-synthesis",
+    "title": "3.2 Newton’s Great Synthesis - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 12746
+  },
+  "ox-3-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/3-3-newtons-universal-law-of-gravitation",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/3-3-newtons-universal-law-of-gravitation",
+    "title": "3.3 Newton’s Universal Law of Gravitation - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 12917
+  },
+  "ox-3-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/3-4-orbits-in-the-solar-system",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/3-4-orbits-in-the-solar-system",
+    "title": "3.4 Orbits in the Solar System - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4653
+  },
+  "ox-3-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/3-5-motions-of-satellites-and-spacecraft",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/3-5-motions-of-satellites-and-spacecraft",
+    "title": "3.5 Motions of Satellites and Spacecraft - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 5534
+  },
+  "ox-3-6": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/3-6-gravity-with-more-than-two-bodies",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/3-6-gravity-with-more-than-two-bodies",
+    "title": "3.6 Gravity with More Than Two Bodies - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 10579
+  },
+  "ox-30-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/30-1-the-cosmic-context-for-life",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/30-1-the-cosmic-context-for-life",
+    "title": "30.1 The Cosmic Context for Life - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 9163
+  },
+  "ox-30-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/30-2-astrobiology",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/30-2-astrobiology",
+    "title": "30.2 Astrobiology - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 26970
+  },
+  "ox-30-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/30-3-searching-for-life-beyond-earth",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/30-3-searching-for-life-beyond-earth",
+    "title": "30.3 Searching for Life beyond Earth - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 28726
+  },
+  "ox-30-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/30-4-the-search-for-extraterrestrial-intelligence",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/30-4-the-search-for-extraterrestrial-intelligence",
+    "title": "30.4 The Search for Extraterrestrial Intelligence - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 32851
+  },
+  "ox-4-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/4-1-earth-and-sky",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/4-1-earth-and-sky",
+    "title": "4.1 Earth and Sky - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8574
+  },
+  "ox-4-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/4-2-the-seasons",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/4-2-the-seasons",
+    "title": "4.2 The Seasons - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 17389
+  },
+  "ox-4-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/4-3-keeping-time",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/4-3-keeping-time",
+    "title": "4.3 Keeping Time - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 10414
+  },
+  "ox-4-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/4-4-the-calendar",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/4-4-the-calendar",
+    "title": "4.4 The Calendar - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7730
+  },
+  "ox-4-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/4-5-phases-and-motions-of-the-moon",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/4-5-phases-and-motions-of-the-moon",
+    "title": "4.5 Phases and Motions of the Moon - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 12795
+  },
+  "ox-4-6": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/4-6-ocean-tides-and-the-moon",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/4-6-ocean-tides-and-the-moon",
+    "title": "4.6 Ocean Tides and the Moon - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8822
+  },
+  "ox-4-7": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/4-7-eclipses-of-the-sun-and-moon",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/4-7-eclipses-of-the-sun-and-moon",
+    "title": "4.7 Eclipses of the Sun and Moon - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15582
+  },
+  "ox-5-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-1-the-behavior-of-light",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/5-1-the-behavior-of-light",
+    "title": "5.1 The Behavior of Light - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 20356
+  },
+  "ox-5-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+    "title": "5.2 The Electromagnetic Spectrum - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 20191
+  },
+  "ox-5-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy",
+    "title": "5.3 Spectroscopy in Astronomy - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 13058
+  },
+  "ox-5-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-4-the-structure-of-the-atom",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/5-4-the-structure-of-the-atom",
+    "title": "5.4 The Structure of the Atom - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 14610
+  },
+  "ox-5-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-5-formation-of-spectral-lines",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/5-5-formation-of-spectral-lines",
+    "title": "5.5 Formation of Spectral Lines - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 13374
+  },
+  "ox-5-6": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect",
+    "title": "5.6 The Doppler Effect - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 11286
+  },
+  "ox-6-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes",
+    "title": "6.1 Telescopes - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 18878
+  },
+  "ox-6-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/6-2-telescopes-today",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/6-2-telescopes-today",
+    "title": "6.2 Telescopes Today - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 22453
+  },
+  "ox-6-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/6-3-visible-light-detectors-and-instruments",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/6-3-visible-light-detectors-and-instruments",
+    "title": "6.3 Visible-Light Detectors and Instruments - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8977
+  },
+  "ox-6-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/6-4-radio-telescopes",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/6-4-radio-telescopes",
+    "title": "6.4 Radio Telescopes - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 16035
+  },
+  "ox-6-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/6-5-observations-outside-earths-atmosphere",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/6-5-observations-outside-earths-atmosphere",
+    "title": "6.5 Observations outside Earth’s Atmosphere - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15623
+  },
+  "ox-6-6": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/6-6-the-future-of-large-telescopes",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/6-6-the-future-of-large-telescopes",
+    "title": "6.6 The Future of Large Telescopes - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 5359
+  },
+  "ox-7-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/7-1-overview-of-our-planetary-system",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/7-1-overview-of-our-planetary-system",
+    "title": "7.1 Overview of Our Planetary System - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 25613
+  },
+  "ox-7-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/7-2-composition-and-structure-of-planets",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/7-2-composition-and-structure-of-planets",
+    "title": "7.2 Composition and Structure of Planets - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 13712
+  },
+  "ox-7-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/7-3-dating-planetary-surfaces",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/7-3-dating-planetary-surfaces",
+    "title": "7.3 Dating Planetary Surfaces - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8349
+  },
+  "ox-7-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/7-4-origin-of-the-solar-system",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/7-4-origin-of-the-solar-system",
+    "title": "7.4 Origin of the Solar System - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 7597
+  },
+  "ox-8-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/8-1-the-global-perspective",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/8-1-the-global-perspective",
+    "title": "8.1 The Global Perspective - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8905
+  },
+  "ox-8-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/8-2-earths-crust",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/8-2-earths-crust",
+    "title": "8.2 Earth’s Crust - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 19288
+  },
+  "ox-8-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/8-3-earths-atmosphere",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/8-3-earths-atmosphere",
+    "title": "8.3 Earth’s Atmosphere - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 10499
+  },
+  "ox-8-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/8-4-life-chemical-evolution-and-climate-change",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/8-4-life-chemical-evolution-and-climate-change",
+    "title": "8.4 Life, Chemical Evolution, and Climate Change - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15239
+  },
+  "ox-8-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/8-5-cosmic-influences-on-the-evolution-of-earth",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/8-5-cosmic-influences-on-the-evolution-of-earth",
+    "title": "8.5 Cosmic Influences on the Evolution of Earth - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15260
+  },
+  "ox-9-1": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/9-1-general-properties-of-the-moon",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/9-1-general-properties-of-the-moon",
+    "title": "9.1 General Properties of the Moon - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 12003
+  },
+  "ox-9-2": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/9-2-the-lunar-surface",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/9-2-the-lunar-surface",
+    "title": "9.2 The Lunar Surface - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 8794
+  },
+  "ox-9-3": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/9-3-impact-craters",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/9-3-impact-craters",
+    "title": "9.3 Impact Craters - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 13357
+  },
+  "ox-9-4": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/9-4-the-origin-of-the-moon",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/9-4-the-origin-of-the-moon",
+    "title": "9.4 The Origin of the Moon - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 4827
+  },
+  "ox-9-5": {
+    "url": "https://openstax.org/books/astronomy-2e/pages/9-5-mercury",
+    "finalUrl": "https://openstax.org/books/astronomy-2e/pages/9-5-mercury",
+    "title": "9.5 Mercury - Astronomy 2e | OpenStax",
+    "publisher": "OpenStax, Rice University",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 15293
+  },
+  "wmap-fate": {
+    "url": "https://wmap.gsfc.nasa.gov/universe/uni_fate.html",
+    "finalUrl": "https://science.nasa.gov/mission/wmap/wmap-overview/",
+    "title": "WMAP Overview - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 14077
+  },
+  "wmap-inflation": {
+    "url": "https://wmap.gsfc.nasa.gov/universe/bb_cosmo_infl.html",
+    "finalUrl": "https://science.nasa.gov/mission/wmap/wmap-overview/",
+    "title": "WMAP Overview - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-21",
+    "chars": 14077
+  }
+}

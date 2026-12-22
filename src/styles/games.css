@@ -1,0 +1,758 @@
+/* ---------------------------------------------------------------- game page */
+.game-page {
+  padding-bottom: calc(var(--safe-bottom) + var(--space-8));
+}
+
+.game-header {
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 48px;
+  margin: 0 calc(var(--space-2) * -1) var(--space-2);
+}
+
+.game-header .game-title {
+  min-width: 0;
+}
+
+.game-header h1 {
+  font-size: 17px;
+  line-height: 1.25;
+  font-weight: 650;
+}
+
+.game-header .game-meta {
+  font-size: 12px;
+  color: var(--text-subtle);
+}
+
+.archive-note {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  padding: 8px var(--space-3);
+  margin-bottom: var(--space-3);
+  border-radius: var(--radius-control);
+  background: #302c40;
+  color: var(--neutral-text);
+  font-size: var(--fs-small);
+}
+
+.game-panel {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.prompt {
+  font-size: var(--fs-question);
+  line-height: 1.45;
+  font-weight: 560;
+  color: var(--text);
+}
+
+@media (max-width: 359px) {
+  .prompt {
+    font-size: 16px;
+  }
+}
+
+.game-counter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--fs-small);
+  color: var(--text-muted);
+}
+
+.feedback {
+  min-height: 20px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.feedback.warn {
+  color: var(--warning-text);
+}
+
+.sticky-actions {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  margin: 0 calc(var(--pad-x) * -1);
+  padding: var(--space-3) var(--pad-x) calc(var(--space-2) + var(--safe-bottom));
+  background: linear-gradient(180deg, rgba(20, 19, 32, 0), rgba(20, 19, 32, 0.94) 30%);
+}
+
+/* Reveal answer: quiet, secondary, always reachable (44px target). */
+.btn-reveal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-subtle);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 150ms, background-color 150ms;
+}
+
+.btn-reveal:hover:not(:disabled) {
+  color: var(--text);
+  background: rgba(87, 73, 99, 0.3);
+}
+
+.btn-reveal:disabled {
+  opacity: 0.5;
+}
+
+.btn-reveal.compact {
+  min-height: 44px;
+  padding: 0 10px;
+  margin-right: -10px;
+  font-size: 12.5px;
+}
+
+.guess-form .btn-reveal {
+  justify-self: center;
+}
+
+/* ---------------------------------------------------------------- Cosmic Mystery */
+.clue-progress {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.clue-progress i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--neutral-bg);
+  border: 1px solid var(--border);
+}
+
+.clue-progress i.on {
+  background: var(--rose-muted);
+  border-color: var(--rose-muted);
+}
+
+.clue-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.clue {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: linear-gradient(160deg, #262d47, #20243a);
+  border: 1px solid rgba(124, 103, 122, 0.35);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.clue .clue-num {
+  width: 24px;
+  height: 24px;
+  margin-top: 1px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary-ink);
+  background: var(--rose-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.guess-form {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.past-guesses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.past-guesses li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px 4px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--neutral-bg);
+  color: var(--neutral-text);
+  font-size: var(--fs-small);
+  animation: pop 260ms var(--ease-spring) both;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.past-guesses li.correct {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+/* ---------------------------------------------------------------- options (MCQ, Fact or Fiction) */
+.option-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.option-list legend {
+  padding: 0;
+  margin-bottom: var(--space-2);
+}
+
+.option {
+  position: relative;
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: #242134;
+  border: 1px solid var(--border);
+  font-size: var(--fs-body);
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 150ms var(--ease-out), border-color 150ms, transform 150ms var(--ease-out);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.option .option-key {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--lavender-muted);
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 650;
+  text-transform: uppercase;
+}
+
+.option .option-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.option .option-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.option:hover:not(.locked) {
+  border-color: var(--lavender-muted);
+}
+
+.option:active:not(.locked) {
+  transform: scale(0.98);
+}
+
+.option:has(input:focus-visible) {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.option.selected {
+  background: var(--mauve);
+  border: 2px solid var(--primary);
+  padding: 9px 13px;
+}
+
+.option.selected .option-key {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-ink);
+}
+
+.option.locked {
+  cursor: default;
+}
+
+.option.correct {
+  background: var(--success-bg);
+  border: 2px solid #8fcfb6;
+  padding: 9px 13px;
+  color: var(--success-text);
+  animation: correct-glow 900ms var(--ease-out) both;
+}
+
+.option.correct .option-key {
+  background: var(--success-text);
+  border-color: var(--success-text);
+  color: var(--success-bg);
+}
+
+.option.incorrect {
+  background: var(--error-bg);
+  border: 2px solid #e4a3b8;
+  padding: 9px 13px;
+  color: var(--error-text);
+  animation: nudge 360ms var(--ease-out) both;
+}
+
+.option.incorrect .option-key {
+  border-color: var(--error-text);
+  color: var(--error-text);
+}
+
+.option.dim {
+  opacity: 0.72;
+}
+
+.binary-options {
+  grid-template-columns: 1fr 1fr;
+}
+
+.binary-options .option {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+  min-height: 56px;
+  font-size: 16px;
+  font-weight: 650;
+  gap: 2px;
+}
+
+@media (max-width: 340px) {
+  .binary-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+.statement {
+  position: relative;
+  margin: 0;
+  padding: 18px 16px 18px 18px;
+  border-radius: var(--radius-panel);
+  background: linear-gradient(160deg, #2b2840, #20233a);
+  border: 1px solid rgba(124, 103, 122, 0.35);
+  font-size: 18px;
+  line-height: 1.45;
+  font-weight: 560;
+}
+
+.statement::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 18px;
+  bottom: 18px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: linear-gradient(var(--primary), var(--rose-muted));
+}
+
+@media (max-width: 359px) {
+  .statement {
+    font-size: 17px;
+    padding: 14px 14px 14px 16px;
+  }
+}
+
+.verdict {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 650;
+}
+
+/* ---------------------------------------------------------------- Name That Space image */
+.photo {
+  margin: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.photo-frame {
+  position: relative;
+  border-radius: var(--radius-control);
+  overflow: hidden;
+  background: #0b0a12;
+  border: 1px solid var(--border-soft);
+  display: grid;
+  place-items: center;
+  height: min(240px, 62vw);
+}
+
+@media (min-width: 700px) {
+  .photo-frame {
+    height: 360px;
+  }
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.photo-frame .icon-btn.on-image {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+}
+
+.photo-state {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.credit {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 6px;
+}
+
+.credit-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 6px;
+}
+
+.credit-links > * + *::before {
+  content: '·';
+  margin-right: 6px;
+  color: var(--text-subtle);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.credit a,
+.credit button {
+  color: var(--text-muted);
+  font-size: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  min-height: 24px;
+}
+
+.zoom-figure {
+  margin: 0;
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-2);
+}
+
+.zoom-figure img {
+  max-height: calc(100dvh - 140px);
+  width: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.credit-dialog dl {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+}
+
+.credit-dialog dt {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-subtle);
+}
+
+.credit-dialog dd {
+  margin: 2px 0 0;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+/* ---------------------------------------------------------------- Starspell */
+.letter-board {
+  --gap: 6px;
+  --cols: 5;
+  display: grid;
+  gap: var(--gap);
+  width: 100%;
+  max-width: calc(var(--cols) * 50px + (var(--cols) - 1) * var(--gap));
+  margin: 0 auto;
+}
+
+.letter-board.wide {
+  --gap: 4px;
+}
+
+@media (max-width: 374px) {
+  .letter-board.wide {
+    --gap: 3px;
+  }
+}
+
+.letter-row {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  gap: var(--gap);
+}
+
+.tile {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  background: #171622;
+  font-size: clamp(14px, 5vw, 22px);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text);
+  user-select: none;
+  position: relative;
+}
+
+.letter-board.wide .tile {
+  font-size: clamp(13px, 4.2vw, 22px);
+  border-radius: 7px;
+}
+
+.tile.filled {
+  border-color: var(--text-subtle);
+  animation: tile-pop 140ms var(--ease-out);
+}
+
+.letter-row.invalid {
+  animation: nudge 360ms var(--ease-out);
+}
+
+/* Revealed answer row: outlined, dashed, clearly not a guess. */
+.tile.answer {
+  background: rgba(255, 224, 230, 0.06);
+  border: 1.5px dashed var(--rose-muted);
+  color: var(--primary);
+}
+
+.answer-row.animate .tile.answer {
+  animation: answer-in 420ms var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 60ms);
+}
+
+.letter-row.current .tile {
+  border-color: #6e6380;
+}
+
+.letter-row.current .tile.filled {
+  border-color: var(--text-muted);
+}
+
+.letter-row.current.invalid .tile {
+  border-color: var(--warning-text);
+}
+
+.tile.correct {
+  background: var(--success-bg);
+  border-color: var(--success-bg);
+  color: var(--success-text);
+}
+
+.tile.present {
+  background: var(--warning-bg);
+  border-color: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.tile.absent {
+  background: var(--neutral-bg);
+  border-color: var(--neutral-bg);
+  color: #c9bfd1;
+}
+
+/* non-colour cue: correct = solid underline bar, present = dot */
+.tile.correct::after,
+.tile.present::after {
+  content: '';
+  position: absolute;
+  bottom: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.tile.correct::after {
+  width: 38%;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+.tile.present::after {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.letter-keyboard {
+  display: grid;
+  gap: 6px;
+  margin: 0 calc(var(--pad-x) * -1 + 6px);
+  user-select: none;
+}
+
+.key-row {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+}
+
+@media (max-width: 374px) {
+  .key-row {
+    gap: 2px;
+  }
+  .letter-keyboard {
+    gap: 5px;
+  }
+}
+
+.key {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 46px;
+  height: 48px;
+  min-height: 44px;
+  border-radius: 8px;
+  border: 0;
+  background: #4a4058;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 650;
+  text-transform: uppercase;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  position: relative;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.key {
+  transition: transform 90ms var(--ease-out), background-color 160ms, filter 120ms;
+}
+
+.key:active:not(:disabled) {
+  transform: scale(0.92);
+  filter: brightness(1.25);
+}
+
+.key.wide {
+  flex: 1.55 1 0;
+  max-width: 76px;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+
+.key.correct {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+.key.present {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.key.absent {
+  background: #2a2638;
+  color: #8f859b;
+}
+
+.key.correct::after,
+.key.present::after {
+  content: '';
+  position: absolute;
+  bottom: 7px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.key.correct::after {
+  width: 10px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+.key.present::after {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.key:disabled {
+  opacity: 0.5;
+}
+
+.starspell-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-height: 44px;
+  margin: -8px 0 -6px;
+}
+
+.starspell-meta {
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+}
+
+.starspell-feedback {
+  text-align: center;
+  min-height: 20px;
+  margin: -6px 0;
+  font-size: 14px;
+  color: var(--warning-text);
+}

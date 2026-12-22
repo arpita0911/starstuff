@@ -1,0 +1,1208 @@
+[
+  {
+    "id": "cm-0081",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "stellar_physics",
+    "answerLabel": "Polaris",
+    "explanation": "Polaris lies very close to the north celestial pole, so it moves the least of any bright star as the northern sky turns each night. It is also the closest cepheid variable star to the Sun.",
+    "fact": "Polaris is a pulsating star: its brightness rises and falls by about 10% over a period of just under four days.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the \"north celestial pole\" clue points straight to the North Star.",
+      "sources": [
+        {
+          "title": "2.1 The Sky Above - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 2.1: The Sky Above",
+          "supportedClaims": [
+            "A star very close to the north celestial pole is Polaris, the star that moves least as the northern sky turns."
+          ]
+        },
+        {
+          "title": "19.3 Variable Stars: One Key to Cosmic Distances - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/19-3-variable-stars-one-key-to-cosmic-distances",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 19.3: Variable Stars",
+          "supportedClaims": [
+            "Polaris, the North Star, is a cepheid variable."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: cepheid variable",
+          "supportedClaims": [
+            "Cepheids include Polaris, the closest cepheid to the Sun."
+          ]
+        }
+      ],
+      "notes": "Pole position from OpenStax 2.1; cepheid variability from OpenStax 19.3; closest cepheid from NASA glossary. Navigation use is general knowledge, not a quoted claim. Thuban (an earlier pole star) and Vega (a future one) rejected."
+    },
+    "clues": [
+      "This star seems to stay nearly still while the rest of the northern sky turns around it.",
+      "It is a cepheid variable whose brightness changes by about 10 percent in just under four days.",
+      "It sits very close to the north celestial pole, so travelers have long used it to find north."
+    ],
+    "canonicalAnswer": "Polaris",
+    "acceptedAnswers": [
+      "Polaris",
+      "North Star",
+      "pole star",
+      "Alpha Ursae Minoris"
+    ],
+    "typoTolerantAliases": [
+      "Polaris"
+    ],
+    "rejectedAnswers": [
+      "Sirius",
+      "Vega",
+      "Betelgeuse",
+      "Thuban",
+      "Big Dipper"
+    ]
+  },
+  {
+    "id": "cm-0082",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Comet",
+    "explanation": "A comet is a frozen leftover from the formation of the solar system, made of ice, rock and dust. When its orbit brings it close to the Sun it heats up and releases gas and dust, forming a glowing head and a tail.",
+    "fact": "A comet's glowing head can grow larger than most planets, and its tail can stretch away from the Sun for millions of miles.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: \"cosmic snowball\" and a glowing tail are well-known comet clues.",
+      "sources": [
+        {
+          "title": "Comets",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/comets/",
+          "accessedOn": "2026-12-21",
+          "section": "Comets: Overview",
+          "supportedClaims": [
+            "Comets are cosmic snowballs of frozen gases, rock and dust that orbit the Sun, typically the size of a small town; heated near the Sun they grow a glowing head larger than most planets and a tail stretching millions of miles."
+          ]
+        },
+        {
+          "title": "13.3 The “Long-Haired” Comets - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.3: The \"Long-Haired\" Comets",
+          "supportedClaims": [
+            "Comets were once considered omens and called hairy stars."
+          ]
+        }
+      ],
+      "notes": "All claims from NASA Comets overview; ancient \"hairy star\" omen view from OpenStax 13.3. Meteor and asteroid rejected."
+    },
+    "clues": [
+      "Its solid core is usually only about the size of a small town.",
+      "It is a \"cosmic snowball\" of frozen gases, rock and dust orbiting the Sun.",
+      "When it comes near the Sun it grows a glowing head and a long tail."
+    ],
+    "canonicalAnswer": "Comet",
+    "acceptedAnswers": [
+      "Comet",
+      "comets"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "asteroid",
+      "meteor",
+      "meteorite",
+      "shooting star",
+      "dwarf planet"
+    ]
+  },
+  {
+    "id": "cm-0083",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Asteroid belt",
+    "explanation": "The main asteroid belt lies between the orbits of Mars and Jupiter. It holds most of the solar system's known asteroids, rocky and airless remnants from the solar system's formation about 4.6 billion years ago.",
+    "fact": "Despite holding a huge number of asteroids, the belt's total mass is less than that of Earth's Moon.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: \"between Mars and Jupiter\" is the textbook location.",
+      "sources": [
+        {
+          "title": "Asteroids",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/asteroids/",
+          "accessedOn": "2026-12-21",
+          "section": "Asteroids: Overview",
+          "supportedClaims": [
+            "Asteroids are rocky, airless remnants from about 4.6 billion years ago; most are in the main belt between Mars and Jupiter; Vesta is the largest at about 530 km; their combined mass is less than the Moon."
+          ]
+        },
+        {
+          "title": "13.1 Asteroids - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-1-asteroids",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.1: Asteroids",
+          "supportedClaims": [
+            "Asteroids are mostly found between Mars and Jupiter."
+          ]
+        }
+      ],
+      "notes": "NASA Asteroids page gives the location, Vesta size, origin and total mass; OpenStax 13.1 confirms the Mars-Jupiter location. Kuiper Belt rejected as the icy belt beyond Neptune."
+    },
+    "clues": [
+      "Its largest member, Vesta, is about 530 kilometers across.",
+      "All of its rocky members combined weigh less than our Moon.",
+      "It is the broad region of rocky leftovers between Mars and Jupiter."
+    ],
+    "canonicalAnswer": "Asteroid belt",
+    "acceptedAnswers": [
+      "Asteroid belt",
+      "main belt",
+      "main asteroid belt",
+      "asteroid belts"
+    ],
+    "typoTolerantAliases": [
+      "asteroid belt"
+    ],
+    "rejectedAnswers": [
+      "Kuiper Belt",
+      "Oort Cloud",
+      "rings of Saturn",
+      "Van Allen belt"
+    ]
+  },
+  {
+    "id": "cm-0084",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "solar",
+    "answerLabel": "Sunspot",
+    "explanation": "Sunspots are cooler, darker regions on the Sun's surface where magnetic fields loop up through the surface. Their number rises and falls in a cycle, with maxima on average about every 11 years.",
+    "fact": "A sunspot is still very hot, at about 3800 K; it only looks dark because the gas around it is roughly 2000 K hotter.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: \"dark patch on the Sun\" and the 11-year cycle are classic clues.",
+      "sources": [
+        {
+          "title": "15.2 The Solar Cycle - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/15-2-the-solar-cycle",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 15.2: The Solar Cycle",
+          "supportedClaims": [
+            "Sunspots are about 3800 K, surrounded by regions at about 5800 K; sunspot maxima come on average every 11 years."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: sunspots",
+          "supportedClaims": [
+            "Sunspots are cooler, darker regions on the Sun where the magnetic field loops up out of the solar surface."
+          ]
+        }
+      ],
+      "notes": "Temperatures and 11-year interval from OpenStax 15.2; magnetic-field definition from NASA glossary. Solar flare rejected as a related but different event."
+    },
+    "clues": [
+      "It is at about 3800 K while its surroundings are near 5800 K.",
+      "It forms where strong magnetic fields loop up out of the solar surface.",
+      "It is a dark patch on the Sun, and the number seen peaks about every 11 years."
+    ],
+    "canonicalAnswer": "Sunspot",
+    "acceptedAnswers": [
+      "Sunspot",
+      "sunspots",
+      "sun spot",
+      "sun spots",
+      "solar spot"
+    ],
+    "typoTolerantAliases": [
+      "sunspot"
+    ],
+    "rejectedAnswers": [
+      "solar flare",
+      "prominence",
+      "corona",
+      "solar wind",
+      "granule"
+    ]
+  },
+  {
+    "id": "cm-0085",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "gravity",
+    "answerLabel": "Orbit",
+    "explanation": "An orbit is the regularly repeated, usually elliptical path of a celestial object or spacecraft around a star, planet or moon. Kepler showed that planetary orbits are ellipses rather than circles.",
+    "fact": "Johannes Kepler discovered that Mars travels on an ellipse, a key step toward understanding how all planets move.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a core vocabulary word; clue 3 is a plain definition.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: orbit",
+          "supportedClaims": [
+            "An orbit is the regularly repeated elliptical course of a celestial object or spacecraft about a star, planet or moon."
+          ]
+        },
+        {
+          "title": "3.1 The Laws of Planetary Motion - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 3.1: The Laws of Planetary Motion",
+          "supportedClaims": [
+            "Kepler found that the orbit of Mars is an ellipse."
+          ]
+        }
+      ],
+      "notes": "Definition from NASA glossary; Kepler ellipse result from OpenStax 3.1. Rotation and spin rejected (turning on an axis, not travelling around something)."
+    },
+    "clues": [
+      "Kepler found that this path for Mars is an ellipse, not a perfect circle.",
+      "Spacecraft, moons and planets all follow one.",
+      "It is the repeating path one object takes around a star, planet or moon."
+    ],
+    "canonicalAnswer": "Orbit",
+    "acceptedAnswers": [
+      "Orbit",
+      "orbits",
+      "orbital path"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "rotation",
+      "spin",
+      "axis",
+      "gravity",
+      "trajectory"
+    ]
+  },
+  {
+    "id": "cm-0086",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Meteor",
+    "explanation": "A meteor is the streak of light made when a meteoroid enters Earth's atmosphere and is heated by friction and air pressure until it vaporizes. If a piece survives to reach the ground, it is called a meteorite.",
+    "fact": "Around 48.5 tons of meteoritic material falls on Earth every day.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: \"shooting star\" is the everyday name; the main risk is confusing it with meteorite, which is rejected.",
+      "sources": [
+        {
+          "title": "Meteors and Meteorites - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+          "accessedOn": "2026-12-21",
+          "section": "Meteors and Meteorites: Overview",
+          "supportedClaims": [
+            "Streaks of light in the sky are meteors, often called shooting stars; friction and air pressure heat the meteoroid until it vaporizes; about 48.5 tons of meteoritic material falls on Earth each day."
+          ]
+        },
+        {
+          "title": "Meteors and Meteorites - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+          "accessedOn": "2026-12-21",
+          "section": "Meteors and Meteorites: Meteors",
+          "supportedClaims": [
+            "Meteoroids, meteors and meteorites are the same kind of object named by where it is."
+          ]
+        }
+      ],
+      "notes": "All claims from NASA Meteors and Meteorites page. Meteorite and meteoroid rejected as different stages; fireball rejected as a specific bright subtype."
+    },
+    "clues": [
+      "Friction and air pressure heat a small space rock until it vaporizes.",
+      "It is the streak of light, not the rock that lands on the ground.",
+      "This streak from a space rock burning up in the air has a nickname that wrongly calls it a star."
+    ],
+    "canonicalAnswer": "Meteor",
+    "acceptedAnswers": [
+      "Meteor",
+      "meteors",
+      "shooting star",
+      "shooting stars",
+      "falling star"
+    ],
+    "typoTolerantAliases": [
+      "meteor"
+    ],
+    "rejectedAnswers": [
+      "meteorite",
+      "meteoroid",
+      "comet",
+      "asteroid",
+      "fireball"
+    ]
+  },
+  {
+    "id": "cm-0087",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "Solar flare",
+    "explanation": "A solar flare is a sudden, intense increase in radiation from the Sun's atmosphere, usually linked to sunspot regions. It is the most violent event on the Sun's surface.",
+    "fact": "A typical solar flare lasts only 5 to 10 minutes but releases as much energy as perhaps a million hydrogen bombs.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs telling apart a flare from sunspots, prominences and coronal mass ejections.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: solar flare",
+          "supportedClaims": [
+            "A solar flare is a sudden, intense increase in electromagnetic radiation from the Sun's atmosphere, typically associated with sunspots."
+          ]
+        },
+        {
+          "title": "15.3 Solar Activity above the Photosphere - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/15-3-solar-activity-above-the-photosphere",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 15.3: Solar Activity above the Photosphere",
+          "supportedClaims": [
+            "The most violent event on the Sun's surface is a solar flare; a typical flare lasts 5 to 10 minutes and releases energy like perhaps a million hydrogen bombs."
+          ]
+        }
+      ],
+      "notes": "Definition and sunspot link from NASA glossary; duration, energy and \"most violent event\" from OpenStax 15.3. Coronal mass ejection rejected as a related but separate eruption."
+    },
+    "clues": [
+      "A typical one lasts only 5 to 10 minutes.",
+      "It can release energy like perhaps a million hydrogen bombs.",
+      "It is a sudden, intense burst of radiation from the Sun, often near sunspots."
+    ],
+    "canonicalAnswer": "Solar flare",
+    "acceptedAnswers": [
+      "Solar flare",
+      "solar flares",
+      "sun flare"
+    ],
+    "typoTolerantAliases": [
+      "solar flare"
+    ],
+    "rejectedAnswers": [
+      "sunspot",
+      "solar wind",
+      "coronal mass ejection",
+      "prominence",
+      "aurora"
+    ]
+  },
+  {
+    "id": "cm-0088",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "cosmology",
+    "answerLabel": "Hubble constant",
+    "explanation": "The Hubble constant is the number that gives the rate at which the universe expands. In Hubble's law, a galaxy's recession speed equals this constant times its distance.",
+    "fact": "Measurements put the Hubble constant between about 60 and 75 kilometers per second per megaparsec.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs the specific name of the expansion-rate number, not the law itself.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: Hubble constant",
+          "supportedClaims": [
+            "The Hubble constant expresses the rate at which the universe expands, measured between 60 and 75 km/s/Mpc, named for Edwin Hubble."
+          ]
+        },
+        {
+          "title": "26.5 The Expanding Universe - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 26.5: The Expanding Universe",
+          "supportedClaims": [
+            "In Hubble's law, H is the number called the Hubble constant."
+          ]
+        }
+      ],
+      "notes": "Definition and range from NASA glossary; its role in Hubble's law from OpenStax 26.5. Hubble's law rejected as the relation, not the number; cosmological constant rejected."
+    },
+    "clues": [
+      "Its measured value is between 60 and 75 kilometers per second per megaparsec.",
+      "It is the number in the law linking a galaxy's distance to how fast it is moving away.",
+      "It expresses how fast the universe expands, and it is named for Edwin Hubble."
+    ],
+    "canonicalAnswer": "Hubble constant",
+    "acceptedAnswers": [
+      "Hubble constant",
+      "Hubble parameter",
+      "H0",
+      "H naught",
+      "Hubble's constant"
+    ],
+    "typoTolerantAliases": [
+      "Hubble constant"
+    ],
+    "rejectedAnswers": [
+      "Hubble's law",
+      "redshift",
+      "cosmological constant",
+      "speed of light",
+      "dark energy"
+    ]
+  },
+  {
+    "id": "cm-0089",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Kuiper Belt",
+    "explanation": "The Kuiper Belt is a doughnut-shaped region of icy bodies beyond the orbit of Neptune. It is home to Pluto, most of the known dwarf planets, and some comets.",
+    "fact": "NASA's New Horizons spacecraft flew past the Kuiper Belt object Arrokoth on Jan. 1, 2019, after visiting Pluto in 2015.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: the Oort Cloud and asteroid belt are tempting wrong answers.",
+      "sources": [
+        {
+          "title": "Kuiper Belt",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/kuiper-belt/",
+          "accessedOn": "2026-12-21",
+          "section": "Kuiper Belt: Overview",
+          "supportedClaims": [
+            "The Kuiper Belt is a doughnut-shaped region of icy objects beyond Neptune, home to Pluto, most known dwarf planets, some comets, Arrokoth, and millions of icy worlds."
+          ]
+        },
+        {
+          "title": "Comets",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/comets/",
+          "accessedOn": "2026-12-21",
+          "section": "Comets: Overview",
+          "supportedClaims": [
+            "Billions of comets orbit the Sun in the Kuiper Belt and the more distant Oort Cloud."
+          ]
+        }
+      ],
+      "notes": "Shape, location, Pluto, dwarf planets, comets and Arrokoth from NASA Kuiper Belt page. New Horizons flybys (Pluto 2015, Arrokoth 2019) from the same page. Oort Cloud rejected as much farther and spherical."
+    },
+    "clues": [
+      "It holds millions of icy worlds, including the snowman-shaped Arrokoth.",
+      "Many comets come from here, and so do most known dwarf planets.",
+      "It is a doughnut-shaped region of icy objects beyond Neptune that includes Pluto."
+    ],
+    "canonicalAnswer": "Kuiper Belt",
+    "acceptedAnswers": [
+      "Kuiper Belt",
+      "Edgeworth-Kuiper Belt",
+      "Kuiper belts"
+    ],
+    "typoTolerantAliases": [
+      "Kuiper Belt"
+    ],
+    "rejectedAnswers": [
+      "Oort Cloud",
+      "asteroid belt",
+      "heliosphere",
+      "scattered disk"
+    ]
+  },
+  {
+    "id": "cm-0090",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Vega",
+    "explanation": "Vega is a bright white A-type star with a surface temperature near 10,000 K. It was one of the first stars to have its distance measured by parallax, and Earth's wobbling axis will make it the pole star in about 14,000 years.",
+    "fact": "Earth's axis slowly wobbles, so in about 14,000 years the north celestial pole will lie closest to Vega instead of Polaris.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs knowledge of named bright stars beyond Polaris and Sirius.",
+      "sources": [
+        {
+          "title": "2.2 Ancient Astronomy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/2-2-ancient-astronomy",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 2.2: Ancient Astronomy",
+          "supportedClaims": [
+            "In 14,000 years the north celestial pole will be closest to Vega."
+          ]
+        },
+        {
+          "title": "17.2 Colors of Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/17-2-colors-of-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 17.2: Colors of Stars",
+          "supportedClaims": [
+            "Vega is a white star of about 10,000 K."
+          ]
+        },
+        {
+          "title": "19.2 Surveying the Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/19-2-surveying-the-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 19.2: Surveying the Stars",
+          "supportedClaims": [
+            "Struve measured the parallaxes of 61 Cygni, Alpha Centauri and Vega."
+          ]
+        },
+        {
+          "title": "17.3 The Spectra of Stars (and Brown Dwarfs) - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/17-3-the-spectra-of-stars-and-brown-dwarfs",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 17.3: The Spectra of Stars (and Brown Dwarfs)",
+          "supportedClaims": [
+            "Vega is an example of an A-class star."
+          ]
+        }
+      ],
+      "notes": "Pole star in 14,000 years from OpenStax 2.2; 10,000 K white star from OpenStax 17.2; A class from OpenStax 17.3; Struve parallax from OpenStax 19.2. Thuban (past pole star) and Polaris rejected. Avoid reusing the 2.2 precession claim for a later Precession target."
+    },
+    "clues": [
+      "Struve measured its parallax, along with those of 61 Cygni and Alpha Centauri.",
+      "This white A-type star is a standard example of a surface near 10,000 K.",
+      "Because of precession, it will be the pole star in about 14,000 years."
+    ],
+    "canonicalAnswer": "Vega",
+    "acceptedAnswers": [
+      "Vega",
+      "Alpha Lyrae"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "Polaris",
+      "Sirius",
+      "Altair",
+      "Deneb",
+      "Thuban"
+    ]
+  },
+  {
+    "id": "cm-0091",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "compact_objects",
+    "answerLabel": "Event horizon",
+    "explanation": "The event horizon is the boundary around a black hole where the escape velocity equals the speed of light. Nothing, not even light, can escape from inside it, which is why black holes are black.",
+    "fact": "An event horizon is what makes a black hole black: light from inside it can never get out.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs the specific name of the boundary, not the black hole or the singularity.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: event horizon",
+          "supportedClaims": [
+            "The event horizon is the distance from a black hole where escape velocity equals or exceeds light speed; it is the point of no return."
+          ]
+        },
+        {
+          "title": "Anatomy - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/anatomy/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Hole Anatomy",
+          "supportedClaims": [
+            "The event horizon makes a black hole black and can be thought of as its surface."
+          ]
+        }
+      ],
+      "notes": "Definition and \"point of no return\" from NASA glossary; \"surface\" and \"makes a black hole black\" from NASA black hole anatomy. Schwarzschild radius rejected because it names the size, not the boundary itself."
+    },
+    "clues": [
+      "At this boundary, the escape velocity reaches the speed of light.",
+      "We can think of it as the surface of a black hole.",
+      "It is a black hole's \"point of no return\": nothing that crosses it can escape."
+    ],
+    "canonicalAnswer": "Event horizon",
+    "acceptedAnswers": [
+      "Event horizon",
+      "event horizons"
+    ],
+    "typoTolerantAliases": [
+      "event horizon"
+    ],
+    "rejectedAnswers": [
+      "singularity",
+      "photon sphere",
+      "accretion disk",
+      "black hole",
+      "Schwarzschild radius"
+    ]
+  },
+  {
+    "id": "cm-0092",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "gravity",
+    "answerLabel": "General relativity",
+    "explanation": "General relativity is Einstein's theory of gravity, published in 1916. It treats gravity as the curving of spacetime by mass, explaining Mercury's unusual orbit and predicting that light bends near massive objects.",
+    "fact": "General relativity is needed to understand black holes, objects that Newton's ideas about gravity cannot fully describe.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs telling Einstein's gravity theory apart from his earlier special relativity.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: general relativity",
+          "supportedClaims": [
+            "The general theory of relativity (1916) extends the special theory to accelerating systems."
+          ]
+        },
+        {
+          "title": "24.3 Tests of General Relativity - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 24.3: Tests of General Relativity",
+          "supportedClaims": [
+            "General relativity explains Mercury's unusual motion and predicts light rays bending around massive objects; mass determines the curvature of spacetime."
+          ]
+        },
+        {
+          "title": "24.1 Introducing General Relativity - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-1-introducing-general-relativity",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 24.1: Introducing General Relativity",
+          "supportedClaims": [
+            "The general theory of relativity is necessary for understanding black holes."
+          ]
+        }
+      ],
+      "notes": "1916 date and extension of the special theory from NASA glossary; Mercury, light bending and curvature from OpenStax 24.3; black holes link from OpenStax 24.1. Special relativity (1905) rejected."
+    },
+    "clues": [
+      "It explains the odd shifting of Mercury's orbit around the Sun.",
+      "It predicts that massive objects bend passing light rays.",
+      "In Einstein's 1916 theory of gravity, mass curves spacetime."
+    ],
+    "canonicalAnswer": "General relativity",
+    "acceptedAnswers": [
+      "General relativity",
+      "general theory of relativity",
+      "relativity",
+      "theory of relativity",
+      "Einstein's relativity"
+    ],
+    "typoTolerantAliases": [
+      "general relativity"
+    ],
+    "rejectedAnswers": [
+      "special relativity",
+      "Newton's law of gravity",
+      "quantum mechanics",
+      "string theory",
+      "Big Bang theory"
+    ]
+  },
+  {
+    "id": "cm-0093",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Galaxy cluster",
+    "explanation": "A galaxy cluster is a group of a few to a few thousand galaxies held together by gravity. The largest clusters can contain thousands of galaxies.",
+    "fact": "Some galaxy clusters contain thousands of galaxies, all held together by gravity.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs telling clusters of galaxies apart from star clusters and superclusters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: cluster of galaxies",
+          "supportedClaims": [
+            "A cluster of galaxies has between a few and a few thousand member galaxies bound by gravity; also called a galaxy cluster."
+          ]
+        },
+        {
+          "title": "Galaxies - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxies: Overview",
+          "supportedClaims": [
+            "Galaxy clusters may contain thousands of galaxies."
+          ]
+        }
+      ],
+      "notes": "Membership range and gravitational binding from NASA glossary (entry: cluster of galaxies); thousands of galaxies from NASA Galaxies. Local Group rejected as a specific small group; supercluster rejected as a larger structure."
+    },
+    "clues": [
+      "It can have anywhere from a few to a few thousand members.",
+      "Its members are held together by their mutual gravity.",
+      "It is a large group of galaxies bound together."
+    ],
+    "canonicalAnswer": "Galaxy cluster",
+    "acceptedAnswers": [
+      "Galaxy cluster",
+      "cluster of galaxies",
+      "clusters of galaxies",
+      "galaxy clusters"
+    ],
+    "typoTolerantAliases": [
+      "galaxy cluster"
+    ],
+    "rejectedAnswers": [
+      "star cluster",
+      "globular cluster",
+      "supercluster",
+      "galaxy",
+      "Local Group"
+    ]
+  },
+  {
+    "id": "cm-0094",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Rigel",
+    "explanation": "Rigel is a blue supergiant in the constellation Orion, marking the hunter's foot. It has about 20 times the Sun's mass, is at least 70 times larger, and shines about 120,000 times brighter.",
+    "fact": "Rigel's surface is more than twice as hot as the Sun's, which is why it shines blue-white.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: Betelgeuse in the same constellation is a strong lure.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: blue supergiant",
+          "supportedClaims": [
+            "The brightest blue supergiant, Rigel, has about 20 times the Sun's mass, is at least 70 times larger, has a surface more than twice as hot, and emits 120,000 times the Sun's luminosity."
+          ]
+        },
+        {
+          "title": "2.1 The Sky Above - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 2.1: The Sky Above",
+          "supportedClaims": [
+            "The bright blue star below Orion's belt is his foot, called Rigel."
+          ]
+        }
+      ],
+      "notes": "Mass, size, temperature and luminosity from NASA glossary (blue supergiant); position in Orion from OpenStax 2.1. Betelgeuse (the red armpit star) and Bellatrix rejected."
+    },
+    "clues": [
+      "It gives off about 120,000 times the Sun's light.",
+      "It is the brightest blue supergiant, about 20 times the Sun's mass.",
+      "In Orion it marks the hunter's foot, below the belt."
+    ],
+    "canonicalAnswer": "Rigel",
+    "acceptedAnswers": [
+      "Rigel",
+      "Beta Orionis"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "Betelgeuse",
+      "Bellatrix",
+      "Sirius",
+      "Polaris",
+      "Vega"
+    ]
+  },
+  {
+    "id": "cm-0095",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Hot Jupiter",
+    "explanation": "A hot Jupiter is a gas giant exoplanet that orbits very close to its star, completing an orbit in less than 10 days. The first exoplanet confirmed around a main-sequence star, 51 Pegasi b, is one.",
+    "fact": "The hot Jupiter 51 Pegasi b, now officially named Dimidium, orbits its star every 4.2 days.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a named exoplanet class rather than a single object.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: hot Jupiter",
+          "supportedClaims": [
+            "Hot Jupiters are gas giant exoplanets orbiting their stars in less than 10 days; 51 Pegasi b (Dimidium), discovered in 1995, orbits every 4.2 days."
+          ]
+        }
+      ],
+      "notes": "All claims from NASA glossary (hot Jupiter). Gas giant rejected as too general; Jupiter rejected as our own planet."
+    },
+    "clues": [
+      "The first one confirmed around a Sun-like star was found in 1995.",
+      "This kind of gas giant orbits its star in less than 10 days.",
+      "The name pairs a temperature word with our largest planet."
+    ],
+    "canonicalAnswer": "Hot Jupiter",
+    "acceptedAnswers": [
+      "Hot Jupiter",
+      "hot Jupiters"
+    ],
+    "typoTolerantAliases": [
+      "hot Jupiter"
+    ],
+    "rejectedAnswers": [
+      "Jupiter",
+      "super Earth",
+      "brown dwarf",
+      "gas giant",
+      "mini Neptune"
+    ]
+  },
+  {
+    "id": "cm-0096",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Eta Carinae",
+    "explanation": "Eta Carinae is a hot supergiant with at least 100 times the Sun's mass, one of the most massive stars known. It shines about 4 million times brighter than the Sun and has blown off giant lobes of gas.",
+    "fact": "Eta Carinae's 1843 outburst is the largest mass loss event that any star is known to have survived.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a specific named star known mostly to enthusiasts.",
+      "sources": [
+        {
+          "title": "22.5 The Evolution of More Massive Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/22-5-the-evolution-of-more-massive-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 22.5: The Evolution of More Massive Stars",
+          "supportedClaims": [
+            "Eta Carinae, at least 100 times the Sun's mass, is one of the most massive known stars; it has a luminosity 4 million times the Sun's; Hubble shows two lobes from an 1843 outburst, the largest mass loss any known star has survived."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: stellar wind",
+          "supportedClaims": [
+            "Eta Carinae produces denser, faster stellar winds."
+          ]
+        }
+      ],
+      "notes": "Mass, luminosity, lobes and 1843 outburst from OpenStax 22.5; strong stellar winds from NASA glossary. Carina Nebula rejected (the surrounding nebula, not the star)."
+    },
+    "clues": [
+      "It survived an 1843 outburst, the largest mass loss any star is known to have lived through.",
+      "Hubble shows it inside two giant lobes of material it threw off.",
+      "This hot supergiant has at least 100 times the Sun's mass and shines about 4 million times brighter."
+    ],
+    "canonicalAnswer": "Eta Carinae",
+    "acceptedAnswers": [
+      "Eta Carinae",
+      "Eta Car"
+    ],
+    "typoTolerantAliases": [
+      "Eta Carinae"
+    ],
+    "rejectedAnswers": [
+      "Betelgeuse",
+      "Rigel",
+      "Carina Nebula",
+      "Pistol Star",
+      "Polaris"
+    ]
+  },
+  {
+    "id": "cm-0097",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Eris",
+    "explanation": "Eris is a dwarf planet about the same size as Pluto but about three times farther from the Sun. Its discovery in 2005 started the debate that led the IAU to define \"planet\" in 2006 and reclassify Pluto.",
+    "fact": "Before it got its official name, Eris was nicknamed Xena after a TV warrior princess.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a lesser-known dwarf planet, with Pluto as a strong lure.",
+      "sources": [
+        {
+          "title": "Eris",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dwarf-planets/eris/",
+          "accessedOn": "2026-12-21",
+          "section": "Eris: Overview and Namesake",
+          "supportedClaims": [
+            "Eris is about Pluto's size but three times farther from the Sun; discovered Jan. 5, 2005; nicknamed Xena; named in 2006 for the Greek goddess of discord; its moon is Dysnomia; its discovery led to the 2006 IAU planet definition."
+          ]
+        },
+        {
+          "title": "13.4 The Origin and Fate of Comets and Related Objects - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-4-the-origin-and-fate-of-comets-and-related-objects",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.4: Asteroids and Comets beyond Neptune",
+          "supportedClaims": [
+            "Eris, Makemake and Haumea, the largest after Pluto, are classed as dwarf planets."
+          ]
+        }
+      ],
+      "notes": "Discovery, Xena nickname, Dysnomia, naming and IAU debate from NASA Eris; dwarf planet status alongside Makemake and Haumea from OpenStax 13.4. Pluto rejected despite similar size."
+    },
+    "clues": [
+      "Its moon is Dysnomia, named for a spirit of lawlessness.",
+      "Its discovery in 2005 helped lead to the 2006 decision that reclassified Pluto.",
+      "This dwarf planet, about Pluto's size, is named for the Greek goddess of discord."
+    ],
+    "canonicalAnswer": "Eris",
+    "acceptedAnswers": [
+      "Eris",
+      "dwarf planet Eris",
+      "2003 UB313",
+      "Xena"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "Pluto",
+      "Ceres",
+      "Makemake",
+      "Haumea",
+      "Sedna"
+    ]
+  },
+  {
+    "id": "cm-0098",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "Kilonova",
+    "explanation": "A kilonova is the flash that follows the merger of two neutron stars, or a neutron star and a black hole. Its glow comes from the radioactive decay of heavy elements made in the merger.",
+    "fact": "One neutron star merger was estimated to have produced about 200 Earth masses of gold and around 500 Earth masses of platinum.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a recent, specialized term that sits between nova and supernova.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: kilonova",
+          "supportedClaims": [
+            "A kilonova follows the merger of two neutron stars or a neutron star and a black hole; its light comes from decay of radioactive elements heavier than iron; it is about 1,000 times brighter than a nova and 1,000 times dimmer than a supernova."
+          ]
+        },
+        {
+          "title": "24.7 Gravitational Wave Astronomy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 24.7: Gravitational Wave Astronomy",
+          "supportedClaims": [
+            "A neutron star merger ejected material rich in heavy elements, as kilonova theory predicted, producing about 200 Earth masses of gold and 500 Earth masses of platinum."
+          ]
+        }
+      ],
+      "notes": "Definition, brightness and heavy-element heating from NASA glossary; gold and platinum estimates and heavy-element ejecta from OpenStax 24.7 (merger observed with gravitational waves). Supernova and nova rejected."
+    },
+    "clues": [
+      "It is about 1,000 times brighter than a nova, but about 1,000 times dimmer than a supernova.",
+      "Its glow is powered by the decay of radioactive elements heavier than iron.",
+      "It follows the merger of two neutron stars, or of a neutron star and a black hole."
+    ],
+    "canonicalAnswer": "Kilonova",
+    "acceptedAnswers": [
+      "Kilonova",
+      "kilonovae",
+      "kilonovas"
+    ],
+    "typoTolerantAliases": [
+      "kilonova"
+    ],
+    "rejectedAnswers": [
+      "supernova",
+      "nova",
+      "hypernova",
+      "gamma ray burst",
+      "magnetar"
+    ]
+  },
+  {
+    "id": "cm-0099",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "solar",
+    "answerLabel": "Heliosphere",
+    "explanation": "The heliosphere is the giant magnetic bubble the solar wind blows around the Sun and planets. It extends well past the planets and shields them from galactic cosmic radiation; outside it lies interstellar space.",
+    "fact": "Because the heliosphere is made by the Sun's outflowing wind, Earth actually sits inside the Sun's extended atmosphere.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: specialist heliophysics vocabulary; magnetosphere and solar wind are tempting near misses.",
+      "sources": [
+        {
+          "title": "Heliosphere - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/heliophysics/focus-areas/heliosphere/",
+          "accessedOn": "2026-12-21",
+          "section": "Heliosphere",
+          "supportedClaims": [
+            "The solar wind travels to some three times Pluto's distance before meeting the interstellar medium, forming a giant bubble called the heliosphere that shields the planets from galactic cosmic radiation."
+          ]
+        },
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Sun: Facts",
+          "supportedClaims": [
+            "Helios lends his name to the heliosphere; the solar wind forms a magnetic bubble called the heliosphere beyond the planets, so Earth exists inside the Sun's atmosphere."
+          ]
+        }
+      ],
+      "notes": "Extent, shield role and solar-wind origin from NASA Heliosphere; Helios naming, \"bubble\", and Earth inside the Sun's atmosphere from NASA Sun facts. Heliopause rejected as the boundary, not the bubble; magnetosphere rejected as Earth's own shield."
+    },
+    "clues": [
+      "Its name comes from Helios, the Sun god of Greek myth.",
+      "It reaches out to about three times Pluto's distance before meeting the interstellar medium.",
+      "This giant bubble, blown by the solar wind, shields the planets from galactic cosmic rays."
+    ],
+    "canonicalAnswer": "Heliosphere",
+    "acceptedAnswers": [
+      "Heliosphere",
+      "heliospheres"
+    ],
+    "typoTolerantAliases": [
+      "heliosphere"
+    ],
+    "rejectedAnswers": [
+      "magnetosphere",
+      "heliopause",
+      "corona",
+      "Oort Cloud",
+      "solar wind"
+    ]
+  },
+  {
+    "id": "cm-0100",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "Lagrange point",
+    "explanation": "A Lagrange point is one of five places near two large orbiting bodies where a small object can stay in a fixed pattern with them. The gravitational pulls balance the force needed to move along, so spacecraft parked there use little fuel.",
+    "fact": "The Sun-Earth L2 point, about 1.5 million kilometers from Earth, is used by the James Webb Space Telescope.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: orbital mechanics term; barycenter is a strong lure.",
+      "sources": [
+        {
+          "title": "What is a Lagrange Point? - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/resource/what-is-a-lagrange-point/",
+          "accessedOn": "2026-12-21",
+          "section": "What is a Lagrange Point?",
+          "supportedClaims": [
+            "There are five Lagrange points; three (L1-L3) are unstable and two (L4, L5) stable; they are named for Joseph-Louis Lagrange; spacecraft use them to reduce fuel; Sun-Earth L2 is the planned home of the James Webb Space Telescope."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: Lagrange points",
+          "supportedClaims": [
+            "Lagrange points are five locations near two massive bodies where a third body can remain; Sun-Earth L1 is about 1.5 million km sunward of Earth and L2 the same distance opposite, used by Webb."
+          ]
+        }
+      ],
+      "notes": "Five points, stability, SOHO/Webb uses and the namesake from NASA Lagrange points; L1/L2 distances and Webb at L2 from NASA glossary."
+    },
+    "clues": [
+      "There are five of these, and only two of them, L4 and L5, are stable.",
+      "The Webb telescope sits at the second one for the Sun and Earth.",
+      "It is a spot where a small object can keep pace with two large ones, named after an 18th-century mathematician."
+    ],
+    "canonicalAnswer": "Lagrange point",
+    "acceptedAnswers": [
+      "Lagrange point",
+      "Lagrange points",
+      "Lagrangian point",
+      "Lagrangian points",
+      "libration point"
+    ],
+    "typoTolerantAliases": [
+      "Lagrange point",
+      "Lagrangian point"
+    ],
+    "rejectedAnswers": [
+      "barycenter",
+      "Roche limit",
+      "geostationary orbit",
+      "escape velocity",
+      "aphelion"
+    ]
+  }
+]

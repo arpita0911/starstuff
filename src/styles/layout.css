@@ -1,0 +1,277 @@
+/* App shell: one scrolling main area, centered 640px column, fixed bottom nav with safe areas. */
+.starfield {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.starfield .nebula {
+  position: absolute;
+  inset: -20% -30% auto auto;
+  width: 90vmax;
+  height: 70vmax;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(110, 84, 108, 0.16), rgba(36, 46, 73, 0.1) 55%, transparent 75%);
+  opacity: 0.9;
+}
+
+.starfield .orbit-deco {
+  position: absolute;
+  top: -110px;
+  right: -150px;
+  width: 360px;
+  height: 360px;
+  fill: none;
+  stroke: rgba(177, 139, 154, 0.12);
+  stroke-width: 1;
+  transform: rotate(-24deg);
+}
+
+.starfield .orbit-deco .inner {
+  stroke: rgba(177, 139, 154, 0.07);
+  stroke-dasharray: 2 6;
+}
+
+.starfield .orbit-deco circle {
+  fill: rgba(255, 224, 230, 0.5);
+  stroke: none;
+}
+
+.starfield > span:not(.nebula) {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: #f3e3ee;
+  opacity: 0.45;
+}
+
+.starfield > span.s {
+  width: 1px;
+  height: 1px;
+  opacity: 0.55;
+}
+
+.starfield > span.l {
+  width: 2.5px;
+  height: 2.5px;
+  opacity: 0.6;
+  box-shadow: 0 0 6px rgba(255, 224, 230, 0.35);
+}
+
+.app {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page {
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: calc(var(--safe-top) + var(--space-2)) calc(var(--pad-x) + var(--safe-right)) var(--space-7) calc(var(--pad-x) + var(--safe-left));
+  flex: 1;
+}
+
+.page.with-nav {
+  padding-bottom: calc(var(--nav-height) + var(--safe-bottom) + var(--space-5));
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 44px;
+  margin: 0 calc(var(--space-2) * -1) var(--space-1) 0;
+}
+
+.page-header .title-block {
+  min-width: 0;
+}
+
+.page-title {
+  min-height: 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: var(--space-2) 0 var(--space-4);
+}
+
+.page-title p {
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 650;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  color: var(--text);
+}
+
+.brand svg {
+  width: 22px;
+  height: 22px;
+}
+
+.section {
+  margin-top: var(--space-6);
+}
+
+.section > h2 {
+  margin-bottom: var(--space-3);
+}
+
+/* ---------------------------------------------------------------- bottom navigation */
+.bottom-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  background: rgba(20, 19, 32, 0.94);
+  border-top: 1px solid var(--border-soft);
+  padding-bottom: var(--safe-bottom);
+  padding-left: var(--safe-left);
+  padding-right: var(--safe-right);
+}
+
+@supports (backdrop-filter: blur(8px)) {
+  .bottom-nav {
+    background: rgba(20, 19, 32, 0.86);
+    backdrop-filter: blur(10px);
+  }
+}
+
+.bottom-nav ul {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0 var(--space-2);
+  max-width: var(--content-max);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: var(--nav-height);
+}
+
+.bottom-nav a {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  text-decoration: none;
+  color: var(--text-subtle);
+  font-size: var(--fs-micro);
+  font-weight: 560;
+  letter-spacing: 0.02em;
+  border-radius: var(--radius-control);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.bottom-nav a .nav-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 26px;
+  border-radius: var(--radius-pill);
+  transition: background-color 220ms var(--ease-out), color 220ms var(--ease-out), transform 220ms var(--ease-spring);
+}
+
+.bottom-nav a:active .nav-icon {
+  transform: scale(0.9);
+}
+
+.bottom-nav a[aria-current='page'] {
+  color: var(--primary);
+}
+
+.bottom-nav a[aria-current='page'] .nav-icon {
+  background: rgba(255, 224, 230, 0.12);
+}
+
+.bottom-nav a:focus-visible {
+  outline-offset: -4px;
+}
+
+/* ---------------------------------------------------------------- status banner */
+.status-banner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 8px var(--space-2) 8px var(--space-3);
+  margin-bottom: var(--space-3);
+  border-radius: var(--radius-control);
+  background: var(--neutral-bg);
+  color: var(--neutral-text);
+  font-size: var(--fs-small);
+  line-height: 1.4;
+  min-height: 44px;
+}
+
+.status-banner svg {
+  flex: none;
+}
+
+.status-banner .banner-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.status-banner.warn {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.status-banner.error {
+  background: var(--error-bg);
+  color: var(--error-text);
+}
+
+.status-banner button,
+.status-banner a {
+  flex: none;
+  min-height: 36px;
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-pill);
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+/* ---------------------------------------------------------------- centered states */
+.center-screen {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: calc(var(--safe-top) + var(--space-6)) var(--pad-x) calc(var(--safe-bottom) + var(--space-6));
+  text-align: center;
+}
+
+.center-screen .stack {
+  max-width: 360px;
+  display: grid;
+  gap: var(--space-4);
+  justify-items: center;
+}
+
+.splash-mark {
+  width: 72px;
+  height: 72px;
+}

@@ -1,0 +1,385 @@
+/* Purposeful, short, lightweight motion (transform/opacity only, CSS only, no libraries).
+   Everything here is removed under prefers-reduced-motion (bottom of this file). */
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes clue-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+    filter: blur(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes tile-pop {
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes answer-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) rotateX(70deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* subtle incorrect feedback: a small horizontal nudge (two names so it can restart) */
+@keyframes nudge {
+  20% {
+    transform: translateX(-4px);
+  }
+  45% {
+    transform: translateX(4px);
+  }
+  70% {
+    transform: translateX(-2px);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes nudge-b {
+  20% {
+    transform: translateX(-4px);
+  }
+  45% {
+    transform: translateX(4px);
+  }
+  70% {
+    transform: translateX(-2px);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes correct-glow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(143, 207, 182, 0.45);
+  }
+  100% {
+    box-shadow: 0 0 0 10px rgba(143, 207, 182, 0);
+  }
+}
+
+@keyframes halo {
+  0% {
+    opacity: 0.7;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.9);
+  }
+}
+
+@keyframes answer-glow {
+  0% {
+    text-shadow: 0 0 0 rgba(255, 224, 230, 0);
+  }
+  35% {
+    text-shadow: 0 0 14px rgba(255, 224, 230, 0.55);
+  }
+  100% {
+    text-shadow: 0 0 0 rgba(255, 224, 230, 0);
+  }
+}
+
+@keyframes flip {
+  0% {
+    transform: rotateX(0);
+  }
+  50% {
+    transform: rotateX(90deg);
+  }
+  100% {
+    transform: rotateX(0);
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+@keyframes soft-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+@keyframes drift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-6%, 4%, 0);
+  }
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-turn {
+  from {
+    transform: rotate(-24deg);
+  }
+  to {
+    transform: rotate(336deg);
+  }
+}
+
+@keyframes grow-x {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes draw-arc {
+  from {
+    stroke-dashoffset: var(--arc-len, 400);
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------------------------------------------------------------- page + cards */
+.page-enter {
+  animation: page-in 260ms var(--ease-out) both;
+}
+
+.game-grid > li {
+  animation: card-in 380ms var(--ease-out) both;
+}
+
+.game-grid > li:nth-child(2) {
+  animation-delay: 50ms;
+}
+.game-grid > li:nth-child(3) {
+  animation-delay: 90ms;
+}
+.game-grid > li:nth-child(4) {
+  animation-delay: 130ms;
+}
+.game-grid > li:nth-child(5) {
+  animation-delay: 170ms;
+}
+
+/* ---------------------------------------------------------------- ambient */
+.starfield > span.tw {
+  animation: twinkle var(--dur, 6s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.starfield .nebula {
+  animation: drift 60s ease-in-out infinite alternate;
+}
+
+.starfield .orbit-deco {
+  animation: orbit-turn 240s linear infinite;
+}
+
+.game-art .art-twinkle {
+  animation: twinkle 5s ease-in-out infinite;
+}
+
+.game-art .art-pulse {
+  animation: soft-pulse 4s ease-in-out infinite;
+}
+
+.game-art .art-spin {
+  transform-origin: 32px 32px;
+  animation: spin-slow 40s linear infinite;
+}
+
+/* ---------------------------------------------------------------- gameplay */
+.clue.new {
+  animation: clue-in 380ms var(--ease-out) both;
+}
+
+.input.nudge-0 {
+  animation: nudge 360ms var(--ease-out);
+}
+
+.input.nudge-1 {
+  animation: nudge-b 360ms var(--ease-out);
+}
+
+.tile.revealed {
+  animation: flip 320ms var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 60ms);
+}
+
+/* ---------------------------------------------------------------- results */
+.result-panel {
+  animation: reveal 300ms var(--ease-out) both;
+}
+
+.result-panel.fresh > * {
+  animation: reveal 360ms var(--ease-out) both;
+}
+.result-panel.fresh > :nth-child(2) {
+  animation-delay: 80ms;
+}
+.result-panel.fresh > :nth-child(3) {
+  animation-delay: 140ms;
+}
+.result-panel.fresh > :nth-child(4) {
+  animation-delay: 200ms;
+}
+.result-panel.fresh > :nth-child(n + 5) {
+  animation-delay: 260ms;
+}
+
+.result-panel.fresh .result-badge {
+  position: relative;
+  animation: pop 420ms var(--ease-spring) both;
+}
+
+.result-panel.fresh .result-badge.won::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid #8fcfb6;
+  animation: halo 900ms var(--ease-out) 120ms both;
+}
+
+.result-panel.fresh.o-won .answer {
+  animation: answer-glow 1400ms var(--ease-out) 200ms both;
+}
+
+.spinner {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 224, 230, 0.25);
+  border-top-color: var(--primary);
+  animation: spin 0.9s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .starfield > span.tw,
+  .starfield .nebula,
+  .starfield .orbit-deco,
+  .game-art * {
+    animation: none !important;
+  }
+  .spinner {
+    animation: spin 1.6s linear infinite !important;
+    animation-duration: 1.6s !important;
+    animation-iteration-count: infinite !important;
+  }
+}

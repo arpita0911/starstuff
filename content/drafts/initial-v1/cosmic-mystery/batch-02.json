@@ -1,0 +1,1167 @@
+[
+  {
+    "id": "cm-0021",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "galaxies",
+    "answerLabel": "Milky Way",
+    "explanation": "The Milky Way is our home spiral galaxy, with a stellar disk more than 100,000 light-years wide. Seen from inside the disk, its crowded stars blend into a pale band across the sky.",
+    "fact": "Our solar system lies about halfway out from the galaxy's center and takes about 240 million years to complete one orbit around it.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the most familiar galaxy; the \"pale band\" clue points straight to its name.",
+      "sources": [
+        {
+          "title": "Galaxies - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxies: Our Milky Way",
+          "supportedClaims": [
+            "The Milky Way is a spiral galaxy with a disk of stars spanning more than 100,000 light-years.",
+            "Earth lies along a spiral arm about halfway from the center.",
+            "The solar system takes about 240 million years to orbit the Milky Way once."
+          ]
+        }
+      ],
+      "notes": "Spiral type, size, position and orbital period checked on NASA Galaxies. Andromeda and other Local Group members rejected."
+    },
+    "clues": [
+      "This spiral galaxy is home to the Sun and Earth.",
+      "Its disk of stars spans more than 100,000 light-years.",
+      "From a dark site it appears as a faint, pale band of light across the night sky."
+    ],
+    "canonicalAnswer": "Milky Way",
+    "acceptedAnswers": [
+      "Milky Way",
+      "the Milky Way",
+      "Milky Way Galaxy",
+      "our galaxy",
+      "our home galaxy"
+    ],
+    "typoTolerantAliases": [
+      "Milky Way",
+      "Milky Way Galaxy"
+    ],
+    "rejectedAnswers": [
+      "Andromeda",
+      "Triangulum",
+      "Large Magellanic Cloud",
+      "Local Group"
+    ]
+  },
+  {
+    "id": "cm-0022",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "solar",
+    "answerLabel": "Sun",
+    "explanation": "The Sun is a 4.5-billion-year-old yellow dwarf star made mostly of hydrogen and helium. It sits at the center of the solar system and contains nearly all of its mass.",
+    "fact": "The Sun is about 150 million kilometers (93 million miles) from Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the third clue is unmistakable.",
+      "sources": [
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Our Sun: Facts; Formation",
+          "supportedClaims": [
+            "The Sun is a 4.5 billion-year-old yellow dwarf star of hydrogen and helium.",
+            "It is about 150 million km from Earth.",
+            "It accounts for 99.8% of the solar system's mass."
+          ]
+        }
+      ],
+      "notes": "Age, class, composition and mass share checked on NASA Sun facts. The generic word \"star\" is rejected because the clues ask for this particular star; other named stars rejected."
+    },
+    "clues": [
+      "This hot, glowing ball of hydrogen and helium is about 4.5 billion years old.",
+      "Astronomers classify it as a yellow dwarf star.",
+      "It lies at the center of our solar system and holds about 99.8% of its mass."
+    ],
+    "canonicalAnswer": "Sun",
+    "acceptedAnswers": [
+      "Sun",
+      "the Sun",
+      "our Sun",
+      "Sol"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "star",
+      "Proxima Centauri",
+      "Sirius",
+      "Polaris",
+      "Alpha Centauri"
+    ]
+  },
+  {
+    "id": "cm-0023",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "gravity",
+    "answerLabel": "Gravity",
+    "explanation": "Gravity is the attraction every object exerts on every other. It holds the Moon in orbit around Earth and Earth around the Sun; Newton's universal law of gravitation describes it.",
+    "fact": "Gravity weakens with distance but never truly vanishes; some gravity is present everywhere in space.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: an everyday concept; the falling-apple and Newton clue settles it.",
+      "sources": [
+        {
+          "title": "What Is Microgravity? - NASA",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/",
+          "accessedOn": "2026-12-21",
+          "section": "What Is Microgravity?: Is There Gravity in Space?",
+          "supportedClaims": [
+            "Gravity causes every object to pull every other object toward it.",
+            "Gravity holds the Moon in orbit around Earth and makes Earth orbit the Sun.",
+            "Gravity weakens with distance, but a small amount is found everywhere in space."
+          ]
+        },
+        {
+          "title": "3.3 Newton’s Universal Law of Gravitation - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/3-3-newtons-universal-law-of-gravitation",
+          "accessedOn": "2026-12-21",
+          "section": "3.3 Newton’s Universal Law of Gravitation",
+          "supportedClaims": [
+            "Newton formulated a universal law of gravitation describing attraction between all material bodies."
+          ]
+        }
+      ],
+      "notes": "Universal attraction and orbital role checked on NASA \"What Is Microgravity?\" and OpenStax 3.3. The apple anecdote is presented as an illustration only. Microgravity and magnetism rejected."
+    },
+    "clues": [
+      "This force acts between all objects that have mass.",
+      "It keeps the Moon circling Earth and Earth circling the Sun.",
+      "It makes a dropped apple fall, and Isaac Newton described it with a universal law."
+    ],
+    "canonicalAnswer": "Gravity",
+    "acceptedAnswers": [
+      "Gravity",
+      "gravitation",
+      "gravitational force",
+      "force of gravity",
+      "gravitational attraction"
+    ],
+    "typoTolerantAliases": [
+      "Gravity",
+      "gravitation"
+    ],
+    "rejectedAnswers": [
+      "magnetism",
+      "inertia",
+      "electromagnetism",
+      "microgravity"
+    ]
+  },
+  {
+    "id": "cm-0024",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Moon",
+    "explanation": "Earth's Moon likely formed from the wreckage of a giant impact. It spins once per orbit, so one face always points at Earth, and its gravity raises our ocean tides.",
+    "fact": "The Moon is slowly drifting away from Earth, by about an inch (2.5 cm) every year.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the third clue identifies it directly.",
+      "sources": [
+        {
+          "title": "Moon Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Moon Facts: Orbit and Rotation; Formation",
+          "supportedClaims": [
+            "The Moon likely formed after a Mars-sized body collided with Earth.",
+            "It rotates at the same rate it revolves, so the same hemisphere always faces Earth.",
+            "It moves about an inch farther from Earth each year."
+          ]
+        },
+        {
+          "title": "4.6 Ocean Tides and the Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-6-ocean-tides-and-the-moon",
+          "accessedOn": "2026-12-21",
+          "section": "4.6 Ocean Tides and the Moon",
+          "supportedClaims": [
+            "The Moon's differing gravitational pull creates tidal bulges in Earth's oceans."
+          ]
+        }
+      ],
+      "notes": "Formation, synchronous rotation and recession checked on NASA Moon facts; tides on OpenStax 4.6. \"Far side\" is not called dark; not used. Other moons rejected."
+    },
+    "clues": [
+      "This world probably formed from debris after a Mars-sized body hit the young Earth.",
+      "It always keeps the same hemisphere turned toward us.",
+      "It is Earth's only natural satellite and the main cause of ocean tides."
+    ],
+    "canonicalAnswer": "Moon",
+    "acceptedAnswers": [
+      "Moon",
+      "the Moon",
+      "Earth's Moon",
+      "our Moon",
+      "Luna"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "Mars",
+      "Phobos",
+      "Titan",
+      "Europa",
+      "Sun"
+    ]
+  },
+  {
+    "id": "cm-0025",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "exploration",
+    "answerLabel": "Apollo 11",
+    "explanation": "Apollo 11 carried Neil Armstrong, Buzz Aldrin and Michael Collins. On July 20, 1969, the Eagle landed at Tranquility Base and Armstrong and Aldrin stepped onto the lunar surface.",
+    "fact": "The whole Apollo 11 trip lasted about eight days, from launch on July 16, 1969 to splashdown on July 24.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: one of the most famous events in exploration history; the third clue is decisive.",
+      "sources": [
+        {
+          "title": "Apollo 11 - NASA",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/mission/apollo-11/",
+          "accessedOn": "2026-12-21",
+          "section": "Apollo 11 mission overview; July 20, 1969: One Giant Leap For Mankind",
+          "supportedClaims": [
+            "Crew: Neil Armstrong, Buzz Aldrin, Michael Collins.",
+            "Launched July 16, 1969; splashdown July 24, 1969.",
+            "The Eagle landed at Tranquility Base on July 20, 1969, the first crewed lunar landing."
+          ]
+        }
+      ],
+      "notes": "Crew, dates, Eagle and Tranquility Base checked on NASA Apollo 11 mission page. Later and earlier Apollo flights rejected; Apollo 8 orbited without landing."
+    },
+    "clues": [
+      "This mission launched three astronauts toward the Moon in July 1969.",
+      "Its lunar module, Eagle, touched down at a spot called Tranquility Base.",
+      "During it, Neil Armstrong and Buzz Aldrin became the first humans to walk on the Moon."
+    ],
+    "canonicalAnswer": "Apollo 11",
+    "acceptedAnswers": [
+      "Apollo 11",
+      "Apollo XI",
+      "Apollo eleven"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "Apollo 12",
+      "Apollo 13",
+      "Apollo 8",
+      "Gemini",
+      "Artemis"
+    ]
+  },
+  {
+    "id": "cm-0026",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "stellar_physics",
+    "answerLabel": "Red giant",
+    "explanation": "When a Sun-like star exhausts the hydrogen in its core, the core contracts and heats while the outer layers balloon and cool. The result is a huge, reddish red giant.",
+    "fact": "The Sun is expected to become a red giant in about 5 billion years, then later shed its outer layers.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a standard stellar-life term; the color clue plus \"giant\" swelling is generous.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Types of Stars: Red Giants",
+          "supportedClaims": [
+            "When a main sequence star under 8 solar masses runs out of core hydrogen it begins to change into a red giant.",
+            "The Sun will become a red giant in about 5 billion years.",
+            "Arcturus in Boötes is an example for stargazers."
+          ]
+        }
+      ],
+      "notes": "Mechanism, Sun timing and Arcturus example checked on NASA star types (Red Giants). Red supergiants (from massive stars) and red dwarfs rejected."
+    },
+    "clues": [
+      "This is a late stage in the life of a star like the Sun.",
+      "It begins when the star runs out of hydrogen in its core, and its outer layers swell enormously.",
+      "The swollen star's cooler surface glows with a ruddy color; Arcturus is a bright example."
+    ],
+    "canonicalAnswer": "Red giant",
+    "acceptedAnswers": [
+      "Red giant",
+      "red giants",
+      "red giant star"
+    ],
+    "typoTolerantAliases": [
+      "Red giant"
+    ],
+    "rejectedAnswers": [
+      "red dwarf",
+      "red supergiant",
+      "white dwarf",
+      "supergiant"
+    ]
+  },
+  {
+    "id": "cm-0027",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Io",
+    "explanation": "Io is caught in a gravitational tug-of-war between Jupiter and neighboring moons. The flexing heats its interior, powering hundreds of volcanoes that bury craters under fresh deposits.",
+    "fact": "Some of Io's volcanoes blast lava fountains dozens of kilometers high.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a well-known Galilean moon; the volcano clue is decisive.",
+      "sources": [
+        {
+          "title": "Io - Io",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
+          "accessedOn": "2026-12-21",
+          "section": "Io: Facts About Io",
+          "supportedClaims": [
+            "Io is the most volcanically active world in the solar system with hundreds of volcanoes.",
+            "Some volcanoes erupt lava fountains dozens of miles or kilometers high.",
+            "Volcanic deposits resurface Io faster than impacts can mark it with large craters.",
+            "Io is in a tug-of-war between Jupiter and neighboring moons."
+          ]
+        }
+      ],
+      "notes": "Volcanism, resurfacing and tidal tug-of-war checked on NASA Io page; tidal heating also in OpenStax 12.2. Other Galilean moons and Enceladus (geysers, not lava) rejected."
+    },
+    "clues": [
+      "This colorful moon orbits Jupiter.",
+      "Its surface is repaved so quickly that large impact craters are erased.",
+      "It is the most volcanically active world in the solar system."
+    ],
+    "canonicalAnswer": "Io",
+    "acceptedAnswers": [
+      "Io",
+      "Jupiter's moon Io"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "Europa",
+      "Ganymede",
+      "Callisto",
+      "Enceladus",
+      "Triton"
+    ]
+  },
+  {
+    "id": "cm-0028",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Magellanic Clouds",
+    "explanation": "The Large and Small Magellanic Clouds are dwarf irregular galaxies that orbit the Milky Way. From southern skies they look like two detached patches of the Milky Way.",
+    "fact": "A supernova seen in the Large Magellanic Cloud in 1987 gave astronomers their most detailed look ever at a massive star exploding.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: well known to southern stargazers; the Large/Small clue is generous.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: dwarf galaxy; irregular galaxy",
+          "supportedClaims": [
+            "The Large and Small Magellanic Clouds, visible in the Southern Hemisphere, are satellite galaxies of the Milky Way classified as dwarf irregulars."
+          ]
+        },
+        {
+          "title": "23.3 Supernova Observations - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-3-supernova-observations",
+          "accessedOn": "2026-12-21",
+          "section": "23.3 Supernova Observations: Supernova 1987A",
+          "supportedClaims": [
+            "A survey of the Large Magellanic Cloud revealed a supernova in 1987.",
+            "That 1987 event is the source of our most detailed information about a type II (massive-star) supernova."
+          ]
+        }
+      ],
+      "notes": "Satellite status and dwarf irregular class from NASA Universe glossary; 1987 supernova from OpenStax 23.3. Andromeda and Triangulum (spirals) rejected."
+    },
+    "clues": [
+      "These two small galaxies are among our closest galactic neighbors.",
+      "They orbit the Milky Way as satellite galaxies and have irregular shapes.",
+      "Visible without a telescope from the Southern Hemisphere, they come in a Large and a Small version."
+    ],
+    "canonicalAnswer": "Magellanic Clouds",
+    "acceptedAnswers": [
+      "Magellanic Clouds",
+      "Magellanic Cloud",
+      "Large Magellanic Cloud",
+      "Small Magellanic Cloud",
+      "Large and Small Magellanic Clouds",
+      "LMC",
+      "SMC"
+    ],
+    "typoTolerantAliases": [
+      "Magellanic Clouds",
+      "Magellanic Cloud",
+      "Large Magellanic Cloud",
+      "Small Magellanic Cloud"
+    ],
+    "rejectedAnswers": [
+      "Andromeda",
+      "Triangulum",
+      "Pleiades",
+      "Milky Way"
+    ]
+  },
+  {
+    "id": "cm-0029",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "exploration",
+    "answerLabel": "Cassini",
+    "explanation": "NASA's Cassini launched in 1997 and orbited Saturn from 2004, studying its rings and icy moons. With its propellant almost gone, controllers ended the mission by diving it into Saturn in 2017.",
+    "fact": "Cassini carried a passenger, the Huygens probe, which landed on Saturn's largest moon, Titan.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a famous mission; the Saturn plunge clue makes it fair.",
+      "sources": [
+        {
+          "title": "Cassini-Huygens - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/cassini/",
+          "accessedOn": "2026-12-21",
+          "section": "Cassini-Huygens mission overview",
+          "supportedClaims": [
+            "Cassini launched Oct. 15, 1997 to the Saturn system.",
+            "It began the first in-depth, up-close study of Saturn, its rings and moons in 2004.",
+            "Low on propellant, operators deliberately plunged Cassini into Saturn; grand finale Sept. 15, 2017."
+          ]
+        },
+        {
+          "title": "12.3 Titan and Triton - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/12-3-titan-and-triton",
+          "accessedOn": "2026-12-21",
+          "section": "12.3 Titan and Triton",
+          "supportedClaims": [
+            "The Huygens probe landed on Titan."
+          ]
+        }
+      ],
+      "notes": "Launch, arrival, grand finale and plunge checked on NASA Cassini page; Huygens landing on Titan in OpenStax 12.3. Huygens (the lander) rejected as a different spacecraft; Juno/Galileo orbited Jupiter."
+    },
+    "clues": [
+      "This spacecraft launched in 1997 for a long trip to the outer solar system.",
+      "From 2004 it made the first in-depth, up-close study of a ringed giant and its moons.",
+      "Nearly out of fuel in 2017, it was deliberately plunged into Saturn."
+    ],
+    "canonicalAnswer": "Cassini",
+    "acceptedAnswers": [
+      "Cassini",
+      "Cassini-Huygens",
+      "Cassini spacecraft",
+      "Cassini mission",
+      "Cassini orbiter"
+    ],
+    "typoTolerantAliases": [
+      "Cassini",
+      "Cassini spacecraft"
+    ],
+    "rejectedAnswers": [
+      "Juno",
+      "Galileo",
+      "Voyager",
+      "Huygens",
+      "New Horizons"
+    ]
+  },
+  {
+    "id": "cm-0030",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Main sequence",
+    "explanation": "A star fusing hydrogen into helium in its core is a main sequence star. This stable phase lasts most of a star's life, and the 4.6-billion-year-old Sun is about halfway through it.",
+    "fact": "Main sequence stars range widely in color, brightness and size, from small cool red dwarfs to hot blue giants.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs recall of a standard stellar-life term; the Sun clue helps.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Types of Stars: Main Sequence Stars",
+          "supportedClaims": [
+            "A star fusing hydrogen to helium in its core is a main sequence star.",
+            "Main sequence stars make up around 90% of the stellar population.",
+            "The Sun is expected to remain a main sequence star for another 5 billion years.",
+            "They range in luminosity, color and size."
+          ]
+        }
+      ],
+      "notes": "Definition, 90% share and Sun timing checked on NASA star types. Red giant (after core hydrogen ends) and protostar (before fusion) rejected."
+    },
+    "clues": [
+      "Most stars, roughly 90 percent, are currently in this long, stable phase of life.",
+      "During it, a star steadily fuses hydrogen into helium in its core.",
+      "The Sun is in this phase now and should remain in it for about another 5 billion years."
+    ],
+    "canonicalAnswer": "Main sequence",
+    "acceptedAnswers": [
+      "Main sequence",
+      "main sequence star",
+      "main sequence stars",
+      "main sequence phase",
+      "main sequence stage"
+    ],
+    "typoTolerantAliases": [
+      "Main sequence",
+      "main sequence star"
+    ],
+    "rejectedAnswers": [
+      "red giant",
+      "protostar",
+      "white dwarf",
+      "red giant branch"
+    ]
+  },
+  {
+    "id": "cm-0031",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Infrared",
+    "explanation": "Infrared radiation sits between visible light and radio waves on the spectrum. William Herschel found it in 1800 while measuring the temperatures of different colors of sunlight.",
+    "fact": "Water vapor in Earth's lower atmosphere absorbs much infrared light, so infrared telescopes are placed on high mountains, aircraft or in space.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: familiar word, but connecting heat and \"beyond red\" takes a moment.",
+      "sources": [
+        {
+          "title": "5.2 The Electromagnetic Spectrum - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+          "accessedOn": "2026-12-21",
+          "section": "5.2 The Electromagnetic Spectrum: Infrared",
+          "supportedClaims": [
+            "Infrared lies between visible light and radio waves.",
+            "William Herschel discovered infrared in 1800 measuring the temperatures of colors of sunlight.",
+            "A heat lamp radiates mostly infrared, which skin senses."
+          ]
+        },
+        {
+          "title": "6.5 Observations outside Earth’s Atmosphere - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/6-5-observations-outside-earths-atmosphere",
+          "accessedOn": "2026-12-21",
+          "section": "6.5 Observations outside Earth’s Atmosphere: Airborne and Space Infrared Telescopes",
+          "supportedClaims": [
+            "Water vapor, concentrated in the lower atmosphere, is the main interference for infrared observations."
+          ]
+        }
+      ],
+      "notes": "Herschel 1800, heat lamp and atmospheric absorption checked in OpenStax 5.2 and 6.5. Ultraviolet (beyond violet) and microwaves rejected."
+    },
+    "clues": [
+      "This type of light is invisible to human eyes.",
+      "Our skin senses it as warmth, for example from a heat lamp.",
+      "It lies just beyond the red end of the visible spectrum, and William Herschel discovered it in 1800."
+    ],
+    "canonicalAnswer": "Infrared",
+    "acceptedAnswers": [
+      "Infrared",
+      "infrared light",
+      "infrared radiation",
+      "IR",
+      "infra-red",
+      "infrared waves"
+    ],
+    "typoTolerantAliases": [
+      "Infrared",
+      "infrared light",
+      "infrared radiation"
+    ],
+    "rejectedAnswers": [
+      "ultraviolet",
+      "microwaves",
+      "radio waves",
+      "visible light",
+      "X-rays"
+    ]
+  },
+  {
+    "id": "cm-0032",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "gravity",
+    "answerLabel": "Microgravity",
+    "explanation": "Microgravity is the condition in which things appear weightless. On the space station, gravity is still strong, but the station and crew fall around Earth together, so everything floats.",
+    "fact": "About 90 percent of Earth's surface gravity still reaches the space station, which races around the planet at about 17,500 miles per hour.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: widely seen on astronaut videos; the term itself needs recall.",
+      "sources": [
+        {
+          "title": "What Is Microgravity? - NASA",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/",
+          "accessedOn": "2026-12-21",
+          "section": "What Is Microgravity?: Why Do Objects Float in Orbit?; Why Does NASA Study Microgravity?",
+          "supportedClaims": [
+            "Microgravity is the condition in which people or objects appear weightless.",
+            "If 90 percent of Earth's gravity reaches the station, astronauts float because they are in free fall.",
+            "The station moves at about 17,500 miles per hour.",
+            "Muscles and bones can weaken in microgravity."
+          ]
+        }
+      ],
+      "notes": "Definition, free-fall cause, 90% figure and health effects checked on NASA \"What Is Microgravity?\". \"Zero gravity\" accepted as the common informal name. Free fall (the cause) rejected as a different term."
+    },
+    "clues": [
+      "NASA studies this condition to learn how it affects muscles, bones and equipment.",
+      "In it, people and objects appear to be weightless and float.",
+      "Astronauts on the space station feel it because they are constantly falling around Earth, not because gravity is gone."
+    ],
+    "canonicalAnswer": "Microgravity",
+    "acceptedAnswers": [
+      "Microgravity",
+      "weightlessness",
+      "zero gravity",
+      "zero g",
+      "micro gravity"
+    ],
+    "typoTolerantAliases": [
+      "Microgravity",
+      "weightlessness",
+      "zero gravity"
+    ],
+    "rejectedAnswers": [
+      "free fall",
+      "vacuum",
+      "orbit",
+      "gravity"
+    ]
+  },
+  {
+    "id": "cm-0033",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Planetary nebula",
+    "explanation": "As a Sun-like star ends its red giant phase, its outer layers drift away as an expanding shell of gas and dust, a planetary nebula, while the exposed core becomes a white dwarf.",
+    "fact": "The hot core at the center of a planetary nebula keeps shrinking and heating, eventually fading into a white dwarf.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: common in Hubble imagery; the name hint in clue 3 helps.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Types of Stars: Red Giants",
+          "supportedClaims": [
+            "Outer layers of a red giant blow away, creating an expanding cloud of dust and gas called a planetary nebula."
+          ]
+        },
+        {
+          "title": "23.1 The Death of Low-Mass Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars",
+          "accessedOn": "2026-12-21",
+          "section": "23.1 The Death of Low-Mass Stars",
+          "supportedClaims": [
+            "Mass loss exposes the hot inner core at the center of a planetary nebula, which grows hotter as it collapses."
+          ]
+        }
+      ],
+      "notes": "Formation and central core checked on NASA star types and OpenStax 23.1. Generic \"nebula\" rejected as overbroad; supernova remnant (massive-star explosion) rejected."
+    },
+    "clues": [
+      "This glowing cloud appears near the end of a Sun-like star's life.",
+      "It is made of outer layers shed by a dying red giant, lit up by the hot core left behind.",
+      "The Sun should one day produce one, though the name misleadingly suggests worlds orbiting a star."
+    ],
+    "canonicalAnswer": "Planetary nebula",
+    "acceptedAnswers": [
+      "Planetary nebula",
+      "planetary nebulae",
+      "planetary nebulas"
+    ],
+    "typoTolerantAliases": [
+      "Planetary nebula",
+      "planetary nebulae"
+    ],
+    "rejectedAnswers": [
+      "nebula",
+      "supernova remnant",
+      "white dwarf",
+      "protostar",
+      "emission nebula"
+    ]
+  },
+  {
+    "id": "cm-0034",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "compact_objects",
+    "answerLabel": "Pulsar",
+    "explanation": "A pulsar is a spinning neutron star whose magnetic field funnels beams of radiation. When a beam sweeps across Earth we see a pulse, at intervals from milliseconds to seconds.",
+    "fact": "Pulsars were discovered in 1967 by Jocelyn Bell, a research student at Cambridge University.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: familiar name; the lighthouse clue makes it fair.",
+      "sources": [
+        {
+          "title": "Neutron Stars - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+          "accessedOn": "2026-12-21",
+          "section": "Neutron Stars: Pulsars",
+          "supportedClaims": [
+            "Pulsars emit pulses at very regular intervals from milliseconds to seconds.",
+            "Strong magnetic fields funnel beams that sweep around like a lighthouse as the star rotates."
+          ]
+        },
+        {
+          "title": "23.4 Pulsars and the Discovery of Neutron Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-4-pulsars-and-the-discovery-of-neutron-stars",
+          "accessedOn": "2026-12-21",
+          "section": "23.4 Pulsars and the Discovery of Neutron Stars",
+          "supportedClaims": [
+            "In 1967 Jocelyn Bell, a Cambridge research student, found the first pulsar signals in radio data."
+          ]
+        }
+      ],
+      "notes": "Beaming mechanism and pulse intervals checked on Imagine (Pulsars); discovery in OpenStax 23.4. \"Neutron star\" rejected because clue 3 asks for the pulsing subtype; quasar and magnetar rejected."
+    },
+    "clues": [
+      "This kind of object was discovered in 1967 when a radio survey picked up strangely regular signals.",
+      "It is a rapidly spinning neutron star with a strong magnetic field.",
+      "Its beams sweep past Earth like a lighthouse, so we detect very regular pulses."
+    ],
+    "canonicalAnswer": "Pulsar",
+    "acceptedAnswers": [
+      "Pulsar",
+      "pulsars",
+      "pulsating radio source"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "quasar",
+      "magnetar",
+      "white dwarf",
+      "neutron star",
+      "Cepheid"
+    ]
+  },
+  {
+    "id": "cm-0035",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Ganymede",
+    "explanation": "Ganymede is Jupiter's and the solar system's largest moon, larger than Mercury. It is also unique among moons in generating its own magnetic field.",
+    "fact": "Ganymede may hide an underground saltwater ocean holding more water than all the water on Earth's surface.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: the \"largest moon\" clue is decisive for enthusiasts.",
+      "sources": [
+        {
+          "title": "Ganymede",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+          "accessedOn": "2026-12-21",
+          "section": "Ganymede overview",
+          "supportedClaims": [
+            "Ganymede is the largest moon in the solar system, bigger than Mercury.",
+            "It is the only moon known to have its own magnetic field, with auroras.",
+            "It may have an underground saltwater ocean with more water than Earth's surface."
+          ]
+        }
+      ],
+      "notes": "Size, magnetic field and ocean claims checked on NASA Ganymede page. Titan (second largest, Saturn) rejected."
+    },
+    "clues": [
+      "This icy moon belongs to Jupiter.",
+      "It is the only moon known to have its own magnetic field, complete with auroras.",
+      "It is the largest moon in the solar system, even bigger than the planet Mercury."
+    ],
+    "canonicalAnswer": "Ganymede",
+    "acceptedAnswers": [
+      "Ganymede",
+      "Jupiter's moon Ganymede"
+    ],
+    "typoTolerantAliases": [
+      "Ganymede"
+    ],
+    "rejectedAnswers": [
+      "Titan",
+      "Callisto",
+      "Europa",
+      "Io"
+    ]
+  },
+  {
+    "id": "cm-0036",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Brown dwarf",
+    "explanation": "Brown dwarfs sit between planets and stars, with roughly 13 to 80 Jupiter masses. They cannot sustain steady hydrogen fusion, so they are faint, cool and brightest in infrared light.",
+    "fact": "Brown dwarfs were given their name before anyone had actually found one; the first were confirmed only after sensitive infrared detectors were built.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: an in-between object; the mass range and color hint make it solvable.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Types of Stars: Brown Dwarfs",
+          "supportedClaims": [
+            "Brown dwarfs are more massive than planets but not as massive as stars.",
+            "They generally have 13 to 80 Jupiter masses.",
+            "They emit almost no visible light; a few have been seen in infrared."
+          ]
+        },
+        {
+          "title": "17.3 The Spectra of Stars (and Brown Dwarfs) - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/17-3-the-spectra-of-stars-and-brown-dwarfs",
+          "accessedOn": "2026-12-21",
+          "section": "17.3 The Spectra of Stars (and Brown Dwarfs)",
+          "supportedClaims": [
+            "Even before one was found, the class of failed stars was named brown dwarfs.",
+            "They are faint and cool and emit mostly infrared."
+          ]
+        }
+      ],
+      "notes": "Mass range, not-a-star status and infrared faintness checked on NASA star types and OpenStax 17.3. \"Failed star\" accepted as the nickname OpenStax uses. Red dwarf (true star) rejected."
+    },
+    "clues": [
+      "This object is more massive than a planet but not quite massive enough to be a true star.",
+      "It typically has between 13 and 80 times the mass of Jupiter.",
+      "It cannot sustain hydrogen fusion, gives off most of its faint glow as infrared, and is named for a dull, earthy color."
+    ],
+    "canonicalAnswer": "Brown dwarf",
+    "acceptedAnswers": [
+      "Brown dwarf",
+      "brown dwarfs",
+      "failed star",
+      "failed stars"
+    ],
+    "typoTolerantAliases": [
+      "Brown dwarf"
+    ],
+    "rejectedAnswers": [
+      "red dwarf",
+      "white dwarf",
+      "gas giant",
+      "black dwarf",
+      "rogue planet"
+    ]
+  },
+  {
+    "id": "cm-0037",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "observation",
+    "answerLabel": "Blueshift",
+    "explanation": "An approaching source compresses its light waves, shifting spectral lines to shorter, bluer wavelengths: a blueshift. Andromeda is one of the few galaxies approaching us; most galaxies are redshifted.",
+    "fact": "Since the short-wavelength end of the visible spectrum is really violet, OpenStax notes it should arguably be called a \"violetshift.\"",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: less common than redshift, but the Andromeda contrast clue gives it away.",
+      "sources": [
+        {
+          "title": "5.6 The Doppler Effect - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect",
+          "accessedOn": "2026-12-21",
+          "section": "5.6 The Doppler Effect: Color Shifts",
+          "supportedClaims": [
+            "As wavelength decreases the light shifts toward the blue end: a blueshift.",
+            "Strictly the term should be violetshift."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: blueshift",
+          "supportedClaims": [
+            "Blueshift is a shift toward shorter wavelengths caused by motion toward the observer."
+          ]
+        },
+        {
+          "title": "26.5 The Expanding Universe - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe",
+          "accessedOn": "2026-12-21",
+          "section": "26.5 The Expanding Universe",
+          "supportedClaims": [
+            "Andromeda, Triangulum and M81 are approaching us while other galaxies move away."
+          ]
+        }
+      ],
+      "notes": "Definition in OpenStax 5.6 and NASA glossary; Andromeda approaching in OpenStax 26.5. Redshift rejected as the opposite; Doppler effect rejected as the general principle."
+    },
+    "clues": [
+      "Astronomers detect this by measuring lines in an object's spectrum.",
+      "It occurs when a light source moves toward the observer, squeezing its waves to shorter wavelengths.",
+      "The Andromeda Galaxy shows it, the opposite of what most distant galaxies show."
+    ],
+    "canonicalAnswer": "Blueshift",
+    "acceptedAnswers": [
+      "Blueshift",
+      "blue shift",
+      "blueshifts",
+      "blueshifted",
+      "blue-shifted",
+      "violetshift"
+    ],
+    "typoTolerantAliases": [
+      "Blueshift"
+    ],
+    "rejectedAnswers": [
+      "redshift",
+      "Doppler effect",
+      "parallax",
+      "gravitational redshift"
+    ]
+  },
+  {
+    "id": "cm-0038",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "Starburst galaxy",
+    "explanation": "A starburst galaxy forms stars far faster than typical galaxies. M82 is a classic example: gravitational interactions with M81 triggered intense star birth in its core.",
+    "fact": "The core of the Cigar Galaxy is forming stars about 10 times faster than the entire Milky Way.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: the term is less common, but its two parts are self-describing.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: starburst galaxy",
+          "supportedClaims": [
+            "A starburst galaxy has an exceptionally high star formation rate compared with most others."
+          ]
+        },
+        {
+          "title": "Messier 82 (The Cigar Galaxy) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 82 (The Cigar Galaxy)",
+          "supportedClaims": [
+            "Interactions with M81 give M82 an extraordinarily high star formation rate, a starburst.",
+            "M82's center forms stars 10 times faster than the Milky Way."
+          ]
+        }
+      ],
+      "notes": "Definition from NASA Universe glossary; M82 details from NASA Hubble Messier 82. Active galaxies (black-hole powered) rejected."
+    },
+    "clues": [
+      "This type of galaxy is especially bright with newly forming stars.",
+      "It is making stars at an exceptionally high rate compared with most galaxies, including ours.",
+      "The Cigar Galaxy, M82, became one after close encounters with its neighbor M81."
+    ],
+    "canonicalAnswer": "Starburst galaxy",
+    "acceptedAnswers": [
+      "Starburst galaxy",
+      "starburst",
+      "starburst galaxies",
+      "starbursting galaxy"
+    ],
+    "typoTolerantAliases": [
+      "Starburst galaxy"
+    ],
+    "rejectedAnswers": [
+      "active galaxy",
+      "quasar",
+      "spiral galaxy",
+      "irregular galaxy",
+      "elliptical galaxy"
+    ]
+  },
+  {
+    "id": "cm-0039",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Valles Marineris",
+    "explanation": "Valles Marineris is a vast canyon system on Mars, the largest in the solar system. It was named for Mariner 9, which first imaged it in detail.",
+    "fact": "Unlike Earth's Grand Canyon, Valles Marineris was not carved by a river; it formed largely as tectonic cracks in Mars's crust.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a two-word Latin name, but the Mariner clue gives a strong hint.",
+      "sources": [
+        {
+          "title": "Mars: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mars Facts: Surface (A Very Large Canyon)",
+          "supportedClaims": [
+            "Valles Marineris is long enough to stretch from California to New York.",
+            "It is the largest canyon in the solar system."
+          ]
+        },
+        {
+          "title": "10.4 The Geology of Mars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/10-4-the-geology-of-mars",
+          "accessedOn": "2026-12-21",
+          "section": "10.4 The Geology of Mars",
+          "supportedClaims": [
+            "Valles Marineris is named after Mariner 9, which revealed it.",
+            "The complex is about 8 kilometers deep.",
+            "The canyons were not cut by running water; they are tectonic cracks."
+          ]
+        }
+      ],
+      "notes": "Size and comparison checked on NASA Mars facts; depth, naming and tectonic origin in OpenStax 10.4. Lengths differ by measure (3000-4000 km), so clues avoid an exact figure."
+    },
+    "clues": [
+      "This feature on another planet would stretch from California to New York.",
+      "It is a system of canyons thousands of kilometers long and up to about 8 kilometers deep.",
+      "It cuts across Mars and is named after the Mariner 9 spacecraft that revealed it."
+    ],
+    "canonicalAnswer": "Valles Marineris",
+    "acceptedAnswers": [
+      "Valles Marineris",
+      "Mariner Valleys",
+      "Mariner Valley",
+      "Valles Marineris canyon"
+    ],
+    "typoTolerantAliases": [
+      "Valles Marineris",
+      "Mariner Valleys"
+    ],
+    "rejectedAnswers": [
+      "Olympus Mons",
+      "Grand Canyon",
+      "Tharsis",
+      "Hellas Basin"
+    ]
+  },
+  {
+    "id": "cm-0040",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "Spaghettification",
+    "explanation": "Near a black hole, the difference in gravity between an object's near and far sides becomes extreme. The object is stretched lengthwise and squeezed sideways, a process nicknamed spaghettification.",
+    "fact": "NASA notes that spaghettification is a real scientific term, not just a joke.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: an unusual word, but the pasta clue is very generous.",
+      "sources": [
+        {
+          "title": "Black Holes - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Holes: Spaghettification",
+          "supportedClaims": [
+            "Spaghettification is a real term for matter getting too close to a black hole, squeezed horizontally and stretched vertically."
+          ]
+        },
+        {
+          "title": "24.5 Black Holes - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-5-black-holes",
+          "accessedOn": "2026-12-21",
+          "section": "24.5 Black Holes",
+          "supportedClaims": [
+            "Gravity on the feet of a falling person exceeds that on the head, so he is stretched; the sides are pulled together."
+          ]
+        }
+      ],
+      "notes": "Stretching and squeezing checked on NASA Black Holes and OpenStax 24.5. Time dilation and tidal locking rejected as other gravity effects."
+    },
+    "clues": [
+      "This term describes what can happen to an object falling toward a black hole.",
+      "Gravity pulls much harder on the near end than the far end, stretching the object.",
+      "The object is squeezed sideways and pulled long and thin, like a strand of pasta."
+    ],
+    "canonicalAnswer": "Spaghettification",
+    "acceptedAnswers": [
+      "Spaghettification",
+      "spaghettified",
+      "spaghettifying",
+      "spaghettify"
+    ],
+    "typoTolerantAliases": [
+      "Spaghettification"
+    ],
+    "rejectedAnswers": [
+      "tidal locking",
+      "time dilation",
+      "event horizon",
+      "accretion"
+    ]
+  }
+]

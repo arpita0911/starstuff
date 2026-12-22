@@ -1,0 +1,17 @@
+{
+  "dictionaryVersion": "guesses-v1",
+  "source": {
+    "name": "SCOWL (Spell Checking Oriented Word Lists)",
+    "release": "2020.12.07",
+    "sha256": "83588dad67117a2bc0193ce6d68e0822fe4f2ed653c338506f0dc7840bf486a1"
+  },
+  "files": {
+    "content/wordlists/guesses-4.txt": "e5217adaea2154a13a55d286e3135016b0f74d20f91692884f327341d582d9a1",
+    "content/wordlists/guesses-5.txt": "5fd5fb8d8e4036813357ca916db7d12d1988e9f1fa4647ace9004ccc63588d1c",
+    "content/wordlists/guesses-6.txt": "b84e8e6535144605d894b945a35d0bfa81f106a4262eaaab05738e4c45a8b058",
+    "content/wordlists/guesses-7.txt": "e289958d22cdbc616e58db566cd11323a4b3c698285046170e425ca4a3c83f34",
+    "content/wordlists/guesses-8.txt": "874b629febfa87820465d409a77ca9c03e5c19d9770c2725a014eede48e7b81a",
+    "content/wordlists/guesses-9.txt": "4e9c6e08276e2f2330fe5699d45c7a27b992f938bd9694026780143ce433bf55",
+    "supabase/functions/_shared/domain/wordlist.generated.ts": "65be377e0c5adbc418240b8cdefe599ba74662249284f6d5515861dd3e1d0513"
+  }
+}

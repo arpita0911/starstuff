@@ -1,0 +1,1120 @@
+[
+  {
+    "id": "cm-0001",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Saturn",
+    "explanation": "The sixth planet from the Sun is Saturn, a hydrogen-and-helium gas giant second in size only to Jupiter. Other giant planets have rings, but none are as bright or complex as Saturn's.",
+    "fact": "Saturn's rings are made of billions of chunks of ice and rock, ranging from dust-sized grains to pieces as big as a house.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a famous planet; the ring clue is unmistakable and the second clue already identifies it.",
+      "sources": [
+        {
+          "title": "Saturn: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Saturn Facts: Introduction; Rings",
+          "supportedClaims": [
+            "Saturn is the sixth planet from the Sun and the second-largest planet.",
+            "Saturn is mostly hydrogen and helium.",
+            "Other planets have rings but none as spectacular or complex as Saturn's.",
+            "Ring particles are chunks of ice and rock from dust-sized grains up to house-sized pieces."
+          ]
+        }
+      ],
+      "notes": "Checked order, size, composition and ring claims on NASA Saturn facts. Other ringed giants (Jupiter, Uranus, Neptune) rejected; none is sixth or second largest."
+    },
+    "clues": [
+      "This giant world is made mostly of hydrogen and helium.",
+      "It is the sixth planet from the Sun and the second largest in our solar system.",
+      "Its bright, wide ring system is the most spectacular of any planet."
+    ],
+    "canonicalAnswer": "Saturn",
+    "acceptedAnswers": [
+      "Saturn",
+      "planet Saturn"
+    ],
+    "typoTolerantAliases": [
+      "Saturn"
+    ],
+    "rejectedAnswers": [
+      "Jupiter",
+      "Uranus",
+      "Neptune"
+    ]
+  },
+  {
+    "id": "cm-0002",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "exploration",
+    "answerLabel": "Hubble",
+    "explanation": "The Hubble Space Telescope was launched by the shuttle Discovery in 1990 and orbits above the atmosphere for a clear view. Astronauts serviced it on later missions, and it honors astronomer Edwin Hubble.",
+    "fact": "Thanks to the astronauts who deployed and serviced it, Hubble has more than doubled its originally planned lifespan.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the most famous space telescope; the third clue gives the namesake's first name.",
+      "sources": [
+        {
+          "title": "About Hubble - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+          "accessedOn": "2026-12-21",
+          "section": "About Hubble: Edwin Hubble",
+          "supportedClaims": [
+            "Hubble is named for astronomer Edwin Hubble.",
+            "It was launched and deployed by space shuttle Discovery in 1990.",
+            "Its position above the atmosphere gives it clear vision."
+          ]
+        },
+        {
+          "title": "Hubble Observatory - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/observatory/",
+          "accessedOn": "2026-12-21",
+          "section": "Hubble Observatory",
+          "supportedClaims": [
+            "Astronauts deployed and serviced Hubble, more than doubling its original lifespan."
+          ]
+        }
+      ],
+      "notes": "Launch year, orbit above the atmosphere, servicing and namesake checked on NASA pages. Webb (launched 2021, far from Earth) and other observatories rejected."
+    },
+    "clues": [
+      "This observatory orbits Earth, above the blurring effects of the atmosphere.",
+      "A space shuttle launched it in 1990, and astronauts visited it several times for repairs and upgrades.",
+      "It is named after Edwin, the astronomer who showed that galaxies are moving apart."
+    ],
+    "canonicalAnswer": "Hubble",
+    "acceptedAnswers": [
+      "Hubble",
+      "Hubble Space Telescope",
+      "Hubble telescope",
+      "HST",
+      "the Hubble"
+    ],
+    "typoTolerantAliases": [
+      "Hubble Space Telescope",
+      "Hubble telescope"
+    ],
+    "rejectedAnswers": [
+      "James Webb",
+      "Chandra",
+      "Spitzer",
+      "Kepler"
+    ]
+  },
+  {
+    "id": "cm-0003",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "stellar_physics",
+    "answerLabel": "Supernova",
+    "explanation": "A supernova is the explosion of a star. One kind follows the collapse of a massive star's core when fusion can no longer hold it up; another occurs when a white dwarf in a binary pulls in matter from a companion.",
+    "fact": "Astronomers estimate that a supernova goes off somewhere in the Milky Way roughly every 25 to 100 years, though dust hides many from view.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a documentary staple; the third clue states the defining event plainly.",
+      "sources": [
+        {
+          "title": "Supernovae - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/supernovae1.html",
+          "accessedOn": "2026-12-21",
+          "section": "Supernovae",
+          "supportedClaims": [
+            "A supernova occurs when the core no longer has fuel to resist gravity in a massive star.",
+            "Another type occurs after mass transfer onto a white dwarf in a binary system."
+          ]
+        },
+        {
+          "title": "23.3 Supernova Observations - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-3-supernova-observations",
+          "accessedOn": "2026-12-21",
+          "section": "23.3 Supernova Observations",
+          "supportedClaims": [
+            "On average one supernova occurs in the Milky Way every 25 to 100 years."
+          ]
+        }
+      ],
+      "notes": "Both mechanisms checked on Imagine the Universe; Milky Way rate checked in OpenStax 23.3. Nova (surface outburst, star survives) and kilonova (neutron-star merger) rejected as different events."
+    },
+    "clues": [
+      "This event marks the violent end of certain stars.",
+      "It can happen when a massive star's core runs out of fuel and collapses, or when a white dwarf gains too much matter.",
+      "It is a gigantic stellar explosion that can be seen across the galaxy."
+    ],
+    "canonicalAnswer": "Supernova",
+    "acceptedAnswers": [
+      "Supernova",
+      "supernovae",
+      "supernovas",
+      "supernova explosion"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "nova",
+      "kilonova",
+      "hypernova",
+      "red giant"
+    ]
+  },
+  {
+    "id": "cm-0004",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Mars",
+    "explanation": "Mars is the fourth planet from the Sun, about half Earth's size, with two small moons, Phobos and Deimos. Rusted iron minerals in its dirt give it a reddish look.",
+    "fact": "Mars hosts Olympus Mons, the largest volcano in the solar system, which towers far above Mount Everest.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the second clue identifies it and the third gives its signature color.",
+      "sources": [
+        {
+          "title": "Mars: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mars Facts: Namesake; Size and Distance; Moons; Surface",
+          "supportedClaims": [
+            "Mars is about half the size of Earth.",
+            "Iron minerals in Martian dirt oxidize, or rust, making it the Red Planet.",
+            "Mars has two small moons, Phobos and Deimos, potato-shaped.",
+            "Mars has Olympus Mons, the largest volcano in the solar system."
+          ]
+        }
+      ],
+      "notes": "Size, order, moons and rust explanation checked on NASA Mars facts. \"Red Planet\" accepted as a unique nickname. Other terrestrial planets rejected."
+    },
+    "clues": [
+      "This rocky planet is about half the size of Earth.",
+      "It is the fourth planet from the Sun and has two small, potato-shaped moons.",
+      "Iron minerals in its dusty soil have rusted, giving it a reddish color."
+    ],
+    "canonicalAnswer": "Mars",
+    "acceptedAnswers": [
+      "Mars",
+      "planet Mars",
+      "the Red Planet",
+      "Red Planet"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "Mercury",
+      "Venus",
+      "Jupiter",
+      "Earth"
+    ]
+  },
+  {
+    "id": "cm-0005",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "Telescope",
+    "explanation": "A telescope gathers light with a lens or mirror and focuses it into an image. Galileo used one of these \"spyglasses\" in 1610 to see far more than his eyes alone could.",
+    "fact": "A telescope's light-gathering power depends on its aperture, the width of its main mirror or lens, much as a wide bucket catches more rain.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: an everyday astronomy word; the Galileo clue settles it.",
+      "sources": [
+        {
+          "title": "6.1 Telescopes - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes",
+          "accessedOn": "2026-12-21",
+          "section": "6.1 Telescopes: How Telescopes Work",
+          "supportedClaims": [
+            "Telescopes collect faint light and focus it into an image.",
+            "Galileo used a tube with lenses in 1610 to observe the sky.",
+            "Light-gathering power is compared by aperture, the diameter of the mirror or lens."
+          ]
+        }
+      ],
+      "notes": "Function, lens/mirror and Galileo 1610 checked in OpenStax 6.1. Binoculars are technically paired small telescopes but do not fit the mirror/Galileo clues; rejected along with other instruments."
+    },
+    "clues": [
+      "This instrument helps astronomers see faint, distant objects.",
+      "It uses a large lens or mirror to collect light and bring it to a focus.",
+      "Galileo pointed an early one at the sky in 1610."
+    ],
+    "canonicalAnswer": "Telescope",
+    "acceptedAnswers": [
+      "Telescope",
+      "telescopes",
+      "optical telescope"
+    ],
+    "typoTolerantAliases": [
+      "Telescope"
+    ],
+    "rejectedAnswers": [
+      "binoculars",
+      "microscope",
+      "spectrograph",
+      "camera"
+    ]
+  },
+  {
+    "id": "cm-0006",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Jupiter",
+    "explanation": "Jupiter is the largest planet; about 1,000 Earths could fit inside it. Its four big moons were first seen by Galileo, and its Great Red Spot is a giant storm bigger than Earth.",
+    "fact": "Jupiter holds more than twice as much material as all the other planets and bodies orbiting the Sun combined.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the second clue alone identifies it.",
+      "sources": [
+        {
+          "title": "Jupiter Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Jupiter Facts: Introduction; Moons; Atmosphere",
+          "supportedClaims": [
+            "Jupiter is the largest planet; 1,000 Earths could fit inside.",
+            "Its four largest moons were first observed by Galileo in 1610.",
+            "The Great Red Spot is a storm bigger than Earth that has lasted hundreds of years.",
+            "Jupiter has more than twice the combined material of the other solar system bodies."
+          ]
+        }
+      ],
+      "notes": "Size, Galilean moons, Great Red Spot and mass comparison checked on NASA Jupiter facts. Saturn rejected (second largest)."
+    },
+    "clues": [
+      "This gas giant has dozens of moons, including four discovered by Galileo.",
+      "It is the largest planet in our solar system.",
+      "A storm called the Great Red Spot, wider than Earth, has raged on it for centuries."
+    ],
+    "canonicalAnswer": "Jupiter",
+    "acceptedAnswers": [
+      "Jupiter",
+      "planet Jupiter"
+    ],
+    "typoTolerantAliases": [
+      "Jupiter"
+    ],
+    "rejectedAnswers": [
+      "Saturn",
+      "Neptune",
+      "Uranus",
+      "Sun"
+    ]
+  },
+  {
+    "id": "cm-0007",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Red dwarf",
+    "explanation": "Red dwarfs are the smallest, coolest main sequence stars. They are born in great numbers and live so long that they make up most of the Milky Way's stars; Proxima Centauri is one.",
+    "fact": "The smallest red dwarfs could shine for up to about 14 trillion years, far longer than the universe has existed so far.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs some star-type recall; the Proxima Centauri clue makes it fair.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Types of Stars: Red Dwarfs",
+          "supportedClaims": [
+            "Red dwarfs are the smallest and coolest main sequence stars.",
+            "They make up around 75% of the Milky Way's stars.",
+            "The smallest have life spans up to about 14 trillion years.",
+            "Proxima Centauri, the closest star, is a red dwarf."
+          ]
+        }
+      ],
+      "notes": "All claims from NASA star types (Red Dwarfs section). Brown dwarf (not a true star) and white dwarf (remnant) rejected."
+    },
+    "clues": [
+      "This is the most common kind of star in our galaxy.",
+      "It is smaller and cooler than the Sun and burns its fuel very slowly.",
+      "Our nearest stellar neighbor, Proxima Centauri, is one."
+    ],
+    "canonicalAnswer": "Red dwarf",
+    "acceptedAnswers": [
+      "Red dwarf",
+      "red dwarfs",
+      "red dwarf star",
+      "M dwarf"
+    ],
+    "typoTolerantAliases": [
+      "Red dwarf"
+    ],
+    "rejectedAnswers": [
+      "brown dwarf",
+      "white dwarf",
+      "red giant",
+      "orange dwarf"
+    ]
+  },
+  {
+    "id": "cm-0008",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Europa",
+    "explanation": "Europa is a Jupiter moon with an icy shell over what appears to be a saltwater ocean. NASA's Europa Clipper, launched in 2024, will make dozens of flybys to judge whether that ocean could support life.",
+    "fact": "Europa is considered one of the most promising places in the solar system to look for environments where life could exist.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a famous ocean moon; the Clipper clue nearly gives the name.",
+      "sources": [
+        {
+          "title": "Europa - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
+          "accessedOn": "2026-12-21",
+          "section": "Europa overview",
+          "supportedClaims": [
+            "Strong evidence suggests Europa has a saltwater ocean beneath an icy shell.",
+            "Europa Clipper launched Oct. 14, 2024 to study it.",
+            "Europa may be one of the best places to look for environments where life could exist."
+          ]
+        }
+      ],
+      "notes": "Ocean, icy shell and Clipper launch date checked on NASA Europa page. Enceladus (Saturn ocean moon) and other Galilean moons rejected; the Jupiter clue separates Europa from Enceladus."
+    },
+    "clues": [
+      "This moon has a bright surface of ice.",
+      "Strong evidence suggests a salty ocean lies beneath its frozen shell.",
+      "It orbits Jupiter, and NASA launched a \"Clipper\" mission in 2024 to study it."
+    ],
+    "canonicalAnswer": "Europa",
+    "acceptedAnswers": [
+      "Europa",
+      "Jupiter's moon Europa"
+    ],
+    "typoTolerantAliases": [
+      "Europa"
+    ],
+    "rejectedAnswers": [
+      "Io",
+      "Ganymede",
+      "Callisto",
+      "Enceladus"
+    ]
+  },
+  {
+    "id": "cm-0009",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Elliptical galaxy",
+    "explanation": "Elliptical galaxies look smooth and round to oval, with little structure. Their stars are generally old and orbit the core in random directions, and they hold little cold gas for star formation.",
+    "fact": "Although ellipticals are less common than spirals, the rare giant ellipticals can hold as much as 10 trillion times the mass of the Sun.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: galaxy-shape vocabulary; the third clue describes the shape directly.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxy Types: Elliptical Galaxies",
+          "supportedClaims": [
+            "Ellipticals range from round to oval and are less common than spirals.",
+            "Their stars orbit the core in random directions and are generally older."
+          ]
+        },
+        {
+          "title": "26.2 Types of Galaxies - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/26-2-types-of-galaxies",
+          "accessedOn": "2026-12-21",
+          "section": "26.2 Types of Galaxies: Elliptical Galaxies",
+          "supportedClaims": [
+            "Rare giant ellipticals can have masses up to about 10^13 solar masses."
+          ]
+        }
+      ],
+      "notes": "Shape, random orbits and old stars checked on NASA galaxy types; OpenStax 26.2 for the basic classes. Giant-elliptical mass from OpenStax 26.2 (10^13 solar masses = 10 trillion). Lenticular rejected (has a disk)."
+    },
+    "clues": [
+      "This kind of galaxy has no spiral arms.",
+      "Its stars are mostly old and orbit in random directions, with little gas left for new stars.",
+      "Its smooth shape ranges from nearly round to an oval like a stretched ball."
+    ],
+    "canonicalAnswer": "Elliptical galaxy",
+    "acceptedAnswers": [
+      "Elliptical galaxy",
+      "elliptical",
+      "ellipticals",
+      "elliptical galaxies"
+    ],
+    "typoTolerantAliases": [
+      "Elliptical galaxy"
+    ],
+    "rejectedAnswers": [
+      "spiral galaxy",
+      "lenticular galaxy",
+      "irregular galaxy",
+      "globular cluster"
+    ]
+  },
+  {
+    "id": "cm-0010",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Redshift",
+    "explanation": "When a source recedes, its light waves are stretched, lengthening their wavelengths. Astronomers call this shift toward the red end of the spectrum a redshift; its opposite, for approaching sources, is a blueshift.",
+    "fact": "The terms redshift and blueshift are used even for invisible radiation such as radio waves, because the effect was first studied with visible light.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: familiar from documentaries; requires linking stretched waves to the name.",
+      "sources": [
+        {
+          "title": "5.6 The Doppler Effect - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect",
+          "accessedOn": "2026-12-21",
+          "section": "5.6 The Doppler Effect: Color Shifts",
+          "supportedClaims": [
+            "When a source moves away and wavelength gets longer, the color change is called a redshift.",
+            "The terms redshift and blueshift come from early use with visible light."
+          ]
+        }
+      ],
+      "notes": "Definition checked in OpenStax 5.6. Doppler effect rejected as the general phenomenon (not the specific shift asked for); blueshift is the opposite."
+    },
+    "clues": [
+      "This effect changes the colors of light we receive from moving objects.",
+      "It happens when a light source moves away from us and its waves are stretched to longer wavelengths.",
+      "Spectral lines slide toward the long-wavelength, ruddy end of the spectrum."
+    ],
+    "canonicalAnswer": "Redshift",
+    "acceptedAnswers": [
+      "Redshift",
+      "red shift",
+      "redshifts",
+      "red-shifted",
+      "redshifted"
+    ],
+    "typoTolerantAliases": [
+      "Redshift"
+    ],
+    "rejectedAnswers": [
+      "blueshift",
+      "parallax",
+      "gravitational lensing",
+      "Doppler effect"
+    ]
+  },
+  {
+    "id": "cm-0011",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "gravity",
+    "answerLabel": "Escape velocity",
+    "explanation": "Escape velocity is the speed an object needs to coast away from a planet forever. For Earth it is roughly 11 kilometers per second, so interplanetary spacecraft must exceed it.",
+    "fact": "A spacecraft headed for another planet first has to reach about 11 km/s, roughly 40,000 km per hour, to break free of Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a common rocket-science term; the third clue gives the number and context.",
+      "sources": [
+        {
+          "title": "3.5 Motions of Satellites and Spacecraft - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/3-5-motions-of-satellites-and-spacecraft",
+          "accessedOn": "2026-12-21",
+          "section": "3.5 Motions of Satellites and Spacecraft: Interplanetary Spacecraft",
+          "supportedClaims": [
+            "Escape speed is the speed needed to move away from Earth forever.",
+            "For Earth it is about 11 kilometers per second.",
+            "Spacecraft sent to other planets must achieve it."
+          ]
+        }
+      ],
+      "notes": "Definition and Earth value checked in OpenStax 3.5. Orbital velocity (staying in orbit) rejected as the near-neighbor."
+    },
+    "clues": [
+      "Every planet and moon has its own value of this quantity.",
+      "It is the speed needed to move away from a body forever, without falling back.",
+      "From Earth it is about 11 kilometers per second, and rockets sending probes to other planets must reach it."
+    ],
+    "canonicalAnswer": "Escape velocity",
+    "acceptedAnswers": [
+      "Escape velocity",
+      "escape speed",
+      "escape velocities"
+    ],
+    "typoTolerantAliases": [
+      "Escape velocity",
+      "escape speed"
+    ],
+    "rejectedAnswers": [
+      "orbital velocity",
+      "terminal velocity",
+      "speed of light",
+      "orbital speed"
+    ]
+  },
+  {
+    "id": "cm-0012",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "compact_objects",
+    "answerLabel": "White dwarf",
+    "explanation": "A white dwarf is the exposed core left after a Sun-like star sheds its outer layers. It packs about a star's mass into an Earth-sized ball and makes no new heat, slowly cooling.",
+    "fact": "A white dwarf has no new source of heat, so it glows only from stored warmth and dims over billions of years.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: standard stellar-death vocabulary; the Sun's fate clue makes it accessible.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Types of Stars: White Dwarfs",
+          "supportedClaims": [
+            "A white dwarf is usually Earth-size but far more massive.",
+            "A teaspoon of its material would weigh more than a pickup truck.",
+            "It produces no new heat and gradually cools.",
+            "The Sun will become a white dwarf after its red giant phase."
+          ]
+        }
+      ],
+      "notes": "Size, density comparison, cooling and Sun's future checked on NASA star types. Neutron star rejected: city-sized and from massive stars."
+    },
+    "clues": [
+      "This object is the leftover core of a star.",
+      "It is roughly the size of Earth, yet a teaspoon of it would outweigh a pickup truck.",
+      "Our Sun will become one after its red giant stage ends."
+    ],
+    "canonicalAnswer": "White dwarf",
+    "acceptedAnswers": [
+      "White dwarf",
+      "white dwarfs",
+      "white dwarf star"
+    ],
+    "typoTolerantAliases": [
+      "White dwarf"
+    ],
+    "rejectedAnswers": [
+      "neutron star",
+      "brown dwarf",
+      "red dwarf",
+      "black hole"
+    ]
+  },
+  {
+    "id": "cm-0013",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Protostar",
+    "explanation": "A protostar is a contracting clump in a molecular cloud that is becoming a star but has not yet started fusing hydrogen into helium. Its early energy comes from the heat of collapse.",
+    "fact": "As a protostar shrinks it spins faster, like a skater pulling in her arms, and leftover material settles into a disk around it.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs star-birth vocabulary; \"baby star\" is a generous last clue.",
+      "sources": [
+        {
+          "title": "21.1 Star Formation - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/21-1-star-formation",
+          "accessedOn": "2026-12-21",
+          "section": "21.1 Star Formation: The Birth of a Star",
+          "supportedClaims": [
+            "Before fusion begins, a contracting object becoming a star is called a protostar.",
+            "As a core contracts to form a protostar its spin rate increases."
+          ]
+        },
+        {
+          "title": "Stars - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/",
+          "accessedOn": "2026-12-21",
+          "section": "Stars: Star Formation",
+          "supportedClaims": [
+            "A protostar is described as a baby star.",
+            "Its early energy comes from heat released by the initial collapse."
+          ]
+        }
+      ],
+      "notes": "Definition, collapse heating and spin-up checked in OpenStax 21.1 and NASA Stars. Nebula (the cloud itself) and brown dwarf (failed star) rejected."
+    },
+    "clues": [
+      "This object forms deep inside a dense cloud of gas and dust.",
+      "It glows from the heat of its own collapse, before steady fusion has begun.",
+      "Astronomers often describe it as a baby star."
+    ],
+    "canonicalAnswer": "Protostar",
+    "acceptedAnswers": [
+      "Protostar",
+      "protostars",
+      "proto star"
+    ],
+    "typoTolerantAliases": [
+      "Protostar"
+    ],
+    "rejectedAnswers": [
+      "brown dwarf",
+      "nebula",
+      "red giant",
+      "T Tauri star"
+    ]
+  },
+  {
+    "id": "cm-0014",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "Aurora",
+    "explanation": "Auroras form when the solar wind's charged particles load energy into Earth's magnetic shield, which then sends particles crashing into the upper atmosphere. They cluster near the poles, where field lines meet the atmosphere.",
+    "fact": "The name aurora borealis means \"northern dawn\", because faint auroras can look like a reddish glow of sunrise to the north.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: widely known, but the trigger mechanism requires some recall; the polar clue helps.",
+      "sources": [
+        {
+          "title": "Auroras - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/auroras/",
+          "accessedOn": "2026-12-21",
+          "section": "Auroras",
+          "supportedClaims": [
+            "The solar wind interacts with Earth's magnetic shield, depositing energy that drives auroras.",
+            "Auroras are also called northern or southern lights.",
+            "Aurora borealis translates to \"northern dawn\".",
+            "Auroras have been seen on Saturn and Jupiter where field lines meet the atmosphere."
+          ]
+        }
+      ],
+      "notes": "Mechanism, names and other-planet auroras checked on NASA Auroras. Airglow (faint, global, not solar-wind driven) and solar flare rejected."
+    },
+    "clues": [
+      "This glowing light show appears in the night sky, often in green and red.",
+      "It occurs when energy from the solar wind, stored in Earth's magnetic field, drives particles into the upper atmosphere.",
+      "It is usually seen near the poles and has also been spotted on Jupiter and Saturn."
+    ],
+    "canonicalAnswer": "Aurora",
+    "acceptedAnswers": [
+      "Aurora",
+      "auroras",
+      "aurorae",
+      "northern lights",
+      "southern lights",
+      "aurora borealis",
+      "aurora australis",
+      "polar lights"
+    ],
+    "typoTolerantAliases": [
+      "northern lights",
+      "southern lights",
+      "aurora borealis",
+      "aurora australis"
+    ],
+    "rejectedAnswers": [
+      "airglow",
+      "lightning",
+      "solar flare",
+      "zodiacal light"
+    ]
+  },
+  {
+    "id": "cm-0015",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "cosmology",
+    "answerLabel": "Dark matter",
+    "explanation": "Dark matter interacts with ordinary matter through gravity but not with light. Its gravity explains why galaxies in clusters, like the Coma Cluster, stay bound despite moving too fast for their visible mass.",
+    "fact": "Dark matter was first suspected in the 1930s, when Fritz Zwicky noticed that galaxies in the Coma Cluster moved too quickly to stay together.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a familiar cosmology term; the invisible-gravity clues point clearly to it.",
+      "sources": [
+        {
+          "title": "Dark Matter - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dark-matter/",
+          "accessedOn": "2026-12-21",
+          "section": "Dark Matter: What is dark matter; Evidence",
+          "supportedClaims": [
+            "Dark matter interacts through gravity but not the electromagnetic spectrum.",
+            "It does not absorb, reflect, or emit light.",
+            "Zwicky saw Coma Cluster galaxies moving too fast for their visible matter."
+          ]
+        },
+        {
+          "title": "28.4 The Challenge of Dark Matter - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter",
+          "accessedOn": "2026-12-21",
+          "section": "28.4 The Challenge of Dark Matter",
+          "supportedClaims": [
+            "The rotation of spiral galaxies indicates dark matter."
+          ]
+        }
+      ],
+      "notes": "Claims checked on NASA Dark Matter page; galaxy rotation evidence in OpenStax 28.4. Dark energy (drives acceleration, not clumped) and black holes rejected."
+    },
+    "clues": [
+      "Astronomers know about this substance only through its gravity.",
+      "It does not emit, absorb or reflect any light.",
+      "Galaxies in clusters move so fast that this invisible mass is needed to hold them together."
+    ],
+    "canonicalAnswer": "Dark matter",
+    "acceptedAnswers": [
+      "Dark matter",
+      "darkmatter"
+    ],
+    "typoTolerantAliases": [
+      "Dark matter"
+    ],
+    "rejectedAnswers": [
+      "dark energy",
+      "antimatter",
+      "black hole",
+      "ordinary matter"
+    ]
+  },
+  {
+    "id": "cm-0016",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "Triangulum",
+    "explanation": "The Triangulum Galaxy (M33) is a spiral about half the Milky Way's size and the third-largest member of the Local Group after Andromeda and our own galaxy. It lies about 3 million light-years away.",
+    "fact": "M33 may be a gravitational companion of Andromeda, and both galaxies are moving toward the Milky Way.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: less famous than Andromeda, but the Local Group ranking and three-sided constellation clue give it away.",
+      "sources": [
+        {
+          "title": "Messier 33 (The Triangulum Galaxy) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 33 (The Triangulum Galaxy)",
+          "supportedClaims": [
+            "M33 is about half the size of the Milky Way.",
+            "It is the third-largest member of the Local Group after Andromeda and the Milky Way.",
+            "It lies about 3 million light-years away and may be a companion of Andromeda, with both moving toward the Milky Way."
+          ]
+        },
+        {
+          "title": "28.4 The Challenge of Dark Matter - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter",
+          "accessedOn": "2026-12-21",
+          "section": "28.4 The Challenge of Dark Matter",
+          "supportedClaims": [
+            "The Triangulum galaxy is a member of the Local Group."
+          ]
+        }
+      ],
+      "notes": "Size, distance and Local Group rank checked on NASA Hubble M33 page; Local Group membership also in OpenStax 28.4. Andromeda (largest) and Milky Way rejected. \"Pinwheel\" not accepted because it is also used for M101."
+    },
+    "clues": [
+      "This spiral galaxy is about half the size of the Milky Way.",
+      "It lies roughly 3 million light-years away, a little farther than Andromeda.",
+      "It is the third-largest galaxy of our Local Group and is named after a small three-sided constellation."
+    ],
+    "canonicalAnswer": "Triangulum",
+    "acceptedAnswers": [
+      "Triangulum",
+      "Triangulum Galaxy",
+      "M33",
+      "Messier 33",
+      "Triangulum spiral"
+    ],
+    "typoTolerantAliases": [
+      "Triangulum",
+      "Triangulum Galaxy"
+    ],
+    "rejectedAnswers": [
+      "Andromeda",
+      "Milky Way",
+      "Whirlpool Galaxy",
+      "Large Magellanic Cloud"
+    ]
+  },
+  {
+    "id": "cm-0017",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Oort Cloud",
+    "explanation": "The Oort Cloud is a theorized giant spherical shell of icy, comet-like bodies far beyond Pluto and the Kuiper Belt. Jan Oort proposed it in 1950 to explain long-period comets.",
+    "fact": "No telescope has directly imaged the Oort Cloud; it is far too distant, but an estimated trillion comets may reside there.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a distant, unseen region; the namesake clue makes it solvable.",
+      "sources": [
+        {
+          "title": "Oort Cloud",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/oort-cloud/",
+          "accessedOn": "2026-12-21",
+          "section": "Oort Cloud Facts",
+          "supportedClaims": [
+            "Scientists think the Oort Cloud is a giant spherical shell around the solar system made of icy, comet-like objects.",
+            "It lies beyond Pluto and the Kuiper Belt.",
+            "NASA has no direct images of it."
+          ]
+        },
+        {
+          "title": "13.4 The Origin and Fate of Comets and Related Objects - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-4-the-origin-and-fate-of-comets-and-related-objects",
+          "accessedOn": "2026-12-21",
+          "section": "13.4 The Origin and Fate of Comets: The Kuiper Belt and the Oort Cloud",
+          "supportedClaims": [
+            "Jan Oort proposed the idea in 1950.",
+            "About a trillion comets are estimated to be in the Oort cloud."
+          ]
+        }
+      ],
+      "notes": "Shape, location and lack of direct images on NASA Oort Cloud; discovery and trillion-comet estimate in OpenStax 13.4. Kuiper Belt (flat, nearer disk) rejected."
+    },
+    "clues": [
+      "This region marks the outermost reaches of our solar system.",
+      "It is thought to be a vast spherical shell of icy objects surrounding the Sun.",
+      "It is the reservoir of long-period comets, named after the Dutch astronomer Jan who proposed it in 1950."
+    ],
+    "canonicalAnswer": "Oort Cloud",
+    "acceptedAnswers": [
+      "Oort Cloud",
+      "Oort",
+      "the Oort Cloud",
+      "Oort comet cloud"
+    ],
+    "typoTolerantAliases": [
+      "Oort Cloud"
+    ],
+    "rejectedAnswers": [
+      "Kuiper Belt",
+      "asteroid belt",
+      "heliosphere",
+      "scattered disk"
+    ]
+  },
+  {
+    "id": "cm-0018",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "Magnetar",
+    "explanation": "A magnetar is a neutron star whose magnetic field is roughly a thousand times stronger than a typical neutron star's, which is already trillions of times Earth's field.",
+    "fact": "A magnetar's field can be 10 trillion times stronger than a refrigerator magnet.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a specialist-sounding name, but the \"magnetic\" clues strongly hint at the word.",
+      "sources": [
+        {
+          "title": "Neutron Stars - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+          "accessedOn": "2026-12-21",
+          "section": "Neutron Stars: Magnetars",
+          "supportedClaims": [
+            "In a typical neutron star the field is trillions of times Earth's; a magnetar's is another 1000 times stronger.",
+            "Neutron stars measure about 20 km across."
+          ]
+        },
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Types of Stars: Neutron Stars (Magnetars)",
+          "supportedClaims": [
+            "A magnetar's field can be 10 trillion times stronger than a refrigerator magnet's."
+          ]
+        }
+      ],
+      "notes": "Field strength comparisons checked on Imagine (Neutron Stars: Magnetars) and NASA star types. Pulsar rejected: defined by beamed pulses, not extreme field strength; \"neutron star\" rejected as the broader class since clue 3 specifies the magnetar subtype."
+    },
+    "clues": [
+      "This is a rare kind of collapsed stellar core only about 20 kilometers across.",
+      "It is a neutron star with an exceptionally powerful magnetic field.",
+      "Its field is about a thousand times stronger than an ordinary neutron star's, the strongest magnet known."
+    ],
+    "canonicalAnswer": "Magnetar",
+    "acceptedAnswers": [
+      "Magnetar",
+      "magnetars",
+      "magnetar star"
+    ],
+    "typoTolerantAliases": [
+      "Magnetar"
+    ],
+    "rejectedAnswers": [
+      "pulsar",
+      "neutron star",
+      "quasar",
+      "white dwarf"
+    ]
+  },
+  {
+    "id": "cm-0019",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "Time dilation",
+    "explanation": "General relativity predicts that time runs slower where gravity is stronger. Clocks on GPS satellites, higher in Earth's gravity, run slightly faster than ground clocks and must be corrected.",
+    "fact": "Experiments have shown that even a clock on the ground floor of a building ticks very slightly slower than an identical clock on the top floor.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a relativity concept, but the clock and GPS clues are plain-language.",
+      "sources": [
+        {
+          "title": "24.4 Time in General Relativity - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-4-time-in-general-relativity",
+          "accessedOn": "2026-12-21",
+          "section": "24.4 Time in General Relativity: Relativity: A Practical Application",
+          "supportedClaims": [
+            "The stronger the gravity, the slower the pace of time.",
+            "A clock on a ground floor ran slightly slower than one on the top floor.",
+            "GPS devices must correct for satellite clocks running faster than Earth clocks."
+          ]
+        },
+        {
+          "title": "24.5 Black Holes - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-5-black-holes",
+          "accessedOn": "2026-12-21",
+          "section": "24.5 Black Holes",
+          "supportedClaims": [
+            "Near a black hole time passes more slowly, as seen by a distant observer."
+          ]
+        }
+      ],
+      "notes": "Gravity-slows-time and GPS correction checked in OpenStax 24.4; black-hole example in OpenStax 24.5. Gravitational redshift is a related effect on light; rejected as a different named concept."
+    },
+    "clues": [
+      "This effect from Einstein's relativity changes the pace of clocks.",
+      "Stronger gravity makes time pass more slowly, as seen by a distant observer.",
+      "GPS satellites must correct for it because their clocks tick at a different rate from clocks on the ground."
+    ],
+    "canonicalAnswer": "Time dilation",
+    "acceptedAnswers": [
+      "Time dilation",
+      "gravitational time dilation",
+      "time dilatation"
+    ],
+    "typoTolerantAliases": [
+      "Time dilation"
+    ],
+    "rejectedAnswers": [
+      "redshift",
+      "gravitational lensing",
+      "length contraction",
+      "time travel"
+    ]
+  },
+  {
+    "id": "cm-0020",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "cosmology",
+    "answerLabel": "Inflation",
+    "explanation": "Inflation is a hypothesized burst of exponential expansion in the first tiny fraction of a second after the Big Bang. It accounts for the universe's remarkable uniformity and flatness.",
+    "fact": "The microwave afterglow of the Big Bang has the same temperature to about 1 part in 100,000 in every direction, a sameness that inflation helps explain.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: an abstract cosmology idea, but the final clue's everyday word is very generous.",
+      "sources": [
+        {
+          "title": "29.6 The Inflationary Universe - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/29-6-the-inflationary-universe",
+          "accessedOn": "2026-12-21",
+          "section": "29.6 The Inflationary Universe: The Inflationary Hypothesis",
+          "supportedClaims": [
+            "A period of rapid expansion (inflation) just after the Big Bang can account for the universe's flatness and uniformity.",
+            "The CMB temperature is the same to about 1 part in 100,000 everywhere."
+          ]
+        },
+        {
+          "title": "WMAP Overview - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/wmap/wmap-overview/",
+          "accessedOn": "2026-12-21",
+          "section": "WMAP Overview: timeline of the universe",
+          "supportedClaims": [
+            "A period of inflation produced a burst of exponential growth in the earliest moment."
+          ]
+        }
+      ],
+      "notes": "Rapid early expansion, flatness and uniformity checked in OpenStax 29.6; WMAP overview confirms the inflation burst. Presented as a model (OpenStax \"hypothesis\"). Big Bang and present-day expansion rejected."
+    },
+    "clues": [
+      "This idea describes the universe in its very first instant.",
+      "It proposes a brief burst of extremely rapid, exponential expansion just after the Big Bang.",
+      "It helps explain why the cosmos looks so smooth and flat; the same word is used for rising prices."
+    ],
+    "canonicalAnswer": "Inflation",
+    "acceptedAnswers": [
+      "Inflation",
+      "cosmic inflation",
+      "cosmological inflation",
+      "inflationary epoch",
+      "inflationary period"
+    ],
+    "typoTolerantAliases": [
+      "Inflation",
+      "cosmic inflation"
+    ],
+    "rejectedAnswers": [
+      "Big Bang",
+      "dark energy",
+      "cosmic expansion",
+      "Big Crunch"
+    ]
+  }
+]

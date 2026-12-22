@@ -1,0 +1,1151 @@
+[
+  {
+    "id": "cm-0061",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "stellar_physics",
+    "answerLabel": "Nebula",
+    "explanation": "A nebula is a cloud of gas and dust in space. Some nebulae are stellar nurseries forming new stars; others are material thrown off by dying stars.",
+    "fact": "Stellar nurseries inside nebulae can look like mountains and valleys, as in Webb's view of the Carina Nebula's edge.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a basic astronomy word; named examples in clue 3 make it clear.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: nebula",
+          "supportedClaims": [
+            "A nebula is a cloud of dust and gas located between or around stars."
+          ]
+        },
+        {
+          "title": "Stars - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/",
+          "accessedOn": "2026-12-21",
+          "section": "Stars: Star Formation",
+          "supportedClaims": [
+            "Molecular clouds full of forming stars are called stellar nurseries; the Carina Nebula edge looks like mountains and valleys in a Webb image."
+          ]
+        }
+      ],
+      "notes": "Definition from NASA glossary; nurseries and Carina image from NASA Stars. The Latin meaning is standard etymology. Planetary nebula rejected as a specific subtype; galaxy rejected."
+    },
+    "clues": [
+      "This is a cloud found between or around stars.",
+      "It is made of gas and dust, and some are nurseries where new stars are born.",
+      "Famous examples include the Orion, Crab and Eagle, and its name is Latin for \"cloud\" or \"mist.\""
+    ],
+    "canonicalAnswer": "Nebula",
+    "acceptedAnswers": [
+      "Nebula",
+      "nebulae",
+      "nebulas",
+      "nebular cloud"
+    ],
+    "typoTolerantAliases": [
+      "Nebula"
+    ],
+    "rejectedAnswers": [
+      "galaxy",
+      "star cluster",
+      "comet",
+      "planetary nebula",
+      "supernova"
+    ]
+  },
+  {
+    "id": "cm-0062",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Neptune",
+    "explanation": "Neptune, the eighth planet, orbits more than 30 times farther from the Sun than Earth. It is an ice giant with supersonic winds and is too faint to see without a telescope.",
+    "fact": "Neptune takes about 165 years to orbit the Sun; it completed its first full orbit since its 1846 discovery only in 2011.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the \"most distant planet\" clue is decisive.",
+      "sources": [
+        {
+          "title": "Neptune: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/neptune/neptune-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Neptune Facts: Introduction",
+          "supportedClaims": [
+            "Neptune is the eighth and most distant planet.",
+            "It is an ice giant whipped by supersonic winds.",
+            "It is the only planet not visible to the naked eye.",
+            "It completed its first 165-year orbit since its 1846 discovery in 2011."
+          ]
+        }
+      ],
+      "notes": "All claims checked on NASA Neptune facts. Pluto (dwarf planet, sometimes farther) and Uranus (other ice giant) rejected."
+    },
+    "clues": [
+      "This ice giant is dark, cold and whipped by supersonic winds.",
+      "It is the only planet in our solar system not visible to the naked eye.",
+      "It is the eighth and most distant planet from the Sun."
+    ],
+    "canonicalAnswer": "Neptune",
+    "acceptedAnswers": [
+      "Neptune",
+      "planet Neptune"
+    ],
+    "typoTolerantAliases": [
+      "Neptune"
+    ],
+    "rejectedAnswers": [
+      "Uranus",
+      "Saturn",
+      "Pluto",
+      "Jupiter"
+    ]
+  },
+  {
+    "id": "cm-0063",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Pluto",
+    "explanation": "Pluto, once the ninth planet, was reclassified as a dwarf planet in 2006. New Horizons revealed a complex world with mountains, glaciers and a heart-shaped region.",
+    "fact": "The International Astronomical Union reclassified Pluto partly because other objects might cross its orbit.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the reclassification clue is famous.",
+      "sources": [
+        {
+          "title": "Pluto: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Pluto Facts: Introduction",
+          "supportedClaims": [
+            "Pluto was reclassified as a dwarf planet in 2006 by the IAU because other objects might cross its orbit.",
+            "New Horizons imaged Pluto's heart in July 2015.",
+            "Pluto is a complex world with mountains."
+          ]
+        }
+      ],
+      "notes": "Reclassification and heart image checked on NASA Pluto facts. Eris and Ceres (other dwarf planets) rejected."
+    },
+    "clues": [
+      "This icy world has mountains, valleys and a bright heart-shaped plain.",
+      "NASA's New Horizons spacecraft flew past it in 2015.",
+      "It was reclassified from planet to dwarf planet in 2006."
+    ],
+    "canonicalAnswer": "Pluto",
+    "acceptedAnswers": [
+      "Pluto",
+      "dwarf planet Pluto",
+      "planet Pluto"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "Eris",
+      "Ceres",
+      "Charon",
+      "Neptune",
+      "Makemake"
+    ]
+  },
+  {
+    "id": "cm-0064",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "Constellation",
+    "explanation": "A constellation is one of 88 official regions dividing the sky, formalized in 1930. Each contains a recognizable star pattern recorded by earlier cultures, such as Orion.",
+    "fact": "The boundaries between the 88 constellations were formally set in 1930 and run along north-south and east-west lines.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a basic sky term; the \"88 official ones\" clue is decisive.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: constellation",
+          "supportedClaims": [
+            "A constellation is one of 88 regions dividing the celestial sphere, formalized in 1930, enclosing star patterns recorded by various cultures."
+          ]
+        },
+        {
+          "title": "2.1 The Sky Above - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above",
+          "accessedOn": "2026-12-21",
+          "section": "2.1 The Sky Above: Constellations",
+          "supportedClaims": [
+            "Today a constellation means one of 88 sectors of the sky, like the 50 US states.",
+            "Modern boundaries run north-south and east-west."
+          ]
+        }
+      ],
+      "notes": "Definition, 88 regions and 1930 formalization checked in NASA glossary and OpenStax 2.1. Asterism (an informal pattern like the Big Dipper) rejected."
+    },
+    "clues": [
+      "People in many cultures recorded these star patterns, many named after ancient Greek myths.",
+      "Today astronomers use the term for a defined region of the sky, a bit like a state on a map.",
+      "Orion and Ursa Major are two of the 88 official ones."
+    ],
+    "canonicalAnswer": "Constellation",
+    "acceptedAnswers": [
+      "Constellation",
+      "constellations"
+    ],
+    "typoTolerantAliases": [
+      "Constellation",
+      "constellations"
+    ],
+    "rejectedAnswers": [
+      "asterism",
+      "galaxy",
+      "star cluster",
+      "zodiac"
+    ]
+  },
+  {
+    "id": "cm-0065",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "galaxies",
+    "answerLabel": "Andromeda",
+    "explanation": "The Andromeda Galaxy (M31) is the nearest major galaxy to the Milky Way, about 2.5 million light-years away, and the most distant thing many people can see without a telescope.",
+    "fact": "Andromeda spans about six times the width of the full Moon in our sky.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the most famous neighboring galaxy; the third clue is decisive.",
+      "sources": [
+        {
+          "title": "26.5 The Expanding Universe - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe",
+          "accessedOn": "2026-12-21",
+          "section": "26.5 The Expanding Universe",
+          "supportedClaims": [
+            "Andromeda is among the few nearby galaxies approaching us; the others move away."
+          ]
+        },
+        {
+          "title": "Messier 31 (The Andromeda Galaxy) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 31 (The Andromeda Galaxy)",
+          "supportedClaims": [
+            "M31, the Andromeda Galaxy, is the nearest major galaxy to the Milky Way at about 2.5 million light-years.",
+            "It appears six times the apparent diameter of the full Moon.",
+            "It is visible to the unaided eye from a dark sky site."
+          ]
+        }
+      ],
+      "notes": "Distance, visibility and angular size checked on NASA Hubble Messier 31. M31 and Messier 31 accepted since the clues uniquely identify it; Triangulum rejected."
+    },
+    "clues": [
+      "This is a large spiral galaxy beyond our own.",
+      "It is about 2.5 million light-years away, yet visible to the unaided eye from a dark site.",
+      "It is the nearest major galaxy to the Milky Way, and one of the few galaxies moving toward us."
+    ],
+    "canonicalAnswer": "Andromeda",
+    "acceptedAnswers": [
+      "Andromeda",
+      "Andromeda Galaxy",
+      "M31",
+      "Messier 31",
+      "Andromeda Nebula",
+      "Andromeda spiral"
+    ],
+    "typoTolerantAliases": [
+      "Andromeda",
+      "Andromeda Galaxy"
+    ],
+    "rejectedAnswers": [
+      "Milky Way",
+      "Triangulum",
+      "Whirlpool Galaxy",
+      "Large Magellanic Cloud",
+      "Sombrero Galaxy"
+    ]
+  },
+  {
+    "id": "cm-0066",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "easy",
+    "topic": "exploration",
+    "answerLabel": "Satellite",
+    "explanation": "A satellite is any object orbiting a larger one; the Moon is Earth's natural satellite. Most often the word refers to human-made machines, thousands of which now circle Earth.",
+    "fact": "Some satellites look down to track hurricanes, while others look outward to photograph planets, black holes and distant galaxies.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: an everyday word; the third clue makes it obvious.",
+      "sources": [
+        {
+          "title": "What Is a Satellite? - NASA",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-satellite-2/",
+          "accessedOn": "2026-12-21",
+          "section": "What Is a Satellite?",
+          "supportedClaims": [
+            "The Moon is a satellite because it orbits Earth; Earth and the Moon are natural satellites.",
+            "Usually the word refers to a machine launched to move around Earth or another body.",
+            "Thousands of artificial satellites orbit Earth; some help predict weather and track hurricanes; some image planets, the Sun, black holes and galaxies."
+          ]
+        }
+      ],
+      "notes": "Definitions and uses checked on NASA \"What Is a Satellite?\". Space station (a specific crewed satellite) and space probe (escapes Earth orbit) rejected."
+    },
+    "clues": [
+      "The word describes anything that orbits a larger body, so the Moon counts as a natural one.",
+      "Usually it means a machine launched into space to circle Earth or another world.",
+      "Thousands of these orbit Earth, helping forecast weather, carry communications and guide navigation."
+    ],
+    "canonicalAnswer": "Satellite",
+    "acceptedAnswers": [
+      "Satellite",
+      "satellites",
+      "artificial satellite",
+      "man-made satellite"
+    ],
+    "typoTolerantAliases": [
+      "Satellite",
+      "satellites"
+    ],
+    "rejectedAnswers": [
+      "space station",
+      "rocket",
+      "space probe",
+      "meteor"
+    ]
+  },
+  {
+    "id": "cm-0067",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "compact_objects",
+    "answerLabel": "Quasar",
+    "explanation": "A quasar is an extremely luminous active galactic nucleus. Gas spiraling into a supermassive black hole releases immense energy from a tiny region, outshining the host galaxy.",
+    "fact": "The name quasar began as shorthand for \"quasi-stellar radio source,\" meaning \"sort of like a star.\"",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: familiar term; the black-hole clue decides it.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: quasar",
+          "supportedClaims": [
+            "Quasars are a class of active galactic nuclei, enormously bright distant objects emitting immense energy from a compact source thought to be an accreting supermassive black hole."
+          ]
+        },
+        {
+          "title": "27.1 Quasars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/27-1-quasars",
+          "accessedOn": "2026-12-21",
+          "section": "27.1 Quasars",
+          "supportedClaims": [
+            "\"Quasar\" started as short for \"quasi-stellar radio sources,\" meaning sort of like stars."
+          ]
+        }
+      ],
+      "notes": "Definition from NASA glossary; name origin from OpenStax 27.1. Pulsar rejected (no typo alias for \"quasar\" because of the near-spelling); blazar rejected as a jet-on-axis subtype."
+    },
+    "clues": [
+      "These objects looked like stars in early telescope images, which inspired their name.",
+      "They are enormously bright sources in the distant universe, packing huge energy into a compact region.",
+      "Each is powered by matter falling into a supermassive black hole at the heart of a galaxy."
+    ],
+    "canonicalAnswer": "Quasar",
+    "acceptedAnswers": [
+      "Quasar",
+      "quasars",
+      "quasi-stellar object",
+      "quasi-stellar radio source"
+    ],
+    "typoTolerantAliases": [
+      "quasars"
+    ],
+    "rejectedAnswers": [
+      "pulsar",
+      "blazar",
+      "magnetar",
+      "supernova",
+      "star"
+    ]
+  },
+  {
+    "id": "cm-0068",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Transit",
+    "explanation": "In a transit, a planet crosses in front of its star from our point of view, slightly dimming the starlight. Repeated dips in a star's light curve reveal a planet's presence and size.",
+    "fact": "The time between repeated transits gives a planet's orbital period, which reveals the size of its orbit.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: common exoplanet term; the dimming clue is generous.",
+      "sources": [
+        {
+          "title": "What’s a transit? - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/exoplanets/whats-a-transit/",
+          "accessedOn": "2026-12-21",
+          "section": "What’s a transit?",
+          "supportedClaims": [
+            "Most known exoplanets were discovered with the transit method.",
+            "A transit occurs when a planet passes between a star and its observer; Mercury and Venus transit the Sun.",
+            "A transiting planet slightly dims its star's light.",
+            "The orbit size can be calculated from the orbital period."
+          ]
+        }
+      ],
+      "notes": "All claims checked on NASA \"What's a transit?\". Eclipse and occultation (a larger body covering a smaller one) rejected as near-neighbors."
+    },
+    "clues": [
+      "Most known exoplanets have been found by watching for this event.",
+      "It happens when a planet passes between its star and the observer.",
+      "The planet blocks a tiny bit of starlight, making the star dim slightly; Mercury and Venus can do it in front of our Sun."
+    ],
+    "canonicalAnswer": "Transit",
+    "acceptedAnswers": [
+      "Transit",
+      "transits",
+      "transit method",
+      "planetary transit",
+      "transit photometry"
+    ],
+    "typoTolerantAliases": [
+      "Transit",
+      "transit method"
+    ],
+    "rejectedAnswers": [
+      "eclipse",
+      "occultation",
+      "radial velocity",
+      "wobble method",
+      "microlensing"
+    ]
+  },
+  {
+    "id": "cm-0069",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Nova",
+    "explanation": "A nova occurs when a white dwarf in a close binary pulls hydrogen from its companion until the layer ignites in a surface explosion. The star brightens hugely, then fades over months to years.",
+    "fact": "Some stars have been seen to erupt as novae more than once, since the white dwarf survives each outburst.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: often confused with supernova; clue 3 separates them.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: nova",
+          "supportedClaims": [
+            "A nova is a sudden temporary outburst increasing luminosity up to 100,000 times, from eruptions on white dwarfs in close binaries."
+          ]
+        },
+        {
+          "title": "23.5 The Evolution of Binary Star Systems - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-5-the-evolution-of-binary-star-systems",
+          "accessedOn": "2026-12-21",
+          "section": "23.5 The Evolution of Binary Star Systems",
+          "supportedClaims": [
+            "Pre-telescope observers thought a new star appeared and called it a nova.",
+            "Novae fade over months to years and some stars have more than one nova episode."
+          ]
+        }
+      ],
+      "notes": "Definition from NASA glossary; history and recurrence from OpenStax 23.5. Supernova rejected explicitly (spec example: nova is not supernova)."
+    },
+    "clues": [
+      "Observers before telescopes thought this event was a brand-new star appearing.",
+      "It is a sudden, temporary outburst that can make a star up to 100,000 times brighter.",
+      "It erupts on the surface of a white dwarf in a close binary, and the star survives, unlike in its more famous, bigger cousin."
+    ],
+    "canonicalAnswer": "Nova",
+    "acceptedAnswers": [
+      "Nova",
+      "novae",
+      "novas",
+      "classical nova"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "supernova",
+      "kilonova",
+      "variable star",
+      "flare star"
+    ]
+  },
+  {
+    "id": "cm-0070",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Ceres",
+    "explanation": "Ceres is the largest body in the main asteroid belt and the only dwarf planet in the inner solar system. Discovered in 1801, it was long called an asteroid before being reclassified.",
+    "fact": "Ceres was the first member of the asteroid belt ever discovered.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: the asteroid-belt dwarf planet clue is decisive for enthusiasts.",
+      "sources": [
+        {
+          "title": "Ceres",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dwarf-planets/ceres/",
+          "accessedOn": "2026-12-21",
+          "section": "Ceres: overview and facts",
+          "supportedClaims": [
+            "Ceres is the largest object in the asteroid belt between Mars and Jupiter, explored by Dawn.",
+            "It is the only dwarf planet in the inner solar system.",
+            "Giuseppe Piazzi discovered it in 1801, the first asteroid belt member found."
+          ]
+        }
+      ],
+      "notes": "All claims checked on NASA Ceres page. Vesta (largest true asteroid, not a dwarf planet) and Pluto rejected."
+    },
+    "clues": [
+      "This round world was first spotted by Giuseppe Piazzi in 1801.",
+      "It is the largest object in the asteroid belt between Mars and Jupiter.",
+      "It is the only dwarf planet in the inner solar system, visited by NASA's Dawn spacecraft."
+    ],
+    "canonicalAnswer": "Ceres",
+    "acceptedAnswers": [
+      "Ceres",
+      "dwarf planet Ceres",
+      "1 Ceres"
+    ],
+    "typoTolerantAliases": [],
+    "rejectedAnswers": [
+      "Vesta",
+      "Pluto",
+      "Eris",
+      "Pallas",
+      "Juno"
+    ]
+  },
+  {
+    "id": "cm-0071",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "gravity",
+    "answerLabel": "Spacetime",
+    "explanation": "Spacetime unites three dimensions of space and one of time. Einstein's general relativity describes gravity as matter warping spacetime, which then guides how objects move.",
+    "fact": "The four-dimensional model of space and time was first described in 1908 by Hermann Minkowski to clarify Einstein's special relativity.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: widely heard term; the \"fabric\" clue helps.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: space-time",
+          "supportedClaims": [
+            "Space-time, described in 1908 by Hermann Minkowski, combines time and three dimensions of space into a four-dimensional continuum."
+          ]
+        },
+        {
+          "title": "24.2 Spacetime and Gravity - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-2-spacetime-and-gravity",
+          "accessedOn": "2026-12-21",
+          "section": "24.2 Spacetime and Gravity",
+          "supportedClaims": [
+            "Einstein showed an intimate connection between space and time; matter curves or warps the fabric of spacetime."
+          ]
+        }
+      ],
+      "notes": "Definition from NASA glossary; warping from OpenStax 24.2. Gravity rejected as the effect rather than the medium."
+    },
+    "clues": [
+      "Einstein showed that space and time are intimately connected.",
+      "This combines the three dimensions of space with time into a single four-dimensional whole.",
+      "In general relativity, mass curves this \"fabric\", and the curvature is what we feel as gravity."
+    ],
+    "canonicalAnswer": "Spacetime",
+    "acceptedAnswers": [
+      "Spacetime",
+      "space-time",
+      "spacetime continuum",
+      "space-time continuum"
+    ],
+    "typoTolerantAliases": [
+      "Spacetime"
+    ],
+    "rejectedAnswers": [
+      "gravity",
+      "dark energy",
+      "vacuum",
+      "aether"
+    ]
+  },
+  {
+    "id": "cm-0072",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Local Group",
+    "explanation": "The Local Group is the small group of galaxies containing the Milky Way, Andromeda and Triangulum, plus many dwarf galaxies, spread across roughly 3 million light-years.",
+    "fact": "Around 80 members of the Local Group are now recognized, most of them small dwarf galaxies.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs recall of the term; the three-spiral clue makes it fair.",
+      "sources": [
+        {
+          "title": "28.3 The Distribution of Galaxies in Space - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space",
+          "accessedOn": "2026-12-21",
+          "section": "28.3 The Distribution of Galaxies in Space: The Local Group",
+          "supportedClaims": [
+            "The Milky Way belongs to a small group called, not too imaginatively, the Local Group, spread over about 3 million light-years with three large spirals."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: Local group",
+          "supportedClaims": [
+            "The Local Group includes the Milky Way, Andromeda, Triangulum and dwarf galaxies; about 80 members are recognized."
+          ]
+        }
+      ],
+      "notes": "Membership and size checked in OpenStax 28.3 and NASA glossary (counts differ, 60 vs about 80, as more dwarfs are found; fact cites the newer NASA figure). Virgo Cluster rejected."
+    },
+    "clues": [
+      "This is our cosmic neighborhood on the scale of galaxies.",
+      "It is a small gathering of dozens of galaxies spread over about 3 million light-years.",
+      "Its three big spirals are the Milky Way, Andromeda and Triangulum, and its name is not very imaginative."
+    ],
+    "canonicalAnswer": "Local Group",
+    "acceptedAnswers": [
+      "Local Group",
+      "the Local Group",
+      "Local Group of galaxies"
+    ],
+    "typoTolerantAliases": [
+      "Local Group"
+    ],
+    "rejectedAnswers": [
+      "Virgo Cluster",
+      "Virgo Supercluster",
+      "Milky Way",
+      "galaxy cluster",
+      "Laniakea"
+    ]
+  },
+  {
+    "id": "cm-0073",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "exploration",
+    "answerLabel": "New Horizons",
+    "explanation": "New Horizons launched in 2006, flew past Pluto and its moons on July 14, 2015, and then visited the Kuiper Belt object Arrokoth in 2019.",
+    "fact": "On its way to Pluto, New Horizons also photographed Jupiter's moons Io, Europa and Ganymede.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: the Pluto flyby is famous; the dates are context rather than the difficulty.",
+      "sources": [
+        {
+          "title": "New Horizons",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/new-horizons/",
+          "accessedOn": "2026-12-21",
+          "section": "What is New Horizons?",
+          "supportedClaims": [
+            "New Horizons launched Jan. 19, 2006.",
+            "It was the first spacecraft to explore Pluto up close, flying by on July 14, 2015.",
+            "In 2019 it flew past Arrokoth, the most distant object explored up close.",
+            "It photographed Io, Europa and Ganymede en route."
+          ]
+        }
+      ],
+      "notes": "Launch, Pluto flyby and Arrokoth checked on NASA New Horizons page. Voyagers and Dawn rejected."
+    },
+    "clues": [
+      "This NASA spacecraft launched in January 2006 toward the outer solar system.",
+      "In July 2015 it became the first spacecraft to explore Pluto up close.",
+      "In 2019 it flew past Arrokoth, the most distant object ever explored up close."
+    ],
+    "canonicalAnswer": "New Horizons",
+    "acceptedAnswers": [
+      "New Horizons",
+      "New Horizons spacecraft",
+      "New Horizons probe",
+      "New Horizons mission"
+    ],
+    "typoTolerantAliases": [
+      "New Horizons"
+    ],
+    "rejectedAnswers": [
+      "Voyager 1",
+      "Voyager 2",
+      "Dawn",
+      "Cassini",
+      "Pioneer 10"
+    ]
+  },
+  {
+    "id": "cm-0074",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Crab Nebula",
+    "explanation": "The Crab Nebula (M1) is the expanding debris of a supernova recorded by Chinese astronomers in 1054. At its center spins a pulsar, the collapsed core of the star.",
+    "fact": "For nearly a month in 1054 the exploding star was visible in the daytime sky.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a famous nebula; the 1054 and pulsar clues make it identifiable.",
+      "sources": [
+        {
+          "title": "Messier 1 (The Crab Nebula) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 1 (The Crab Nebula)",
+          "supportedClaims": [
+            "The Crab Nebula is about 6,500 light-years away in Taurus.",
+            "In 1054 Chinese astronomers saw a guest star visible in daytime for nearly a month; it was a supernova that produced the Crab.",
+            "A rapidly spinning pulsar lies at its core."
+          ]
+        }
+      ],
+      "notes": "All claims checked on NASA Hubble Messier 1. Other famous nebulae rejected; \"Crab\" alone accepted since no other target is called that."
+    },
+    "clues": [
+      "This glowing cloud lies about 6,500 light-years away in Taurus.",
+      "It is the remnant of a \"guest star\" that Chinese astronomers recorded in 1054, bright enough to see in daylight.",
+      "A rapidly spinning pulsar sits at its heart, and it is number one in Messier's catalog."
+    ],
+    "canonicalAnswer": "Crab Nebula",
+    "acceptedAnswers": [
+      "Crab Nebula",
+      "Crab",
+      "M1",
+      "Messier 1",
+      "the Crab"
+    ],
+    "typoTolerantAliases": [
+      "Crab Nebula"
+    ],
+    "rejectedAnswers": [
+      "Orion Nebula",
+      "Ring Nebula",
+      "Eagle Nebula",
+      "Veil Nebula",
+      "Cassiopeia A"
+    ]
+  },
+  {
+    "id": "cm-0075",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Radio telescope",
+    "explanation": "Radio telescopes collect long-wavelength radio waves from space, usually with large dish reflectors. Radio astronomy began with Karl Jansky's discovery of cosmic radio static in the 1930s.",
+    "fact": "One of the world's largest fully steerable radio dishes, about 100 meters across, stands at the US National Radio Astronomy Observatory in West Virginia.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a familiar instrument; the dish and Jansky clues settle it.",
+      "sources": [
+        {
+          "title": "6.4 Radio Telescopes - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/6-4-radio-telescopes",
+          "accessedOn": "2026-12-21",
+          "section": "6.4 Radio Telescopes",
+          "supportedClaims": [
+            "In the early 1930s Karl Jansky, a Bell Labs engineer, found mysterious static coming from space.",
+            "The largest fully steerable radio reflectors have apertures of 100 meters; one is at NRAO in West Virginia."
+          ]
+        }
+      ],
+      "notes": "Dish size and Jansky history checked in OpenStax 6.4. Interferometer rejected as a technique combining telescopes."
+    },
+    "clues": [
+      "This instrument observes the sky at wavelengths far longer than visible light.",
+      "It usually collects faint signals with a huge dish-shaped reflector.",
+      "Its field began when Karl Jansky traced mysterious static to the sky in the early 1930s."
+    ],
+    "canonicalAnswer": "Radio telescope",
+    "acceptedAnswers": [
+      "Radio telescope",
+      "radio telescopes",
+      "radio dish",
+      "radio antenna"
+    ],
+    "typoTolerantAliases": [
+      "Radio telescope",
+      "radio telescopes"
+    ],
+    "rejectedAnswers": [
+      "optical telescope",
+      "infrared telescope",
+      "interferometer",
+      "spectrograph"
+    ]
+  },
+  {
+    "id": "cm-0076",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "Hawking radiation",
+    "explanation": "Hawking radiation is the theoretical prediction, made in 1974, that black holes emit a faint glow of particles from near the event horizon. Smaller black holes would radiate and evaporate faster.",
+    "fact": "For a black hole as massive as the Sun, Hawking radiation would be extremely feeble, because the emission grows weaker as the mass increases.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a theoretical concept; the 1974 British physicist clue makes the name reachable.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: Hawking radiation",
+          "supportedClaims": [
+            "First proposed in 1974 by Stephen Hawking, combining quantum mechanics and general relativity, black holes emit radiation from near their event horizons.",
+            "The energy released is inversely proportional to mass."
+          ]
+        },
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Hole Types: primordial black holes",
+          "supportedClaims": [
+            "Lower-mass black holes would evaporate more quickly through quantum processes at their event horizons."
+          ]
+        }
+      ],
+      "notes": "Theory, date and inverse-mass relation checked in NASA glossary; evaporation of low-mass black holes in NASA Black Hole Types. Presented as a prediction, not an observed fact. Accretion-disk X-rays rejected."
+    },
+    "clues": [
+      "This predicted effect combines quantum mechanics with general relativity.",
+      "It says black holes are not completely black but slowly give off energy from near their event horizons.",
+      "A British physicist proposed it in 1974; it would make small black holes evaporate fastest."
+    ],
+    "canonicalAnswer": "Hawking radiation",
+    "acceptedAnswers": [
+      "Hawking radiation",
+      "Hawking emission",
+      "black hole evaporation",
+      "Hawking evaporation"
+    ],
+    "typoTolerantAliases": [
+      "Hawking radiation"
+    ],
+    "rejectedAnswers": [
+      "accretion disk",
+      "gravitational waves",
+      "cosmic microwave background",
+      "relativistic jet",
+      "X-rays"
+    ]
+  },
+  {
+    "id": "cm-0077",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "Tidal locking",
+    "explanation": "Tidal forces gradually slow a body's spin until one rotation takes exactly one orbit. Then the same hemisphere always faces its partner, as the Moon does toward Earth.",
+    "fact": "Pluto and its moon Charon are locked to each other, so each always shows the other the same face: a double tidal lock.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a two-step idea, but the Moon example makes the final clue very helpful.",
+      "sources": [
+        {
+          "title": "Moon Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Moon Facts: Orbit and Rotation",
+          "supportedClaims": [
+            "The Moon rotates at the same rate it revolves (synchronous rotation), so the same hemisphere always faces Earth."
+          ]
+        },
+        {
+          "title": "Pluto: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Pluto Facts: Moons",
+          "supportedClaims": [
+            "The same side of Charon always faces Pluto, a state called tidal locking."
+          ]
+        },
+        {
+          "title": "12.4 Pluto and Charon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/12-4-pluto-and-charon",
+          "accessedOn": "2026-12-21",
+          "section": "12.4 Pluto and Charon",
+          "supportedClaims": [
+            "Pluto also keeps the same face toward Charon, a double tidal lock."
+          ]
+        }
+      ],
+      "notes": "Synchronous rotation checked on NASA Moon facts; tidal locking and double lock on NASA Pluto facts and OpenStax 12.4. Tidal heating (internal friction) rejected."
+    },
+    "clues": [
+      "This effect links how fast a body spins to how fast it orbits.",
+      "Its rotation period matches its orbital period, so the same side always faces its partner.",
+      "Earth's Moon is the classic example, which is why we never see its far side from Earth."
+    ],
+    "canonicalAnswer": "Tidal locking",
+    "acceptedAnswers": [
+      "Tidal locking",
+      "tidally locked",
+      "tidal lock",
+      "synchronous rotation",
+      "tidal locked",
+      "captured rotation"
+    ],
+    "typoTolerantAliases": [
+      "Tidal locking",
+      "tidally locked",
+      "synchronous rotation"
+    ],
+    "rejectedAnswers": [
+      "tidal heating",
+      "retrograde rotation",
+      "precession",
+      "tides",
+      "orbital resonance"
+    ]
+  },
+  {
+    "id": "cm-0078",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "cosmology",
+    "answerLabel": "Big Crunch",
+    "explanation": "If gravity eventually overcame expansion, the universe would stop growing and recollapse in a Big Crunch. Observations showing that expansion is accelerating make this ending unlikely.",
+    "fact": "Measurements since 1998 show the expansion is speeding up, driven by dark energy, which points toward endless expansion rather than a crunch.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a cosmological scenario; the mirror-image name hint is generous.",
+      "sources": [
+        {
+          "title": "29.2 A Model of the Universe - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/29-2-a-model-of-the-universe",
+          "accessedOn": "2026-12-21",
+          "section": "29.2 A Model of the Universe",
+          "supportedClaims": [
+            "In one model the expansion slows, stops and reverses, ending in a big crunch.",
+            "Other models expand forever."
+          ]
+        },
+        {
+          "title": "What is Dark Energy? Inside Our Accelerating, Expanding Universe - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dark-energy/",
+          "accessedOn": "2026-12-21",
+          "section": "What is Dark Energy?: A Brief History",
+          "supportedClaims": [
+            "Since 1998 evidence shows the universe is expanding at an accelerating rate."
+          ]
+        }
+      ],
+      "notes": "Scenario described in OpenStax 29.2; accelerating expansion on NASA Dark Energy page. Framed as a considered possibility, now disfavored, not as fact. Plan change: swapped slots with Heat death (cm-0117) because the gathered sources name the Big Crunch but not heat death. Plan change: Swapped plan slot with Heat death (now cm-0117) due to source availability."
+    },
+    "clues": [
+      "This is one possible ending for the universe that cosmologists have considered.",
+      "In it, the cosmic expansion would slow, stop and reverse, so everything falls back together.",
+      "Its name is a mirror image of the cosmic beginning, with a crushing sound instead of an explosive one."
+    ],
+    "canonicalAnswer": "Big Crunch",
+    "acceptedAnswers": [
+      "Big Crunch",
+      "the Big Crunch",
+      "big crunch scenario",
+      "cosmic crunch"
+    ],
+    "typoTolerantAliases": [
+      "Big Crunch"
+    ],
+    "rejectedAnswers": [
+      "Big Bang",
+      "heat death",
+      "Big Rip",
+      "Big Freeze",
+      "black hole"
+    ]
+  },
+  {
+    "id": "cm-0079",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "observation",
+    "answerLabel": "Adaptive optics",
+    "explanation": "Adaptive optics measures how the atmosphere distorts incoming light and reshapes a flexible mirror up to about 500 times a second to compensate, giving ground telescopes much sharper views.",
+    "fact": "Adaptive optics helped astronomers track stars orbiting the very center of the Milky Way, revealing its supermassive black hole.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a technical method, but the flexible-mirror clue describes it plainly.",
+      "sources": [
+        {
+          "title": "6.2 Telescopes Today - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/6-2-telescopes-today",
+          "accessedOn": "2026-12-21",
+          "section": "6.2 Telescopes Today: Adaptive Optics",
+          "supportedClaims": [
+            "Adaptive optics beats atmospheric blurring with a small flexible mirror.",
+            "A sensor measures distortion and, up to 500 times per second, instructs the mirror to change shape."
+          ]
+        },
+        {
+          "title": "25.4 The Center of the Galaxy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/25-4-the-center-of-the-galaxy",
+          "accessedOn": "2026-12-21",
+          "section": "25.4 The Center of the Galaxy",
+          "supportedClaims": [
+            "Infrared telescopes with adaptive optics reveal rapidly orbiting stars at the Galaxy's center."
+          ]
+        }
+      ],
+      "notes": "Technique and 500-times-per-second detail checked in OpenStax 6.2; galactic-center use in OpenStax 25.4. Active optics (slow mirror-shape control) rejected as a different technique."
+    },
+    "clues": [
+      "This technique sharpens images from big telescopes on the ground.",
+      "It fights the blurring caused by Earth's turbulent atmosphere, the same effect that makes stars twinkle.",
+      "A sensor measures the distortion and a small flexible mirror changes shape hundreds of times per second to cancel it."
+    ],
+    "canonicalAnswer": "Adaptive optics",
+    "acceptedAnswers": [
+      "Adaptive optics",
+      "adaptive optic",
+      "AO"
+    ],
+    "typoTolerantAliases": [
+      "Adaptive optics"
+    ],
+    "rejectedAnswers": [
+      "interferometry",
+      "space telescope",
+      "active optics",
+      "spectroscopy"
+    ]
+  },
+  {
+    "id": "cm-0080",
+    "version": 1,
+    "gameId": "cosmic_mystery",
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "Active galaxy",
+    "explanation": "An active galaxy has an extremely bright core, powered by matter falling onto a central supermassive black hole. Seyferts, quasars and blazars are all types of active galaxies.",
+    "fact": "The Milky Way is not currently an active galaxy, although it probably was in the past.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: a category term; naming quasars and blazars as examples makes it reachable.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxy Types: Active Galaxies",
+          "supportedClaims": [
+            "Around 10% of known galaxies are active, with centers more than 100 times brighter than their stars combined.",
+            "The Milky Way is not currently active but likely was."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: active galactic nucleus, active galaxy",
+          "supportedClaims": [
+            "Active galaxies have central regions much brighter than ordinary galaxies, emitting large amounts of X-ray and ultraviolet radiation."
+          ]
+        }
+      ],
+      "notes": "Fraction, brightness and Milky Way note checked on NASA galaxy types; definition in NASA glossary. Starburst galaxy (powered by star formation) rejected; quasar not rejected or accepted to avoid overlap with cm-0067."
+    },
+    "clues": [
+      "Around 10 percent of known galaxies are this kind.",
+      "Its center shines more than 100 times brighter than all its stars combined, emitting strong X-ray and ultraviolet radiation.",
+      "The power comes from a feeding supermassive black hole; quasars and blazars are examples."
+    ],
+    "canonicalAnswer": "Active galaxy",
+    "acceptedAnswers": [
+      "Active galaxy",
+      "active galaxies",
+      "active galactic nucleus",
+      "active galactic nuclei",
+      "AGN"
+    ],
+    "typoTolerantAliases": [
+      "Active galaxy",
+      "active galaxies"
+    ],
+    "rejectedAnswers": [
+      "starburst galaxy",
+      "elliptical galaxy",
+      "spiral galaxy",
+      "pulsar"
+    ]
+  }
+]

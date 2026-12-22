@@ -1,0 +1,117 @@
+/* Starstuff design tokens (PHASE_2 P2.1). Palette anchors: #242E49 #574963 #7C677A #FFE0E6 #B18B9A #6E546C. */
+:root {
+  color-scheme: dark;
+
+  --bg: #191724;
+  --bg-deep: #141320;
+  --bg-edge: #242038;
+  --surface: #242e49;
+  --surface-raised: #302a40;
+  --surface-soft: #574963;
+  --border: #514760;
+  --border-soft: rgba(81, 71, 96, 0.6);
+  --rose-muted: #b18b9a;
+  --lavender-muted: #7c677a;
+  --mauve: #6e546c;
+
+  --primary: #ffe0e6;
+  --primary-ink: #242e49;
+  --text: #f8edf3;
+  --text-muted: #d1c4d6;
+  --text-subtle: #bdb1c4;
+  --focus: #ffe0e6;
+
+  --success-bg: #34554e;
+  --success-text: #d6f2e6;
+  --warning-bg: #614d3d;
+  --warning-text: #ffe4bc;
+  --error-bg: #633d4f;
+  --error-text: #ffdde5;
+  --neutral-bg: #3a354b;
+  --neutral-text: #e5ddea;
+
+  --font: 'DM Sans Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Mobile-first type scale (phone is the primary device). */
+  --fs-page: 24px; /* page headings */
+  --fs-section: 18px; /* section headings */
+  --fs-title: 16px; /* game titles */
+  --fs-question: 17px; /* question text */
+  --fs-body: 15px;
+  --fs-small: 13px; /* secondary text */
+  --fs-micro: 11.5px; /* tags, compact metadata, nav labels */
+  --fs-input: 16px; /* never below 16px: avoids iOS focus zoom */
+
+  /* Per-game identity (overridden by [data-game]). */
+  --g-a: #2a2440;
+  --g-b: #221f33;
+  --g-glow: rgba(177, 139, 154, 0.22);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+
+  --radius-control: 12px;
+  --radius-card: 18px;
+  --radius-panel: 20px;
+  --radius-pill: 999px;
+
+  --shadow-dialog: 0 24px 60px rgba(8, 7, 16, 0.55);
+
+  --content-max: 640px;
+  --pad-x: 16px;
+  --nav-height: 58px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+@media (max-width: 359px) {
+  :root {
+    --pad-x: 14px;
+  }
+}
+
+@media (min-width: 700px) {
+  :root {
+    --pad-x: 24px;
+    --fs-page: 26px;
+  }
+}
+
+/* Game identities: subtle variations inside the shared palette. */
+[data-game='cosmic_mystery'] {
+  --g-a: #33294a;
+  --g-b: #1f1c31;
+  --g-glow: rgba(177, 139, 154, 0.3);
+}
+[data-game='name_that_space'] {
+  --g-a: #26304d;
+  --g-b: #1c1f33;
+  --g-glow: rgba(150, 160, 214, 0.2);
+}
+[data-game='fact_or_fiction'] {
+  --g-a: #3a2a40;
+  --g-b: #211c2e;
+  --g-glow: rgba(255, 224, 230, 0.16);
+}
+[data-game='space_trivia'] {
+  --g-a: #22203a;
+  --g-b: #15141f;
+  --g-glow: rgba(124, 103, 122, 0.34);
+}
+[data-game='starspell'] {
+  --g-a: #31283f;
+  --g-b: #1f1b2d;
+  --g-glow: rgba(177, 139, 154, 0.24);
+}

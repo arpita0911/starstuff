@@ -1,0 +1,1182 @@
+[
+  {
+    "id": "et-0001",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "Different parts of the sunlit half face Earth",
+    "explanation": "The Sun always lights half of the Moon, just as it lights half of Earth. As the Moon orbits Earth, we see different portions of its sunlit half, from none at new moon to all of it at full moon.",
+    "fact": "The Moon does not shine by itself; moonlight is sunlight reflected off the Moon's surface.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a familiar sight with one tempting misconception (Earth's shadow).",
+      "sources": [
+        {
+          "title": "4.5 Phases and Motions of the Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-5-phases-and-motions-of-the-moon",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.5: Phases and Motions of the Moon",
+          "supportedClaims": [
+            "The Moon does not shine under its own power but glows with reflected sunlight; in every position it is half illuminated and half dark, and phases depend on what part of the Moon faces Earth."
+          ]
+        }
+      ],
+      "notes": "Half-lit geometry, what part faces Earth, and reflected sunlight from OpenStax 4.5, which also explicitly corrects the Earth-shadow idea through its eclipse discussion."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why does the Moon show phases, such as crescent, half and full, during the month?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Earth's shadow covers a different part of the Moon each night"
+      },
+      {
+        "id": "b",
+        "text": "The Moon makes its own light, which brightens and fades"
+      },
+      {
+        "id": "c",
+        "text": "Different parts of the sunlit half face Earth"
+      },
+      {
+        "id": "d",
+        "text": "Clouds on the Moon hide different parts of its surface"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Tempting, but Earth's shadow only falls on the Moon during a lunar eclipse, not during ordinary phases.",
+      "b": "The Moon makes no light of its own; it only reflects sunlight.",
+      "c": "Correct: the Sun always lights half the Moon, and as the Moon orbits we see different amounts of that lit half.",
+      "d": "The Moon has no clouds; it has essentially no atmosphere at all."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0002",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "Earth spins on its axis",
+    "explanation": "It is not the sky that turns but the planet we stand on. Earth rotates on an axis through its North and South Poles about once every 24 hours, so the Sun, Moon and stars appear to rise and set with clockwork regularity.",
+    "fact": "Watching the sky turn night after night led ancient observers to imagine the stars fixed to a giant rotating sphere.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a basic everyday observation with a tempting geocentric distractor.",
+      "sources": [
+        {
+          "title": "2.1 The Sky Above - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 2.1: The Sky Above",
+          "supportedClaims": [
+            "Stars rise in the east and set in the west; it is not the celestial sphere that turns but the planet, and because Earth turns on its axis every 24 hours we see the Sun, Moon and stars rise and set."
+          ]
+        }
+      ],
+      "notes": "All claims from OpenStax 2.1 (The Sky Above)."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why do the Sun and stars appear to rise in the east and set in the west each day?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Earth spins on its axis"
+      },
+      {
+        "id": "b",
+        "text": "The Sun and stars orbit around Earth"
+      },
+      {
+        "id": "c",
+        "text": "Earth travels around the Sun once a year"
+      },
+      {
+        "id": "d",
+        "text": "The sky is a dome that turns around Earth"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: Earth turns on its axis about once every 24 hours, carrying us past the Sun and stars.",
+      "b": "This was the ancient geocentric idea; the motion we see comes from Earth's own spin.",
+      "c": "Earth's yearly orbit is far too slow to explain a daily rising and setting.",
+      "d": "People once imagined a turning sky dome, but it is our planet that turns."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0003",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Iron minerals in its dirt have rusted",
+    "explanation": "Mars is nicknamed the Red Planet because iron minerals in its dusty soil have oxidized, which is the same chemistry that turns old iron on Earth rusty red.",
+    "fact": "Ancient Egyptians called Mars \"Her Desher,\" which means \"the red one.\"",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a familiar planet, asked as a \"why\" question rather than simple color recall.",
+      "sources": [
+        {
+          "title": "Mars: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mars: Facts, Namesake",
+          "supportedClaims": [
+            "Mars is called the Red Planet because iron minerals in the Martian dirt oxidize, or rust; the Egyptians called it Her Desher, \"the red one.\""
+          ]
+        }
+      ],
+      "notes": "Cause of the color and the Egyptian name from NASA Mars facts (Namesake). Mars being cold is general knowledge consistent with the same page."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why does the surface of Mars look red?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is very hot, so the ground glows red"
+      },
+      {
+        "id": "b",
+        "text": "Its thin atmosphere scatters only red light"
+      },
+      {
+        "id": "c",
+        "text": "It is covered by red algae and lichens"
+      },
+      {
+        "id": "d",
+        "text": "Iron minerals in its dirt have rusted"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Mars is actually cold, far colder than Earth; its color is not from heat.",
+      "b": "Tempting, since atmospheres do affect sky color, but the red comes from the ground itself.",
+      "c": "No living things are known to exist on Mars today.",
+      "d": "Correct: iron minerals in the Martian soil oxidize, or rust, giving the surface its red color."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0004",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "solar",
+    "answerLabel": "Nuclear fusion in its core",
+    "explanation": "The Sun's core reaches about 15 million degrees Celsius, hot enough for nuclear fusion. Fusion releases enormous energy, and the resulting outward pressure also keeps the Sun from collapsing under its own weight.",
+    "fact": "The Sun's core is about 8 times denser than gold, and its energy takes a very long time to work its way out to the surface.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a basic and widely taught concept with a tempting \"it is on fire\" distractor.",
+      "sources": [
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Our Sun: Facts, Structure",
+          "supportedClaims": [
+            "The Sun's core is about 15 million degrees Celsius, hot enough to sustain nuclear fusion, whose outward pressure keeps the star from collapsing; the core is about 8 times denser than gold, and its energy is carried outward slowly by radiation."
+          ]
+        }
+      ],
+      "notes": "Core temperature, fusion and outward pressure from NASA Sun facts. Core density (about 150 g/cm³, about 8 times gold) and slow outward radiation are from the same page; the fact was changed to avoid overlapping fof-0002 (age/only star)."
+    },
+    "gameId": "space_trivia",
+    "prompt": "What produces the energy that makes the Sun shine?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Burning coal-like fuel on its surface"
+      },
+      {
+        "id": "b",
+        "text": "Nuclear fusion in its core"
+      },
+      {
+        "id": "c",
+        "text": "Lightning storms in its atmosphere"
+      },
+      {
+        "id": "d",
+        "text": "Heat left over from crashing comets"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Tempting, since the Sun looks like fire, but there is no ordinary burning; chemical fuel would have run out long ago.",
+      "b": "Correct: the core is hot and dense enough for hydrogen to fuse into helium, releasing energy.",
+      "c": "The Sun has storms and flares, but they are not its main energy source.",
+      "d": "Impacts provide only tiny amounts of energy compared with the Sun's steady output."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0005",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "City lights brighten the sky and hide faint stars",
+    "explanation": "Near cities, the air scatters glare from lights and brightens the night sky. That glow, called light pollution, hides faint stars and limits how far a telescope can see, so observatories are best placed far from large cities.",
+    "fact": "Astronomers recommend placing observatories at least 100 miles (about 160 kilometers) from the nearest large city.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: an everyday experience (fewer stars in town) linked to observatory siting.",
+      "sources": [
+        {
+          "title": "6.2 Telescopes Today - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/6-2-telescopes-today",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 6.2: Telescopes Today, Observatory sites",
+          "supportedClaims": [
+            "Near cities, air scatters the glare from lights and hides the faintest stars (light pollution); observatories are best located at least 100 miles from the nearest large city."
+          ]
+        }
+      ],
+      "notes": "All claims from OpenStax 6.2 (site selection). The kilometer conversion is simple arithmetic."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why are large observatories usually built far from big cities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "City lights brighten the sky and hide faint stars"
+      },
+      {
+        "id": "b",
+        "text": "Cities block the view of the Sun during the day"
+      },
+      {
+        "id": "c",
+        "text": "Telescopes work only in very cold places"
+      },
+      {
+        "id": "d",
+        "text": "Stars are closer to Earth in remote areas"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: air scatters city glare, washing out the faintest stars; astronomers call this light pollution.",
+      "b": "Most observatories study the night sky; daytime views of the Sun are not the reason.",
+      "c": "Cold, dry sites can help, but telescopes do not need cold to work at all.",
+      "d": "Moving a few hundred kilometers on Earth makes no meaningful difference to distances to stars."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0006",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "gravity",
+    "answerLabel": "The Moon has no air to slow the feather",
+    "explanation": "Galileo reasoned that, without air, all objects fall with the same acceleration. On Earth, air makes a feather flutter, but the airless Moon allows a fair test, and the hammer and feather landed at the same time.",
+    "fact": "Apollo 15 astronaut David Scott performed the hammer-and-feather drop on the Moon in 1971.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: a vivid, famous demonstration with familiar everyday intuition as the distractor.",
+      "sources": [
+        {
+          "title": "2.4 The Birth of Modern Astronomy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/2-4-the-birth-of-modern-astronomy",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 2.4: The Birth of Modern Astronomy, Galileo",
+          "supportedClaims": [
+            "If Galileo is right, a feather and a hammer dropped together should land at the same moment; on Earth air resistance makes the feather flutter; in 1971 Apollo 15 astronaut David Scott tried it on the Moon."
+          ]
+        }
+      ],
+      "notes": "Galileo's prediction, air resistance on Earth, and the 1971 Apollo 15 test from OpenStax 2.4."
+    },
+    "gameId": "space_trivia",
+    "prompt": "On the Moon, an astronaut dropped a hammer and a feather at the same moment. Why did they hit the ground together?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Moon's gravity pulls harder on light objects"
+      },
+      {
+        "id": "b",
+        "text": "The Moon has no air to slow the feather"
+      },
+      {
+        "id": "c",
+        "text": "The Moon has no gravity, so both drifted down"
+      },
+      {
+        "id": "d",
+        "text": "The hammer was hollow and as light as the feather"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Gravity gives all objects the same acceleration; it does not favor light ones.",
+      "b": "Correct: without air resistance, gravity speeds up every object equally, so both landed together.",
+      "c": "The Moon does have gravity, which is why both objects fell at all.",
+      "d": "The point of the test is that weight does not matter when there is no air."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0007",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "exploration",
+    "answerLabel": "24 minutes",
+    "explanation": "Radio waves travel at the speed of light, so a distance of 12 light-minutes takes 12 minutes to cross. The command needs 12 minutes to reach the spacecraft and the reply needs 12 minutes to return: 2 × 12 = 24 minutes.",
+    "fact": "In December 2014, a signal from New Horizons took four hours and 25 minutes to reach Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: one simple operation (doubling) with all inputs supplied; the trap is forgetting the return trip.",
+      "sources": [
+        {
+          "title": "6.4 Radio Telescopes - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/6-4-radio-telescopes",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 6.4: Radio Telescopes, Radar astronomy",
+          "supportedClaims": [
+            "Radio waves travel at the speed of light, and the time for the round trip of a radio signal to an object and back can be measured precisely."
+          ]
+        },
+        {
+          "title": "1.5 Consequences of Light Travel Time - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/1-5-consequences-of-light-travel-time",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 1.5: Consequences of Light Travel Time",
+          "supportedClaims": [
+            "All light travels at the speed of light, which sets a limit on how fast information can reach us."
+          ]
+        },
+        {
+          "title": "New Horizons",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/new-horizons/",
+          "accessedOn": "2026-12-21",
+          "section": "New Horizons: mission overview",
+          "supportedClaims": [
+            "In December 2014 a signal took four hours and 25 minutes to reach Earth from New Horizons."
+          ]
+        }
+      ],
+      "notes": "Arithmetic: one-way 12 min (given); round trip = 2 × 12 = 24 min (checked programmatically). Distractors: 6 (halved), 12 (one way), under 1 s (radio assumed instant). Radio travels at the speed of light and round-trip timing are from OpenStax 6.4 (radar) and 1.5. Fact from NASA New Horizons."
+    },
+    "gameId": "space_trivia",
+    "prompt": "A spacecraft near Mars is 12 light-minutes from Earth. Controllers send a radio command and wait for the reply. Ignoring processing time, how long until the reply arrives?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Under one second"
+      },
+      {
+        "id": "b",
+        "text": "6 minutes"
+      },
+      {
+        "id": "c",
+        "text": "12 minutes"
+      },
+      {
+        "id": "d",
+        "text": "24 minutes"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Radio signals are fast but not instant; they travel at the speed of light, which takes minutes to cross this distance.",
+      "b": "This halves the one-way time instead of doubling it.",
+      "c": "This is only the one-way trip; the reply needs another 12 minutes to come back.",
+      "d": "Correct: 12 minutes out plus 12 minutes back is 2 × 12 = 24 minutes."
+    },
+    "calculation": true
+  },
+  {
+    "id": "et-0008",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "gravity",
+    "answerLabel": "Water piles up on the sides facing and opposite the Moon",
+    "explanation": "The Moon pulls the near side of Earth more strongly than Earth's center, and the center more strongly than the far side. These differences make ocean water flow into two bulges, one facing the Moon and one opposite, and Earth rotates through both each day.",
+    "fact": "Early observers linked tides to the Moon because high tide is delayed each day by the same amount as moonrise.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: everyday phenomenon whose second bulge is counterintuitive, with two tempting distractors.",
+      "sources": [
+        {
+          "title": "4.6 Ocean Tides and the Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-6-ocean-tides-and-the-moon",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.6: Ocean Tides and the Moon",
+          "supportedClaims": [
+            "Tides rise and fall twice daily; the side of Earth nearest the Moon is pulled more than the center, which is pulled more than the far side, and water flows to form bulges facing and opposite the Moon; the daily delay in high tide matches the delay in moonrise."
+          ]
+        }
+      ],
+      "notes": "Differential pull, two bulges and the moonrise-delay link from OpenStax 4.6. The CM Moon fact (drift of 2.5 cm a year) is not reused."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Most coastlines get two high tides a day. Why two rather than one?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Sun causes one high tide and the Moon the other"
+      },
+      {
+        "id": "b",
+        "text": "Ocean water sloshes back once after each high tide"
+      },
+      {
+        "id": "c",
+        "text": "Water piles up on the sides facing and opposite the Moon"
+      },
+      {
+        "id": "d",
+        "text": "Earth's spin flings water outward twice each day"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Tempting, because the Sun does affect tides, but the two daily tides come mainly from the Moon's two bulges.",
+      "b": "Tides are driven by gravity, not by water bouncing back on its own.",
+      "c": "Correct: differences in the Moon's pull make water flow toward two bulges, one under the Moon and one opposite it; Earth turns through both each day.",
+      "d": "Earth's spin carries us through the bulges, but spin alone does not create two daily tides."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0009",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "They use up their fuel much faster",
+    "explanation": "The weight of a massive star's layers makes its core hotter, and the fusion rate climbs steeply with temperature. Like a big spender burning through a fortune, a massive star uses up its fuel far faster than a low-mass star.",
+    "fact": "Astronomers sometimes call a star's long, stable main-sequence phase its \"prolonged adolescence\" or adulthood.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: counterintuitive (more fuel, shorter life) and needs reasoning about fusion rate.",
+      "sources": [
+        {
+          "title": "22.1 Evolution from the Main Sequence to Red Giants - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/22-1-evolution-from-the-main-sequence-to-red-giants",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 22.1: Evolution from the Main Sequence to Red Giants",
+          "supportedClaims": [
+            "More massive stars use up their fuel much more quickly because the fusion rate depends strongly on core temperature, which is set by the star's mass; the main-sequence phase is sometimes called a star's prolonged adolescence."
+          ]
+        }
+      ],
+      "notes": "Fuel use, core temperature link and the life-stage analogy from OpenStax 22.1."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Massive stars have much more fuel than the Sun. Why do they have much shorter lives?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They use up their fuel much faster"
+      },
+      {
+        "id": "b",
+        "text": "Their outer layers blow away early"
+      },
+      {
+        "id": "c",
+        "text": "They are torn apart by nearby stars"
+      },
+      {
+        "id": "d",
+        "text": "They are made of fuel that cannot fuse"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: a massive star's core is hotter, and fusion runs much faster at higher temperatures, so it spends its fuel quickly.",
+      "b": "Massive stars do lose some mass, but this is not the main reason their lives are short.",
+      "c": "Most stars live and die without being disrupted by neighbors.",
+      "d": "Massive stars fuse hydrogen just like the Sun; they simply do it much faster."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0010",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "The Moon's orbit is tilted compared with Earth's",
+    "explanation": "The Moon's orbit is tilted about 5 degrees to the plane of Earth's orbit, like two hula hoops sharing a center but tipped slightly. Most months the new moon passes above or below the Sun; only when the paths cross at the right time do we get an eclipse.",
+    "fact": "A total solar eclipse never lasts more than about 7 minutes at any one place.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: practical sky geometry with a tempting \"size\" distractor.",
+      "sources": [
+        {
+          "title": "4.7 Eclipses of the Sun and Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-7-eclipses-of-the-sun-and-moon",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.7: Eclipses of the Sun and Moon",
+          "supportedClaims": [
+            "The Moon blocks the Sun during the new moon phase; the Moon's orbit is tilted about 5 degrees to Earth's orbit, so most months it passes above or below and avoids an eclipse; totality can never exceed about 7 minutes."
+          ]
+        }
+      ],
+      "notes": "Tilt, hula-hoop analogy, new-moon timing and the 7-minute maximum from OpenStax 4.7."
+    },
+    "gameId": "space_trivia",
+    "prompt": "A solar eclipse can happen only at new moon. Why is there not a solar eclipse at every new moon?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Moon is too small to cover the Sun most months"
+      },
+      {
+        "id": "b",
+        "text": "The Moon's orbit is tilted compared with Earth's"
+      },
+      {
+        "id": "c",
+        "text": "Clouds hide most eclipses from view"
+      },
+      {
+        "id": "d",
+        "text": "The Sun moves out of the way each month"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Tempting, since the Moon is much smaller than the Sun, but its distance makes it look about the same size when they line up.",
+      "b": "Correct: the Moon's orbit is tilted about 5 degrees, so at most new moons it passes just above or below the Sun.",
+      "c": "Weather can spoil a view, but eclipses still happen above the clouds.",
+      "d": "The Sun's apparent path changes slowly over the year and is not the reason."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0011",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Earth's atmosphere blocks X-rays",
+    "explanation": "Earth's atmosphere blocks most radiation with wavelengths shorter than visible light. Ultraviolet, X-ray and gamma-ray observations therefore have to be made from above the atmosphere, using telescopes in space.",
+    "fact": "Water vapor in the air absorbs some infrared and microwave light, so those wavelengths are best observed from high, dry sites.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: links an observing choice to how the atmosphere filters light, with a tempting distractor.",
+      "sources": [
+        {
+          "title": "6.5 Observations outside Earth’s Atmosphere - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/6-5-observations-outside-earths-atmosphere",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 6.5: Observations outside Earth’s Atmosphere",
+          "supportedClaims": [
+            "Earth's atmosphere blocks most radiation at wavelengths shorter than visible light, so direct ultraviolet, X-ray and gamma-ray observations can only be made from space."
+          ]
+        },
+        {
+          "title": "5.2 The Electromagnetic Spectrum - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 5.2: The Electromagnetic Spectrum",
+          "supportedClaims": [
+            "Infrared and microwaves are absorbed by water and are best observed from high altitudes."
+          ]
+        }
+      ],
+      "notes": "Blocking of short wavelengths from OpenStax 6.5; water absorbing infrared and microwaves from OpenStax 5.2."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why do astronomers have to put X-ray telescopes in space?",
+    "options": [
+      {
+        "id": "a",
+        "text": "X-rays would harm people living near observatories"
+      },
+      {
+        "id": "b",
+        "text": "X-rays come only from objects near Earth's orbit"
+      },
+      {
+        "id": "c",
+        "text": "Space has no light pollution to hide X-rays"
+      },
+      {
+        "id": "d",
+        "text": "Earth's atmosphere blocks X-rays"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Astronomical X-rays are far too faint to harm anyone; safety is not the reason.",
+      "b": "X-rays reach us from distant stars, black holes and galaxies, not just nearby objects.",
+      "c": "Tempting, since light pollution matters for visible light, but the real problem for X-rays is absorption by the air.",
+      "d": "Correct: the atmosphere absorbs most radiation shorter than visible light, so X-rays never reach the ground."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0012",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "It has no atmosphere to hold in heat",
+    "explanation": "Mercury is so close to the Sun that its days reach about 430°C. Without an atmosphere to trap that heat, its surface cools to about -180°C at night, one of the biggest temperature swings in the solar system.",
+    "fact": "Despite being closest to the Sun, Mercury is not the hottest planet; that title belongs to Venus.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: needs reasoning about what an atmosphere does, not memorized numbers.",
+      "sources": [
+        {
+          "title": "Mercury: Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mercury/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mercury: Facts, Surface",
+          "supportedClaims": [
+            "Mercury's day temperatures can reach 430°C; without an atmosphere to retain heat, nights dip to about -180°C; despite its proximity it is not the hottest planet."
+          ]
+        }
+      ],
+      "notes": "Temperatures, missing atmosphere and \"not the hottest\" all from NASA Mercury facts. The Venus mention is incidental and does not repeat the CM Venus fact (243-day day)."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Mercury's daytime side is scorching, yet its night side can drop to about -180°C. What best explains such a huge swing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its orbit swings far from the Sun every night"
+      },
+      {
+        "id": "b",
+        "text": "Its iron core cools quickly after dark"
+      },
+      {
+        "id": "c",
+        "text": "It has no atmosphere to hold in heat"
+      },
+      {
+        "id": "d",
+        "text": "Its thick clouds block sunlight at night"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Night happens because Mercury rotates, not because it moves away from the Sun.",
+      "b": "The core lies deep inside and does not control the surface's nightly temperature.",
+      "c": "Correct: with no real atmosphere to trap and spread heat, the surface loses its warmth after sunset.",
+      "d": "Mercury has no thick clouds; it lacks a substantial atmosphere altogether."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0013",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Near the Sun it was too warm for ice to form",
+    "explanation": "In the disk of gas and dust around the young Sun, the inner region was hot. Water could not condense as ice there, so the inner planets were built from rock and metal, while icy worlds formed farther out where it was cold.",
+    "fact": "Astronomers test this picture by looking at young stars elsewhere that are still surrounded by planet-forming disks.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a \"why\" about solar system layout that needs temperature reasoning.",
+      "sources": [
+        {
+          "title": "7.4 Origin of the Solar System - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/7-4-origin-of-the-solar-system",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 7.4: Origin of the Solar System",
+          "supportedClaims": [
+            "The inner disk was heated to high temperatures and was too warm for water to condense as ice, so the inner planets were rocky and icy worlds formed farther from the Sun; astronomers also look outward to other forming systems."
+          ]
+        }
+      ],
+      "notes": "Hot inner disk, no water ice, rocky inner planets and the look-outward approach from OpenStax 7.4."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why did the planets close to the Sun form as small rocky worlds, while icy material ended up farther out?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Near the Sun it was too warm for ice to form"
+      },
+      {
+        "id": "b",
+        "text": "The Sun's gravity pulled all the ice inward"
+      },
+      {
+        "id": "c",
+        "text": "The inner planets formed after the outer ones"
+      },
+      {
+        "id": "d",
+        "text": "Ice was carried inward by passing comets"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: the inner part of the young disk was too warm for water to condense as ice, so only rock and metal could build planets there.",
+      "b": "Gravity does not sort ice from rock; temperature decided where ice could exist.",
+      "c": "The order of formation is not what separated rocky from icy worlds.",
+      "d": "Comets can bring some water, but they did not shape where rocky and icy worlds formed."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0014",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "astrobiology",
+    "answerLabel": "Liquid water could exist on a planet's surface",
+    "explanation": "The habitable zone is the range of orbital distances from a star where temperatures would allow liquid water on the surface of a planet with enough atmosphere. It is a promising place to look for life, not proof that life exists.",
+    "fact": "The habitable zone sits at different distances for different stars, depending on how big and hot the star is.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: tests understanding of a widely misread term.",
+      "sources": [
+        {
+          "title": "Glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/exoplanets/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Exoplanets glossary: Habitable zone",
+          "supportedClaims": [
+            "The habitable zone is the range of orbital distance from a star at which temperatures would allow liquid water on the surface of a planet with sufficient atmosphere; this range changes with the size and temperature of the star."
+          ]
+        }
+      ],
+      "notes": "Definition and dependence on star size and temperature from NASA exoplanet glossary."
+    },
+    "gameId": "space_trivia",
+    "prompt": "When astronomers say an exoplanet orbits in its star's \"habitable zone,\" what does that tell us?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Life has already been found on that planet"
+      },
+      {
+        "id": "b",
+        "text": "Liquid water could exist on a planet's surface"
+      },
+      {
+        "id": "c",
+        "text": "The planet is the same size as Earth"
+      },
+      {
+        "id": "d",
+        "text": "The planet's air is safe for humans to breathe"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "The habitable zone is only about suitable distance; no life has been found beyond Earth.",
+      "b": "Correct: it is the range of distances where temperatures would let liquid water exist on a surface, given enough atmosphere.",
+      "c": "The zone describes orbital distance, not the size of the planet.",
+      "d": "Tempting, since \"habitable\" sounds like \"livable for us,\" but the term says nothing about breathable air."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0015",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "The highlands, because they have more craters",
+    "explanation": "With little erosion or geologic activity, the Moon keeps nearly every crater it gets. A surface with more craters has been exposed longer, so the heavily cratered highlands are older than the smoother maria, which formed later from volcanic eruptions.",
+    "fact": "Highland rocks turned out to be only a little older than the maria, so impacts must have been far more frequent in the Moon's early history.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: reasoning from an observation (crater count) to age, with plausible misconceptions.",
+      "sources": [
+        {
+          "title": "9.3 Impact Craters - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/9-3-impact-craters",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 9.3: Impact Craters, Using Crater Counts",
+          "supportedClaims": [
+            "On a world with little erosion, the number of impact craters estimates the age of a surface; highlands have 10 times more craters than maria but are only a little older, showing impacts were much more frequent early on."
+          ]
+        }
+      ],
+      "notes": "Crater counting, maria formed by eruptions, 10 times more highland craters and the early higher impact rate from OpenStax 9.3."
+    },
+    "gameId": "space_trivia",
+    "prompt": "The Moon's bright highlands have far more craters than its dark, smooth maria. Which region's surface is older?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The maria, because dark rock is always older"
+      },
+      {
+        "id": "b",
+        "text": "Neither, because both formed at the same time"
+      },
+      {
+        "id": "c",
+        "text": "The maria, because smooth areas have worn down"
+      },
+      {
+        "id": "d",
+        "text": "The highlands, because they have more craters"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Color does not set age; the maria are younger lava flows that covered older craters.",
+      "b": "Radioactive dating shows the two surfaces formed at different times.",
+      "c": "Tempting, but the Moon has almost no erosion; the maria are smooth because lava filled them later.",
+      "d": "Correct: on a world with little erosion, a surface keeps collecting craters, so the more heavily cratered highlands are older."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0016",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "exploration",
+    "answerLabel": "It showed not everything revolves around Earth",
+    "explanation": "In the Earth-centered view, everything in the sky circled Earth. Moons orbiting Jupiter showed there could be other centers of motion, and that a moving planet could keep its moons, which undercut a key argument against a moving Earth.",
+    "fact": "Galileo's four moons of Jupiter take from just under 2 days to about 17 days to circle the planet.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: requires inference about why an observation mattered, with several reasonable-sounding options.",
+      "sources": [
+        {
+          "title": "2.4 The Birth of Modern Astronomy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/2-4-the-birth-of-modern-astronomy",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 2.4: The Birth of Modern Astronomy, Galileo",
+          "supportedClaims": [
+            "Galileo found four moons revolving about Jupiter in about 2 to 17 days, which showed that not everything has to revolve around Earth and that centers of motion can themselves be in motion."
+          ]
+        },
+        {
+          "title": "2.1 The Sky Above - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 2.1: The Sky Above",
+          "supportedClaims": [
+            "Early observers imagined the sky as a great turning sphere centered on Earth."
+          ]
+        }
+      ],
+      "notes": "Discovery, orbit periods and its significance (not everything revolves around Earth; moving centers of motion) from OpenStax 2.4. Distinct from nts-0013 (Io discovered in 1610), which gives a date rather than significance."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Galileo saw four moons circling Jupiter. Why was this discovery such strong evidence against the old Earth-centered view?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It proved that Jupiter is larger than Earth"
+      },
+      {
+        "id": "b",
+        "text": "It showed that the Sun circles Jupiter"
+      },
+      {
+        "id": "c",
+        "text": "It showed not everything revolves around Earth"
+      },
+      {
+        "id": "d",
+        "text": "It proved that the Moon is a captured planet"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Tempting, since Jupiter is larger, but the moons alone did not measure Jupiter's size.",
+      "b": "The discovery said nothing about the Sun orbiting Jupiter.",
+      "c": "Correct: objects clearly circling Jupiter broke the idea that Earth is the center of all motion.",
+      "d": "The discovery was about Jupiter's moons and did not address the origin of our Moon."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0017",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "The planet's gravity tugs the star around a shared center",
+    "explanation": "Gravity is a mutual pull. A star and its planet both orbit their shared center of mass, so the star traces a small loop as the planet goes around. The more massive the star compared with the planet, the smaller its wobble.",
+    "fact": "Most exoplanets are found not by seeing them directly but by measuring their effects on their host stars.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: requires understanding that gravity pulls on both bodies, with three plausible competitors.",
+      "sources": [
+        {
+          "title": "21.4 Planets beyond the Solar System: Search and Discovery - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/21-4-planets-beyond-the-solar-system-search-and-discovery",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 21.4: Planets beyond the Solar System, Searching for Orbital Motion",
+          "supportedClaims": [
+            "Most exoplanet detections use the planet's effect on its star; a planet's gravitational tug causes a small wobble because the star and planet revolve about their common center of mass, as gravity is a mutual attraction."
+          ]
+        },
+        {
+          "title": "Glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/exoplanets/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Exoplanets glossary",
+          "supportedClaims": [
+            "An exoplanet is a planet orbiting a star other than the Sun."
+          ]
+        }
+      ],
+      "notes": "Wobble, common center of mass, mutual attraction and indirect detection from OpenStax 21.4. Transit (cm-0068) is mentioned only as a distractor."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Astronomers often detect a hidden exoplanet by seeing its star wobble back and forth. What makes the star wobble?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The planet's gravity tugs the star around a shared center"
+      },
+      {
+        "id": "b",
+        "text": "The planet blocks the star's light, making it look shaky"
+      },
+      {
+        "id": "c",
+        "text": "The star's own spin makes it rock from side to side"
+      },
+      {
+        "id": "d",
+        "text": "Earth's atmosphere makes the star seem to shift"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: gravity pulls both ways, so star and planet orbit a common center of mass and the star moves in a small loop.",
+      "b": "Blocking light is a different method (transits) and causes dimming, not a back-and-forth motion.",
+      "c": "A star's rotation does not move the whole star back and forth across space.",
+      "d": "Tempting, since air does shift star images, but the wobble is real motion that repeats with the planet's orbit."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0018",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "There is unseen mass far beyond the visible Galaxy",
+    "explanation": "Objects far from a central mass should orbit more slowly, as outer planets do around the Sun. Distant clusters around the Milky Way do not slow down, which means extra mass lies beyond the visible Galaxy: a dark matter halo about twenty times the luminous matter.",
+    "fact": "The Milky Way's dark matter halo extends at least 200,000 light-years from the center and is almost spherical.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: plain-language inference from orbit speeds to unseen mass, with three tempting distractors.",
+      "sources": [
+        {
+          "title": "25.3 The Mass of the Galaxy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/25-3-the-mass-of-the-galaxy",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 25.3: The Mass of the Galaxy",
+          "supportedClaims": [
+            "Distant objects should orbit more slowly if most mass were in the luminous region, but they are not slower than the Sun; the dark matter is about twenty times the luminous matter, extends at least 200,000 light-years, and forms an almost spherical halo."
+          ]
+        },
+        {
+          "title": "Dark Matter - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dark-matter/",
+          "accessedOn": "2026-12-21",
+          "section": "Dark Matter",
+          "supportedClaims": [
+            "Scientists model the universe with dark matter that is cold and slow versus hot or fast."
+          ]
+        }
+      ],
+      "notes": "Kepler expectation, distant objects not slower, halo mass and extent from OpenStax 25.3. CM dark matter (cm-0015) uses Zwicky's cluster evidence and a different fact."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Objects far outside the bright disk of the Milky Way orbit the center no more slowly than the Sun does. What does this suggest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gravity grows stronger the farther you go"
+      },
+      {
+        "id": "b",
+        "text": "There is unseen mass far beyond the visible Galaxy"
+      },
+      {
+        "id": "c",
+        "text": "The outer objects are being pushed by stellar winds"
+      },
+      {
+        "id": "d",
+        "text": "Our measurements of their speeds must be wrong"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Gravity weakens with distance; that is exactly why faster outer orbits are surprising.",
+      "b": "Correct: if most mass were in the bright region, distant objects would move slower; their speed implies a large halo of invisible mass, called dark matter.",
+      "c": "Stellar winds are far too weak to drive objects around a galaxy.",
+      "d": "Tempting, but many independent measurements agree, so astronomers accept the result."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0019",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "cosmology",
+    "answerLabel": "Light kept bouncing off hot charged particles",
+    "explanation": "The early universe was hot and full of charged particles that scattered light, like light in a cloud. Once electrons and protons settled into neutral atoms, there was far less scattering and light could travel freely. We still detect that light as the cosmic microwave background.",
+    "fact": "The cosmic microwave background was first noticed in the 1960s as puzzling static in a microwave antenna at Bell Laboratories.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: plain-language reasoning about why the early universe was opaque, with three plausible distractors.",
+      "sources": [
+        {
+          "title": "29.4 The Cosmic Microwave Background - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 29.4: The Cosmic Microwave Background",
+          "supportedClaims": [
+            "Early photons scattered off hot, charged particles and could not travel far; after electrons and protons formed neutral atoms, photons traveled freely; Penzias and Wilson at Bell Laboratories found unexplained background noise in their microwave antenna."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Universe glossary: baryon acoustic oscillations",
+          "supportedClaims": [
+            "The cosmic microwave background formed when the universe cooled enough for light to travel freely."
+          ]
+        }
+      ],
+      "notes": "Scattering, neutral atoms and the cloud analogy from OpenStax 29.4; NASA glossary links light traveling freely to CMB formation. CM Big Bang and Inflation records use different facts."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why could light not travel far through the universe in its first few hundred thousand years?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No stars had formed, so no light existed yet"
+      },
+      {
+        "id": "b",
+        "text": "Gravity was so strong it trapped all light"
+      },
+      {
+        "id": "c",
+        "text": "The universe was too small for light to move"
+      },
+      {
+        "id": "d",
+        "text": "Light kept bouncing off hot charged particles"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Tempting, but the young universe was full of light even before stars; the problem was that it could not travel far.",
+      "b": "This mixes up the early universe with a black hole; the universe as a whole was not trapping light.",
+      "c": "Light can move in any size of space; the obstacle was the particles filling it.",
+      "d": "Correct: light scattered off free electrons and protons until they formed neutral atoms; then it could travel freely, and that light is the cosmic microwave background."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0020",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "By tracking stars that orbit an unseen massive object",
+    "explanation": "Black holes are detected by their effects on their surroundings. Stars near the Milky Way's center orbit an invisible object called Sagittarius A*, and their orbits show it has about 4 million times the Sun's mass, which only a black hole can explain.",
+    "fact": "Tracking stars near the Milky Way's center to prove it holds a supermassive black hole won the 2020 Nobel Prize.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: inference about indirect evidence, with three plausible-sounding distractors.",
+      "sources": [
+        {
+          "title": "Black Holes - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Holes",
+          "supportedClaims": [
+            "Black holes are studied by how they affect their surroundings; astronomers tracked stars orbiting near the Milky Way's center to prove it houses a supermassive black hole, which won the 2020 Nobel Prize."
+          ]
+        },
+        {
+          "title": "24.5 Black Holes - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-5-black-holes",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 24.5: Black Holes",
+          "supportedClaims": [
+            "Stars near the center of the Galaxy orbit an unseen object called Sgr A* with a mass of about 4 million solar masses."
+          ]
+        }
+      ],
+      "notes": "Detection via surroundings, star orbits and the 2020 Nobel Prize from NASA Black Holes; Sgr A* and the 4 million solar masses from OpenStax 24.5."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Light cannot escape a black hole. How did astronomers show that a supermassive black hole sits at the center of the Milky Way?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By photographing the black hole's surface"
+      },
+      {
+        "id": "b",
+        "text": "By measuring its bright light at the galaxy's center"
+      },
+      {
+        "id": "c",
+        "text": "By tracking stars that orbit an unseen massive object"
+      },
+      {
+        "id": "d",
+        "text": "By sending a space probe to the galaxy's center"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "A black hole has no surface to photograph; its edge is the point where light can no longer escape.",
+      "b": "Tempting, since gas near black holes can glow, but the key evidence came from the motions of stars.",
+      "c": "Correct: stars near the center whip around something unseen, and their orbits reveal a mass of about 4 million Suns packed into a tiny space.",
+      "d": "The galactic center is thousands of light-years away, far beyond the reach of any probe."
+    },
+    "calculation": false
+  }
+]

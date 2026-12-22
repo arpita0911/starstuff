@@ -1,0 +1,24 @@
+{
+  "name": "SCOWL (Spell Checking Oriented Word Lists)",
+  "release": "2020.12.07",
+  "url": "https://wordlist.aspell.net/",
+  "upstreamRepository": "https://github.com/en-wl/wordlist (tag rel-2020.12.07, commit 5ef55f9)",
+  "archiveUrl": "https://downloads.sourceforge.net/project/wordlist/SCOWL/2020.12.07/scowl-2020.12.07.tar.gz",
+  "archiveFile": "content/incoming-wordlist/dl/scowl-2020.12.07.tar.gz",
+  "archiveSha256": "5587667caa20c4891390c2d42dbb4d5c4c3f41bee77af1457ece3ba23fb859cc",
+  "archiveMd5": "dda7a18d86bc1d65856abf4656389429",
+  "archiveMd5MatchesUpstream": "Matches the md5 SourceForge publishes for /SCOWL/2020.12.07/scowl-2020.12.07.tar.gz (project RSS feed, checked 2026-12-21).",
+  "license": "SCOWL collective-work permission notice (Kevin Atkinson) plus the component notices; full text in content/licenses/wordlist-license.txt (copied verbatim from the archive file Copyright). Permits use, modification and redistribution with the notice retained.",
+  "selection": "Spelling categories english, american, british, british_z; sub-categories words and upper; sizes 10-60 (the standard spell-checker size). Abbreviations, contractions, personal proper names and variant spellings excluded. Upstream taboo lists misc/profane.1, profane.3, offensive.1, offensive.2 removed.",
+  "extraction": [
+    "mkdir -p content/incoming-wordlist/dl content/incoming-wordlist/extract",
+    "curl -L -o content/incoming-wordlist/dl/scowl-2020.12.07.tar.gz <archiveUrl>",
+    "tar -xzf content/incoming-wordlist/dl/scowl-2020.12.07.tar.gz -C content/incoming-wordlist/extract",
+    "npx tsx scripts/research/extract-scowl.ts content/incoming-wordlist/extract/scowl-2020.12.07 content/incoming-wordlist/scowl-2020.12.07-en-us-gb-60.txt",
+    "npm run content:wordlist -- --pack initial-v1   (first build used --freeze; later runs only verify)"
+  ],
+  "sourceFile": "content/incoming-wordlist/scowl-2020.12.07-en-us-gb-60.txt",
+  "sha256": "83588dad67117a2bc0193ce6d68e0822fe4f2ed653c338506f0dc7840bf486a1",
+  "additions": "content/wordlists/science-extras.txt: 20 genuine astronomy terms and names absent from the size-60 lists (for example hubble, kuiper, redshift, magnetar), added by Starstuff so future Starspell targets can stay within the frozen guesses-v1. Every reviewed Starspell target is also merged.",
+  "retrievedAt": "2026-12-21"
+}

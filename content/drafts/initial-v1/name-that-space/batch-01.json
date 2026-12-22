@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "nts-0001",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Saturn",
+    "explanation": "Saturn's rings are its unmistakable feature. Cassini built this natural-color portrait from 126 images taken over two hours, showing the planet and its rings as the eye would see them.",
+    "fact": "Saturn's ring particles range from icy grains as small as dust to chunks as big as a house, and a few are as large as mountains.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: Saturn's rings are the most recognizable sight in the solar system; other giants are listed as related choices.",
+      "sources": [
+        {
+          "title": "The Greatest Saturn Portrait ...Yet - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA06193",
+          "accessedOn": "2026-12-21",
+          "section": "PIA06193: The Greatest Saturn Portrait ...Yet",
+          "supportedClaims": [
+            "Cassini captured 126 images in October 2004 that were combined into a global natural color view of Saturn and its rings."
+          ]
+        },
+        {
+          "title": "Saturn: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Saturn: Facts, Rings",
+          "supportedClaims": [
+            "Saturn's rings are made of billions of chunks of ice and rock, from dust-sized grains to house-sized chunks, with a few as large as mountains."
+          ]
+        }
+      ],
+      "notes": "Image identity, natural color and mosaic details from the NASA Image Library record PIA06193; ring particle sizes from NASA Saturn facts. Rights: JPL image, NASA media guidelines; credit does not name the planet."
+    },
+    "gameId": "name_that_space",
+    "prompt": "A spacecraft orbiting this planet captured this natural-color view. Which planet is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jupiter"
+      },
+      {
+        "id": "b",
+        "text": "Uranus"
+      },
+      {
+        "id": "c",
+        "text": "Saturn"
+      },
+      {
+        "id": "d",
+        "text": "Neptune"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Jupiter has faint rings that do not stand out like this; its disk shows bold stripes and a giant red storm.",
+      "b": "Uranus has thin, dark rings and looks like a nearly featureless blue-green ball.",
+      "c": "Correct: the broad, bright ring system around a pale gold banded globe is Saturn, photographed by Cassini.",
+      "d": "Neptune is deep blue with only faint, narrow rings."
+    },
+    "image": {
+      "path": "/astro/nts-0001-33a887a5.webp",
+      "alt": "A pale gold planet with soft bands, encircled by a wide, bright ring system that casts a dark shadow across the rings.",
+      "revealedAlt": "Saturn and its rings in natural color, a mosaic of 126 Cassini images taken on Oct. 6, 2004.",
+      "width": 1200,
+      "height": 613,
+      "credit": "NASA/JPL/Space Science Institute",
+      "sourcePage": "https://images.nasa.gov/details/PIA06193",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "33a887a5152aaf664b9651be264035c24cb86e980278fc17373451dc0968873e",
+      "bytes": 23750,
+      "modifications": "Resized from 1920x981 to 1200x613 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0002",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Jupiter",
+    "explanation": "Jupiter's dark belts and light zones are clouds flowing in opposite directions, and the Great Red Spot is a storm bigger than Earth. Cassini took this portrait as it passed the planet on its way to Saturn.",
+    "fact": "Jupiter's Great Red Spot is a storm bigger than Earth that has been raging for hundreds of years.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the banded clouds and red storm are iconic; the prompt's \"largest planet\" cue confirms it.",
+      "sources": [
+        {
+          "title": "Cassini Jupiter Portrait - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA04866",
+          "accessedOn": "2026-12-21",
+          "section": "PIA04866: Cassini Jupiter Portrait",
+          "supportedClaims": [
+            "This true color mosaic of Jupiter was made from Cassini narrow-angle camera images during closest approach and is its most detailed portrait."
+          ]
+        },
+        {
+          "title": "Jupiter Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Jupiter: Facts",
+          "supportedClaims": [
+            "Jupiter's darker belts and lighter zones flow in opposite directions; the Great Red Spot is a storm bigger than Earth lasting hundreds of years."
+          ]
+        }
+      ],
+      "notes": "Image record PIA04866 (true color Cassini mosaic). Belts, zones and Great Red Spot from NASA Jupiter facts. Credit is neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This true-color mosaic shows the largest planet in our solar system. Which planet is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jupiter"
+      },
+      {
+        "id": "b",
+        "text": "Saturn"
+      },
+      {
+        "id": "c",
+        "text": "Uranus"
+      },
+      {
+        "id": "d",
+        "text": "Neptune"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: colorful cloud belts and zones plus the oval Great Red Spot mark Jupiter, photographed by Cassini in 2000.",
+      "b": "Saturn is paler and would show its broad ring system.",
+      "c": "Uranus is a nearly featureless blue-green ball.",
+      "d": "Neptune is deep blue, with few bands."
+    },
+    "image": {
+      "path": "/astro/nts-0002-6c313fcd.webp",
+      "alt": "Half of a giant striped planet in cream, tan and brown bands, with a large reddish oval storm below the middle.",
+      "revealedAlt": "Jupiter in true color, Cassini's most detailed global portrait, showing its belts, zones and the Great Red Spot.",
+      "width": 960,
+      "height": 1200,
+      "credit": "NASA/JPL/Space Science Institute",
+      "sourcePage": "https://images.nasa.gov/details/PIA04866",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "6c313fcd046822db572cbdd84a215a9d3a8078b9f3dd63fb3499620fdb0205dc",
+      "bytes": 61140,
+      "modifications": "Resized from 1536x1920 to 960x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0003",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Mars",
+    "explanation": "Mars looks red because iron minerals in its soil have oxidized, or rusted. Hubble caught it close to Earth in 2016, when frosty polar caps and clouds were also visible.",
+    "fact": "Hubble took this picture when Mars was 50 million miles from Earth, ten days before it lined up opposite the Sun from us.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the \"Red Planet\" is instantly recognizable; the other choices are other rocky worlds.",
+      "sources": [
+        {
+          "title": "Hubble Takes Mars Portrait Near Close Approach - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000332",
+          "accessedOn": "2026-12-21",
+          "section": "Hubble Takes Mars Portrait Near Close Approach",
+          "supportedClaims": [
+            "Hubble imaged Mars on May 12, 2016, when it was 50 million miles from Earth, showing polar caps, clouds and a rust-colored landscape."
+          ]
+        },
+        {
+          "title": "Mars: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mars: Facts, Namesake",
+          "supportedClaims": [
+            "Mars is called the Red Planet because iron minerals in its dirt oxidize, or rust."
+          ]
+        }
+      ],
+      "notes": "Image record GSFC_20171208_Archive_e000332 (unlabeled version; a labeled release was rejected because its annotations name features). Rust color from NASA Mars facts. ESA co-credit, so CC BY 4.0 credit applies; credit does not name the planet."
+    },
+    "gameId": "name_that_space",
+    "prompt": "The Hubble Space Telescope took this portrait of a neighboring planet in May 2016. Which planet is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Venus"
+      },
+      {
+        "id": "b",
+        "text": "Mercury"
+      },
+      {
+        "id": "c",
+        "text": "Pluto"
+      },
+      {
+        "id": "d",
+        "text": "Mars"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Venus is wrapped in thick, featureless clouds, so its surface cannot be seen like this.",
+      "b": "Mercury is gray and heavily cratered, with no clouds or polar caps.",
+      "c": "Pluto is far too small and distant for Hubble to show surface detail like this.",
+      "d": "Correct: a rust-orange surface with dark markings, white clouds and polar caps is Mars."
+    },
+    "image": {
+      "path": "/astro/nts-0003-fc82c1e1.webp",
+      "alt": "A round orange planet with darker gray patches, bluish-white clouds near the edges and a bright cap at the top.",
+      "revealedAlt": "Mars photographed by Hubble on May 12, 2016, near opposition, showing rust-colored terrain, clouds and polar caps.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA, ESA, the Hubble Heritage Team (STScI/AURA), J. Bell (ASU), and M. Wolff (Space Science Institute)",
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000332",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "fc82c1e11102d1f34b40797d6590e95693392fc40a28441c77e486f723673bc9",
+      "bytes": 43558,
+      "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0004",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Earth",
+    "explanation": "This is our home planet seen from space, with almost the entire coastline of Africa and the south polar ice cap visible. It was the first time an Apollo trajectory allowed the south polar cap to be photographed.",
+    "fact": "Earth is the only place we know of that is inhabited by living things.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: oceans, clouds and continents make Earth obvious; the distractors are other blue or icy worlds.",
+      "sources": [
+        {
+          "title": "View of the Earth seen by the Apollo 17 crew traveling toward the moon - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/as17-148-22727",
+          "accessedOn": "2026-12-21",
+          "section": "AS17-148-22727: View of the Earth seen by the Apollo 17 crew",
+          "supportedClaims": [
+            "The Apollo 17 crew photographed Earth on the way to the Moon; the view runs from the Mediterranean to the Antarctic ice cap, the first time an Apollo trajectory allowed the south polar cap to be photographed."
+          ]
+        },
+        {
+          "title": "Facts About Earth",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/earth/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth: Facts",
+          "supportedClaims": [
+            "Earth is the third planet from the Sun and the only place known to be inhabited by living things."
+          ]
+        }
+      ],
+      "notes": "Image record as17-148-22727 (JSC). Earth facts from NASA Earth facts page. NASA crew photograph; credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Astronauts on their way to the Moon in 1972 took this photograph. Which world does it show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Neptune"
+      },
+      {
+        "id": "b",
+        "text": "Earth"
+      },
+      {
+        "id": "c",
+        "text": "Uranus"
+      },
+      {
+        "id": "d",
+        "text": "Europa"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Neptune is a blue gas giant with no continents or oceans to see.",
+      "b": "Correct: Africa, Arabia, swirling clouds and the Antarctic ice cap show this is Earth, photographed by the Apollo 17 crew.",
+      "c": "Uranus is a pale blue-green ball without visible land.",
+      "d": "Europa is an icy moon with a cracked white surface and no clouds."
+    },
+    "image": {
+      "path": "/astro/nts-0004-6d7e624b.webp",
+      "alt": "A blue globe with white swirling clouds, brown land masses near the top and a large white ice cap at the bottom.",
+      "revealedAlt": "Earth photographed by the Apollo 17 crew on Dec. 7, 1972, showing Africa, Arabia and the Antarctic ice cap.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA (Apollo 17 crew)",
+      "sourcePage": "https://images.nasa.gov/details/as17-148-22727",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "6d7e624bb19601f896eaa535923def449a2f64edd8307cc697a137cbc4c8c854",
+      "bytes": 154070,
+      "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0005",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "stellar_physics",
+    "answerLabel": "Pillars of Creation",
+    "explanation": "The Pillars of Creation are columns of cosmic dust and gas in the Eagle Nebula, an active star-forming region. Newborn stars are hidden inside their wispy tips.",
+    "fact": "The Eagle Nebula that holds the Pillars of Creation is about 7,000 light-years from Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: one of the most famous astronomy images ever taken; distractors are other well-known nebulae with very different shapes.",
+      "sources": [
+        {
+          "title": "Messier 16 (The Eagle Nebula) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-16/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 16 (The Eagle Nebula)",
+          "supportedClaims": [
+            "The Pillars of Creation are towering tendrils of cosmic dust and gas at the heart of the Eagle Nebula, part of a star-forming region hiding newborn stars; distance about 7,000 light-years."
+          ]
+        }
+      ],
+      "notes": "Image and caption from the NASA Hubble Messier 16 page; distance from the same page. A 1995 version of the image was rejected because its printed caption names the nebula. ESA co-credit; CC BY 4.0 credit applies."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Hubble made these towering columns of gas and dust world-famous. What are they popularly called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pillars of Creation"
+      },
+      {
+        "id": "b",
+        "text": "Horsehead Nebula"
+      },
+      {
+        "id": "c",
+        "text": "Crab Nebula"
+      },
+      {
+        "id": "d",
+        "text": "Ring Nebula"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: these dark columns in the Eagle Nebula are the famous Pillars of Creation.",
+      "b": "The Horsehead is a single dark cloud shaped like a horse's head, not three tall columns.",
+      "c": "The Crab Nebula is a tangled web of filaments from an exploded star.",
+      "d": "The Ring Nebula is a glowing oval shell around a dying star."
+    },
+    "image": {
+      "path": "/astro/nts-0005-fbab7abe.webp",
+      "alt": "Three tall, dark brown columns of gas and dust rising against a glowing blue-green background dotted with stars.",
+      "revealedAlt": "The Pillars of Creation in the Eagle Nebula (Messier 16), imaged by the Hubble Space Telescope.",
+      "width": 1150,
+      "height": 1200,
+      "credit": "NASA, ESA and the Hubble Heritage Team (STScI/AURA)",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-16/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "fbab7abe399a1f809f4b7785ab8fa6284ea66b546e3d080bcfb497b93a5eaf64",
+      "bytes": 234172,
+      "modifications": "Resized from 1366x1425 to 1150x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0006",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "solar",
+    "answerLabel": "Total solar eclipse",
+    "explanation": "A total solar eclipse happens when the Moon passes between the Sun and Earth and completely blocks the Sun's face. Only then can we see the corona, the Sun's outer atmosphere, as a white halo.",
+    "fact": "Small points of sunlight can flash around the Moon's edge where rugged lunar terrain lets light slip through; they are called Baily's beads.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Easy: the black disk with a glowing halo is the classic eclipse view; partial and lunar eclipses are related but distinguishable.",
+      "sources": [
+        {
+          "title": "2017 Total Solar Eclipse - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/AFRC2017-0233-005",
+          "accessedOn": "2026-12-21",
+          "section": "AFRC2017-0233-005: 2017 Total Solar Eclipse",
+          "supportedClaims": [
+            "During the total eclipse the Sun's corona is visible as a white crown; bright spots appear where sunlight shines through valleys at the Moon's rugged edge."
+          ]
+        },
+        {
+          "title": "Types of Solar Eclipses - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/eclipses/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Types of Solar Eclipses: Total Solar Eclipse",
+          "supportedClaims": [
+            "A total solar eclipse happens when the Moon completely blocks the face of the Sun; viewers can then see the corona, the Sun's outer atmosphere."
+          ]
+        }
+      ],
+      "notes": "Image record AFRC2017-0233-005 (photo credit NASA/Carla Thomas, metadata usage terms \"Released to Public\"). Eclipse definition and corona from NASA eclipse types page. The source spells the beads \"Bailey's\"; the standard name Baily's is used in our text."
+    },
+    "gameId": "name_that_space",
+    "prompt": "A NASA photographer took this picture from a research jet on Aug. 21, 2017. What event does it show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lunar eclipse"
+      },
+      {
+        "id": "b",
+        "text": "Partial solar eclipse"
+      },
+      {
+        "id": "c",
+        "text": "Total solar eclipse"
+      },
+      {
+        "id": "d",
+        "text": "Solar flare"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "In a lunar eclipse Earth's shadow darkens the Moon, which often turns coppery red; no glowing halo surrounds it.",
+      "b": "In a partial eclipse part of the Sun's bright face stays visible, which hides the faint halo.",
+      "c": "Correct: the Moon fully covers the Sun, revealing the Sun's pale outer atmosphere, the corona.",
+      "d": "A solar flare is a sudden burst of light from the Sun's surface, not a dark disk ringed by a halo."
+    },
+    "image": {
+      "path": "/astro/nts-0006-9d2b7c4d.webp",
+      "alt": "A perfectly black disk surrounded by a soft white glow against a dark sky, with tiny pinkish specks at its edge.",
+      "revealedAlt": "The total solar eclipse of Aug. 21, 2017, showing the Sun's corona around the Moon, photographed from a NASA aircraft.",
+      "width": 1200,
+      "height": 799,
+      "credit": "NASA/Carla Thomas",
+      "sourcePage": "https://images.nasa.gov/details/AFRC2017-0233-005",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "9d2b7c4d714ea754d690652802b271d885977cee0700d3a18ad24343e75c2b41",
+      "bytes": 17398,
+      "modifications": "Resized from 1920x1279 to 1200x799 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0007",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Crab Nebula",
+    "explanation": "The Crab Nebula is a supernova remnant, the debris of a star that exploded. Chinese astronomers recorded the \"guest star\" in 1054, bright enough to see in daylight for nearly a month.",
+    "fact": "The Crab Nebula is about six light-years wide, all of it debris from a single exploding star.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a well-known named object; the 1054 cue and the filament structure separate it from other famous nebulae.",
+      "sources": [
+        {
+          "title": "Messier 1 (The Crab Nebula) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 1 (The Crab Nebula)",
+          "supportedClaims": [
+            "In 1054 Chinese astronomers saw a guest star visible in daytime for nearly a month; it was a supernova that produced the six-light-year-wide Crab Nebula."
+          ]
+        },
+        {
+          "title": "Messier 1 (The Crab Nebula) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 1 (The Crab Nebula): quick facts",
+          "supportedClaims": [
+            "The Crab Nebula's object type is a supernova remnant."
+          ]
+        }
+      ],
+      "notes": "Image and facts from NASA Hubble Messier 1 page (cached for Cosmic Mystery as hubble-m1). Object type (supernova remnant) from the same page. ESA co-credit; CC BY 4.0."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This tangled cloud is the remains of a star explosion that was seen from Earth in the year 1054. Which nebula is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ring Nebula"
+      },
+      {
+        "id": "b",
+        "text": "Crab Nebula"
+      },
+      {
+        "id": "c",
+        "text": "Horsehead Nebula"
+      },
+      {
+        "id": "d",
+        "text": "Orion Nebula"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "The Ring Nebula is a smooth oval shell puffed off by a dying Sun-like star, not a filament-filled blast cloud.",
+      "b": "Correct: the Crab Nebula is the expanding remnant of the supernova recorded in 1054.",
+      "c": "The Horsehead is a dark cloud of dust, not glowing debris from an explosion.",
+      "d": "The Orion Nebula is a star-forming cloud, not the wreckage of an exploded star."
+    },
+    "image": {
+      "path": "/astro/nts-0007-82c0ec12.webp",
+      "alt": "An oval cloud of orange and red filaments wrapped around a bluish glowing interior, set against a star field.",
+      "revealedAlt": "The Crab Nebula (Messier 1), a supernova remnant, in a Hubble mosaic.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "82c0ec12fd9c3a60842c5cc082d5a24dc28b5500a62fad3f56c3950bacd70bba",
+      "bytes": 236610,
+      "modifications": "Resized from 2232x2232 to 1200x1200 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0008",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Ring Nebula",
+    "explanation": "The Ring Nebula is a planetary nebula: gas shed by a dying, Sun-like star and lit up by the hot core left behind. Despite the name, planetary nebulae have nothing to do with planets.",
+    "fact": "The Ring Nebula was discovered in 1779 and sits roughly halfway between the two bright stars that form the bottom of the constellation Lyra's lyre.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a well-known named object; the Lyra and distance cue plus the ring shape identify it, with another planetary nebula as a competitor.",
+      "sources": [
+        {
+          "title": "Messier 57 (The Ring Nebula) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 57 (The Ring Nebula)",
+          "supportedClaims": [
+            "Messier 57, the Ring Nebula, is a planetary nebula about 2,000 light-years away in Lyra, discovered in 1779, lying between the two stars at the bottom of Lyra's lyre."
+          ]
+        },
+        {
+          "title": "23.1 The Death of Low-Mass Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.1: The Death of Low-Mass Stars",
+          "supportedClaims": [
+            "A dying low-mass star sheds its outer layers to form a planetary nebula."
+          ]
+        }
+      ],
+      "notes": "Distance, Lyra, object type and discovery from NASA Hubble Messier 57 page; planetary nebula origin from OpenStax 23.1. Cat's Eye location (Draco) is standard knowledge used only in a rationale. ESA/Hubble co-credit; CC BY 4.0."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This colorful glowing shell lies about 2,000 light-years away in the constellation Lyra. Which nebula is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cat's Eye Nebula"
+      },
+      {
+        "id": "b",
+        "text": "Crab Nebula"
+      },
+      {
+        "id": "c",
+        "text": "Eagle Nebula"
+      },
+      {
+        "id": "d",
+        "text": "Ring Nebula"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "The Cat's Eye is also a planetary nebula, but it shows nested shells and jets, and it lies in Draco, not Lyra.",
+      "b": "The Crab Nebula is a filament-filled supernova remnant in Taurus.",
+      "c": "The Eagle Nebula is a star-forming region with dark pillars, in Serpens.",
+      "d": "Correct: the Ring Nebula (Messier 57) in Lyra is a planetary nebula seen almost end-on as a ring."
+    },
+    "image": {
+      "path": "/astro/nts-0008-953ed5db.webp",
+      "alt": "An oval ring of orange and red glow surrounding a blue-green center, like an eye, on a dark starry background.",
+      "revealedAlt": "The Ring Nebula (Messier 57), a planetary nebula in Lyra, imaged by Hubble.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA, ESA and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "953ed5dbef4137efba7f485c815953cb0007270a65e80308a108e4433ae536b0",
+      "bytes": 99506,
+      "modifications": "Resized from 3179x3179 to 1200x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0009",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Whirlpool Galaxy",
+    "explanation": "The Whirlpool is a grand-design spiral galaxy. Its arms are star-formation factories, and they may be extra prominent because of a close encounter with the small galaxy NGC 5195.",
+    "fact": "The Whirlpool Galaxy is about 31 million light-years away.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a familiar named galaxy; the companion galaxy is the distinguishing visible cue against other famous spirals.",
+      "sources": [
+        {
+          "title": "Messier 51 (The Whirlpool Galaxy) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 51 (The Whirlpool Galaxy)",
+          "supportedClaims": [
+            "M51 is a grand-design spiral 31 million light-years away whose arms are star-formation factories; its arms may be prominent because of an encounter with NGC 5195 at the tip of one arm."
+          ]
+        }
+      ],
+      "notes": "All facts from NASA Hubble Messier 51 page. Pinwheel included as a face-on spiral competitor without a companion. ESA co-credit; CC BY 4.0."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This face-on spiral galaxy has a small companion galaxy tugging at the tip of one arm. Which galaxy is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whirlpool Galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Sombrero Galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Andromeda Galaxy"
+      },
+      {
+        "id": "d",
+        "text": "Pinwheel Galaxy"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: the Whirlpool Galaxy (M51) has bold spiral arms and its companion NGC 5195 at the end of an arm.",
+      "b": "The Sombrero is seen nearly edge-on, with a bright bulge and a dark dust lane.",
+      "c": "Andromeda is tilted steeply to our view, so it looks like a long oval, not a face-on spiral.",
+      "d": "The Pinwheel is a face-on spiral too, but it has no bright companion attached to an arm."
+    },
+    "image": {
+      "path": "/astro/nts-0009-c8d9f4d8.webp",
+      "alt": "A face-on spiral galaxy with two sweeping, pink-dotted arms; one arm reaches toward a smaller, fuzzy yellowish galaxy.",
+      "revealedAlt": "The Whirlpool Galaxy (Messier 51) and its companion NGC 5195, imaged by Hubble.",
+      "width": 1200,
+      "height": 834,
+      "credit": "NASA, ESA, S. Beckwith (STScI) and the Hubble Heritage Team (STScI/AURA)",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "c8d9f4d8b5d315a5f53820c33eeeabec5bae1dfda45f2d539dcf79598a671607",
+      "bytes": 186954,
+      "modifications": "Resized from 2784x1936 to 1200x834 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0010",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Sombrero Galaxy",
+    "explanation": "The Sombrero is a spiral galaxy seen nearly edge-on. A bright, bulging core is ringed by thick dust lanes, which are where its new stars form.",
+    "fact": "This Hubble view of the Sombrero is one of the largest mosaics ever assembled from Hubble observations.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a well-known named galaxy with a distinctive shape; other famous galaxies are plausible competitors.",
+      "sources": [
+        {
+          "title": "Messier 104 (The Sombrero Galaxy) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-104/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 104 (The Sombrero Galaxy)",
+          "supportedClaims": [
+            "M104 is a nearly edge-on spiral whose bright core is encircled by thick dust lanes where stars form; the Hubble image is one of the largest Hubble mosaics."
+          ]
+        }
+      ],
+      "notes": "Facts from NASA Hubble Messier 104 page. Credit is NASA and the Hubble Heritage Team (NASA guidelines)."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This galaxy, seen nearly edge-on, has a bright bulging core and a thick dark band of dust. Which galaxy is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whirlpool Galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Andromeda Galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Sombrero Galaxy"
+      },
+      {
+        "id": "d",
+        "text": "Cigar Galaxy"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "The Whirlpool is seen face-on, showing its spiral arms clearly.",
+      "b": "Andromeda appears as a long tilted oval with a smaller bulge, not a hat-like shape.",
+      "c": "Correct: the Sombrero Galaxy (M104) looks like a broad-brimmed hat because of its bright core and dust lane.",
+      "d": "The Cigar Galaxy is a thin, irregular starburst galaxy with red plumes, without a large bright bulge."
+    },
+    "image": {
+      "path": "/astro/nts-0010-b93320ba.webp",
+      "alt": "A galaxy seen almost edge-on: a glowing white central bulge cut across by a dark lane of dust, like a hat brim.",
+      "revealedAlt": "The Sombrero Galaxy (Messier 104), a nearly edge-on spiral galaxy, in a Hubble mosaic.",
+      "width": 1200,
+      "height": 666,
+      "credit": "NASA and The Hubble Heritage Team (STScI/AURA)",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-104/",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "b93320ba5d2235d41a285a446daaf47fc10772eb340b80ec52ae2976157fb1cf",
+      "bytes": 70142,
+      "modifications": "Resized from 2824x1568 to 1200x666 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0011",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Carina Nebula",
+    "explanation": "The \"Cosmic Cliffs\" are the edge of a huge cavity in the Carina Nebula, carved by radiation and winds from massive young stars. Webb's infrared camera reveals stars being born that were hidden from view.",
+    "fact": "The Cosmic Cliffs are roughly 7,600 light-years away.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: one of Webb's most famous first images; the prompt gives the nickname without naming the nebula.",
+      "sources": [
+        {
+          "title": "James Webb Space Telescope NIRCam Image of the “Cosmic Cliffs” in Carina Nebula - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/carina_nebula",
+          "accessedOn": "2026-12-21",
+          "section": "James Webb Space Telescope NIRCam Image of the \"Cosmic Cliffs\" in Carina Nebula",
+          "supportedClaims": [
+            "The Cosmic Cliffs are the edge of a giant cavity in star-forming region NGC 3324 in the Carina Nebula, about 7,600 light-years away, carved by radiation and winds from massive young stars; NIRCam reveals hidden areas of star birth."
+          ]
+        }
+      ],
+      "notes": "Image record carina_nebula (STScI/Webb; XMP rights \"Public\"; credit NASA, ESA, CSA, STScI). Infrared NIRCam image: colors represent infrared light. An Orion Nebula image was considered but rejected because its credit names Orion. ESA/CSA partners; CC BY 4.0 credit applies."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Webb's first full-color images in 2022 included this glowing ridge of gas and dust, nicknamed the \"Cosmic Cliffs.\" Which nebula is it part of?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Orion Nebula"
+      },
+      {
+        "id": "b",
+        "text": "Carina Nebula"
+      },
+      {
+        "id": "c",
+        "text": "Crab Nebula"
+      },
+      {
+        "id": "d",
+        "text": "Ring Nebula"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "The Orion Nebula is a famous star-forming region too, but Webb's \"Cosmic Cliffs\" lie in Carina.",
+      "b": "Correct: the Cosmic Cliffs are the edge of a giant cavity in NGC 3324, part of the Carina Nebula.",
+      "c": "The Crab Nebula is the remnant of an exploded star, not a star-forming cloud wall.",
+      "d": "The Ring Nebula is a shell of gas around a dying star."
+    },
+    "image": {
+      "path": "/astro/nts-0011-a83c61db.webp",
+      "alt": "A rugged orange-brown wall of gas and dust that looks like a mountain range, under a blue sky full of sparkling stars.",
+      "revealedAlt": "The \"Cosmic Cliffs\" at the edge of star-forming region NGC 3324 in the Carina Nebula, imaged in infrared by Webb's NIRCam.",
+      "width": 1200,
+      "height": 694,
+      "credit": "NASA, ESA, CSA, STScI",
+      "sourcePage": "https://images.nasa.gov/details/carina_nebula",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "a83c61dbe8e72dde8476ef6a7daa2740b83d77451afb9931b31a974140373707",
+      "bytes": 186908,
+      "modifications": "Resized from 1920x1111 to 1200x694 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0012",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Horsehead Nebula",
+    "explanation": "The Horsehead is a dark nebula: a dense cloud of dust and gas that blocks the light of glowing gas behind it. Its shape resembles the head of a horse or a seahorse.",
+    "fact": "Dark nebulae like the Horsehead are visible only because they block the light of brighter material behind them.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: a famous named nebula with a distinctive silhouette.",
+      "sources": [
+        {
+          "title": "Horsehead Nebula - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA04215",
+          "accessedOn": "2026-12-21",
+          "section": "PIA04215: Horsehead Nebula",
+          "supportedClaims": [
+            "The Horsehead nebula, rising from dust and gas like a giant seahorse, is one of the most photographed objects in the sky; Hubble imaged its intricate structure."
+          ]
+        },
+        {
+          "title": "20.3 Cosmic Dust - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/20-3-cosmic-dust",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 20.3: Cosmic Dust",
+          "supportedClaims": [
+            "A dense, opaque cloud of tiny dust grains, a dark nebula, blocks the light of stars behind it."
+          ]
+        }
+      ],
+      "notes": "Image record PIA04215 (Hubble Heritage close-up). Dark nebula nature from OpenStax 20.3. Topic set to galaxies (interstellar medium). ESA co-credit; CC BY 4.0. Constellation Orion is standard knowledge; \"Orion\" is not the answer."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This dark cloud of dust in Orion is one of the most photographed objects in the sky. Which nebula is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eagle Nebula"
+      },
+      {
+        "id": "b",
+        "text": "Crab Nebula"
+      },
+      {
+        "id": "c",
+        "text": "Cat's Eye Nebula"
+      },
+      {
+        "id": "d",
+        "text": "Horsehead Nebula"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "The Eagle Nebula is known for several tall pillars, not a single horse-shaped head.",
+      "b": "The Crab Nebula is glowing debris from an exploded star.",
+      "c": "The Cat's Eye is a bright planetary nebula, not a dark dust cloud.",
+      "d": "Correct: this is the Horsehead Nebula, a dark cloud whose top resembles a horse's head."
+    },
+    "image": {
+      "path": "/astro/nts-0012-ac55276f.webp",
+      "alt": "Close-up of a dark reddish-brown cloud with a rounded top shaped like an animal's head, against a pale glowing background.",
+      "revealedAlt": "A Hubble close-up of the top of the Horsehead Nebula, a dark dust cloud in Orion.",
+      "width": 853,
+      "height": 620,
+      "credit": "JPL/NASA, NOAO, ESA and The Hubble Heritage Team, STScI/AURA",
+      "sourcePage": "https://images.nasa.gov/details/PIA04215",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "ac55276fcd21508203d0e14cf5878099bcd5b0e18a1426e47474d9f10278b88d",
+      "bytes": 57422,
+      "modifications": "Resized from 853x620 to 853x620 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0013",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Io",
+    "explanation": "Io is the most volcanically active world in the solar system. Its volcanoes are driven by a tug-of-war between Jupiter's strong gravity and smaller, regular pulls from the moons Europa and Ganymede.",
+    "fact": "Galileo Galilei discovered Io in January 1610, along with three other moons of Jupiter: the first moons ever found orbiting another planet.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: the four big moons of Jupiter look different, and Io's volcanic look is distinctive once you know it.",
+      "sources": [
+        {
+          "title": "Global image of Io true color - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA02308",
+          "accessedOn": "2026-12-21",
+          "section": "PIA02308: Global image of Io true color",
+          "supportedClaims": [
+            "This is a global true-color image of Io."
+          ]
+        },
+        {
+          "title": "Io: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Io: Facts",
+          "supportedClaims": [
+            "Io is the most volcanically active world in the solar system, with hundreds of volcanoes; its activity comes from Jupiter's gravity and timed pulls from Europa and Ganymede.",
+            "Galileo discovered Io on Jan. 8, 1610; with three other Jovian moons it was the first moon found orbiting a planet other than Earth."
+          ]
+        }
+      ],
+      "notes": "Image record PIA02308 (\"Global image of Io true color\"). Volcanism and discovery from NASA Io facts. The fact avoids the lava-fountain fact used in cm-0027 (cross-game review). Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "The Galileo spacecraft took this true-color view of one of Jupiter's large moons, spotted with volcanic features. Which moon is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Europa"
+      },
+      {
+        "id": "b",
+        "text": "Callisto"
+      },
+      {
+        "id": "c",
+        "text": "Io"
+      },
+      {
+        "id": "d",
+        "text": "Ganymede"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Europa is white and crisscrossed by cracks in its ice shell.",
+      "b": "Callisto is dark and covered in craters.",
+      "c": "Correct: the yellow, sulfur-stained surface dotted with volcanic spots is Io.",
+      "d": "Ganymede has a mix of dark and light grooved terrain and many craters."
+    },
+    "image": {
+      "path": "/astro/nts-0013-36a46c97.webp",
+      "alt": "A round moon with a mottled yellow, white and orange surface, dotted with dark spots and patches.",
+      "revealedAlt": "Jupiter's moon Io in true color, a global image from the Galileo spacecraft.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/JPL/University of Arizona",
+      "sourcePage": "https://images.nasa.gov/details/PIA02308",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "36a46c97c3d65441a11937a3387d864cc18db9b76c777f5271cb2703971325b4",
+      "bytes": 275292,
+      "modifications": "Resized from 2796x2796 to 1200x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0014",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Pluto",
+    "explanation": "Pluto has mountains, valleys, plains, craters and glaciers, and it lies in the distant Kuiper Belt. This view is enhanced color: blue, red and infrared images were combined to bring out subtle differences between landforms.",
+    "fact": "Pluto was discovered in 1930 and was long counted as the ninth planet.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: Pluto's \"heart\" is famous, but other dwarf worlds and Charon are plausible competitors.",
+      "sources": [
+        {
+          "title": "The Rich Color Variations of Pluto - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA19952",
+          "accessedOn": "2026-12-21",
+          "section": "PIA19952: The Rich Color Variations of Pluto",
+          "supportedClaims": [
+            "New Horizons captured this high-resolution enhanced color view of Pluto on July 14, 2015, combining blue, red and infrared images."
+          ]
+        },
+        {
+          "title": "Pluto: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Pluto: Facts, Introduction",
+          "supportedClaims": [
+            "Pluto is a complex world with mountains, valleys, plains, craters and glaciers in the Kuiper Belt; discovered in 1930, it was long considered the ninth planet."
+          ]
+        }
+      ],
+      "notes": "Image record PIA19952 states enhanced color (blue, red and infrared). Explanation notes the processing so color is not taken as natural. Surface and discovery facts from NASA Pluto facts."
+    },
+    "gameId": "name_that_space",
+    "prompt": "The New Horizons spacecraft took this enhanced-color view in July 2015 during its flyby of a distant world. Which world is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pluto"
+      },
+      {
+        "id": "b",
+        "text": "Ceres"
+      },
+      {
+        "id": "c",
+        "text": "Charon"
+      },
+      {
+        "id": "d",
+        "text": "Eris"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: the large, bright heart-shaped plain marks Pluto, seen by New Horizons in 2015.",
+      "b": "Ceres is a dwarf planet in the asteroid belt, visited by Dawn, not New Horizons.",
+      "c": "Charon, Pluto's big moon, is grayer, with a dark reddish polar cap and no bright heart.",
+      "d": "Eris has never been visited by a spacecraft, so no close-up image exists."
+    },
+    "image": {
+      "path": "/astro/nts-0014-e015ca0e.webp",
+      "alt": "A round world with a large pale, heart-shaped region on the right and dark reddish-brown terrain on the left.",
+      "revealedAlt": "Pluto in enhanced color from New Horizons on July 14, 2015, showing its bright heart-shaped region.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+      "sourcePage": "https://images.nasa.gov/details/PIA19952",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "e015ca0e3bd0da175d3a3ed9b207b6e278ac36e83362b17ca5cfb3825dace1f3",
+      "bytes": 179440,
+      "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0015",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "Aurora",
+    "explanation": "Auroras appear when energetic particles from space collide with atoms and molecules high in the atmosphere, making them glow. Near the South Pole the display is called the aurora australis, or southern lights.",
+    "fact": "The most common aurora color is green, which comes from oxygen in the upper atmosphere.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Medium: auroras are familiar from the ground; seeing one from orbit takes a moment of reasoning.",
+      "sources": [
+        {
+          "title": "iss066e146457 - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/iss066e146457",
+          "accessedOn": "2026-12-21",
+          "section": "iss066e146457",
+          "supportedClaims": [
+            "The aurora australis streams above the Indian Ocean in this picture from the International Space Station."
+          ]
+        },
+        {
+          "title": "Auroras - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/auroras/",
+          "accessedOn": "2026-12-21",
+          "section": "Auroras",
+          "supportedClaims": [
+            "Auroras happen when energetic particles from space collide with atoms and molecules in the atmosphere; the most common color, green, is produced by oxygen."
+          ]
+        }
+      ],
+      "notes": "Image record iss066e146457 (JSC; NASA crew photo). Aurora mechanism and green oxygen color from NASA Auroras page. Airglow was avoided as a distractor because it can also look green from orbit."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Astronauts on the International Space Station photographed this green glow above the Indian Ocean. What is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "City lights"
+      },
+      {
+        "id": "b",
+        "text": "Aurora"
+      },
+      {
+        "id": "c",
+        "text": "Lightning"
+      },
+      {
+        "id": "d",
+        "text": "Meteor shower"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "City lights are yellow-orange points on the ground, not a curtain of light high above the horizon.",
+      "b": "Correct: this is an aurora, the southern lights, glowing in the upper atmosphere.",
+      "c": "Lightning appears as brief white flashes inside storm clouds.",
+      "d": "Meteors make short, separate streaks, not a long glowing band."
+    },
+    "image": {
+      "path": "/astro/nts-0015-c9ad70cc.webp",
+      "alt": "The curved dark edge of Earth seen from orbit, with a bright green band of light stretching above it and part of a spacecraft at the right.",
+      "revealedAlt": "The aurora australis (southern lights) photographed from the International Space Station over the Indian Ocean on Feb. 18, 2022.",
+      "width": 1200,
+      "height": 674,
+      "credit": "NASA",
+      "sourcePage": "https://images.nasa.gov/details/iss066e146457",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "c9ad70ccfb95ad9c3d844b7efe92e72eb610def5e9c9f4db46df2d3cf2e3ea3c",
+      "bytes": 179176,
+      "modifications": "Resized from 1920x1078 to 1200x674 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0016",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "Barred spiral galaxy",
+    "explanation": "Barred spirals have a band of stars, gas and dust across their centers, with spiral arms starting at the ends of the bar. NGC 1300, shown here, is a textbook example.",
+    "fact": "Our own Milky Way and the Andromeda Galaxy are both barred spirals; barred spirals make up about two-thirds of spiral galaxies.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: the player must classify an unfamiliar galaxy from a visible feature; three other galaxy types are plausible.",
+      "sources": [
+        {
+          "title": "Barred Spiral Galaxy - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002154",
+          "accessedOn": "2026-12-21",
+          "section": "Barred Spiral Galaxy NGC 1300",
+          "supportedClaims": [
+            "The image shows barred spiral galaxy NGC 1300, credited to NASA, ESA and the Hubble Heritage Team with an acknowledgment to P. Knezek."
+          ]
+        },
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxy Types: Spiral Galaxies",
+          "supportedClaims": [
+            "The Milky Way and Andromeda are barred spirals, which make up two-thirds of spirals; barred spirals have ribbons of stars, gas and dust across their centers."
+          ]
+        }
+      ],
+      "notes": "Image record GSFC_20171208_Archive_e002154 (NGC 1300, with credit and acknowledgment as stated). Bar description and two-thirds share from NASA Galaxy Types. ESA co-credit; CC BY 4.0."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Look at the straight band of stars across the middle of this galaxy, with arms curling from its ends. What type of galaxy is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elliptical galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Irregular galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Lenticular galaxy"
+      },
+      {
+        "id": "d",
+        "text": "Barred spiral galaxy"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Elliptical galaxies are smooth round or oval glows with no arms.",
+      "b": "Irregular galaxies have no orderly shape, while this one has a clear pattern.",
+      "c": "Lenticular galaxies have a disk and bulge but no spiral arms.",
+      "d": "Correct: a central bar of stars with arms winding from its ends marks a barred spiral."
+    },
+    "image": {
+      "path": "/astro/nts-0016-71f3b72f.webp",
+      "alt": "A galaxy with a straight, bright central band of stars; two curved arms dotted with blue clusters sweep out from its ends.",
+      "revealedAlt": "The barred spiral galaxy NGC 1300, imaged by Hubble.",
+      "width": 1200,
+      "height": 684,
+      "credit": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA); Acknowledgment: P. Knezek (WIYN)",
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002154",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "71f3b72f3f254570864d63475f800d0bd5481a825abfd93f6864bf2fadd27abf",
+      "bytes": 151514,
+      "modifications": "Resized from 1920x1095 to 1200x684 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0017",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Globular cluster",
+    "explanation": "Globular clusters are nearly symmetrical, round systems of typically hundreds of thousands of stars held together by gravity. They contain only very old stars, unlike open clusters, which contain young stars.",
+    "fact": "Messier 80 is one of the densest of the roughly 150 known globular clusters in the Milky Way.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: identifying the class from the image needs reasoning about star counts and shape; other plausible classes are offered.",
+      "sources": [
+        {
+          "title": "Messier 80 - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-80/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 80",
+          "supportedClaims": [
+            "M80 is a globular cluster, one of the densest of about 150 known in the Milky Way, with hundreds of thousands of stars held by gravity; the image combines ultraviolet, visible and infrared observations."
+          ]
+        },
+        {
+          "title": "22.2 Star Clusters - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/22-2-star-clusters",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 22.2: Star Clusters",
+          "supportedClaims": [
+            "Globular clusters are nearly symmetrical round systems of typically hundreds of thousands of stars and contain only very old stars; open clusters contain young stars."
+          ]
+        }
+      ],
+      "notes": "Image, credit, wavelengths and M80 facts from NASA Hubble Messier 80 page; cluster properties from OpenStax 22.2. Colors combine ultraviolet, visible and infrared data, as stated in revealedAlt. ESA co-credit; CC BY 4.0."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This dense, round swarm contains hundreds of thousands of stars packed toward the center. What kind of object is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Globular cluster"
+      },
+      {
+        "id": "b",
+        "text": "Open cluster"
+      },
+      {
+        "id": "c",
+        "text": "Elliptical galaxy"
+      },
+      {
+        "id": "d",
+        "text": "Planetary nebula"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: a tight, nearly symmetrical ball of hundreds of thousands of old stars is a globular cluster.",
+      "b": "Open clusters are loose groups of young stars, usually only hundreds, without a dense round core.",
+      "c": "An elliptical galaxy holds billions of stars and appears as a smooth glow from far away; here individual stars are resolved.",
+      "d": "A planetary nebula is a shell of glowing gas around one dying star."
+    },
+    "image": {
+      "path": "/astro/nts-0017-dc4a5fc2.webp",
+      "alt": "A dense ball of countless tiny stars in white, yellow, red and blue, most tightly packed at the center and thinning outward.",
+      "revealedAlt": "The globular cluster Messier 80 in Scorpius, imaged by Hubble in ultraviolet, visible and infrared light.",
+      "width": 1200,
+      "height": 1173,
+      "credit": "NASA, ESA, and G. Piotto (Universita degli Studi di Padova); Image Processing: Gladys Kober",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-80/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "dc4a5fc2e3b8dd88b69e7ec878ff2efca2eebcadfc679181fb47c90fb49d196b",
+      "bytes": 392184,
+      "modifications": "Resized from 2078x2031 to 1200x1173 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0018",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "Gravitational lensing",
+    "explanation": "A massive galaxy cluster, including its dark matter, acts like a cosmic telescope. Its gravity bends the light of more distant galaxies behind it, creating magnified, stretched and sometimes mirrored images.",
+    "fact": "Webb's First Deep Field shows galaxy cluster SMACS 0723 as it appeared 4.6 billion years ago.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: the player must infer a gravitational effect from visible arcs; other optical and galactic explanations are plausible.",
+      "sources": [
+        {
+          "title": "Webb_first_deep_field_SMACS_0723 - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/webb_first_deep_field",
+          "accessedOn": "2026-12-21",
+          "section": "Webb First Deep Field: SMACS 0723",
+          "supportedClaims": [
+            "In this near-infrared Webb image, galaxies in cluster SMACS 0723 and dark matter bend the light of more distant galaxies through gravitational lensing, creating magnified, contorted and sometimes mirrored images."
+          ]
+        },
+        {
+          "title": "NASA’s Webb Delivers Deepest Infrared Image of Universe Yet - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/missions/webb/nasas-webb-delivers-deepest-infrared-image-of-universe-yet/",
+          "accessedOn": "2026-12-21",
+          "section": "NASA’s Webb Delivers Deepest Infrared Image of Universe Yet",
+          "supportedClaims": [
+            "The image shows galaxy cluster SMACS 0723 as it appeared 4.6 billion years ago."
+          ]
+        }
+      ],
+      "notes": "Image record webb_first_deep_field (STScI; credit NASA, ESA, CSA, STScI). Lensing description from the record; the 4.6-billion-year lookback from the NASA Webb release page. Near-infrared image. ESA/CSA partners; CC BY 4.0."
+    },
+    "gameId": "name_that_space",
+    "prompt": "In this deep Webb image, many faint galaxies are stretched into thin arcs around a massive cluster of galaxies. What causes the arcs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Galaxy collisions"
+      },
+      {
+        "id": "b",
+        "text": "Telescope diffraction"
+      },
+      {
+        "id": "c",
+        "text": "Gravitational lensing"
+      },
+      {
+        "id": "d",
+        "text": "Spiral arm structure"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Colliding galaxies can be distorted, but they would not line up as arcs curving around the cluster.",
+      "b": "Diffraction makes the spiky patterns on bright stars, not curved, stretched galaxies.",
+      "c": "Correct: the cluster's mass bends light from galaxies far behind it, stretching and magnifying them into arcs.",
+      "d": "Spiral arms belong to individual galaxies and do not curve around a distant cluster."
+    },
+    "image": {
+      "path": "/astro/nts-0018-f132183e.webp",
+      "alt": "A deep field crowded with thousands of galaxies, with a bright white galaxy at the center and thin curved arcs of light around it.",
+      "revealedAlt": "Webb's First Deep Field: galaxy cluster SMACS 0723, whose mass lenses the light of more distant galaxies into arcs.",
+      "width": 1176,
+      "height": 1200,
+      "credit": "NASA, ESA, CSA, STScI",
+      "sourcePage": "https://images.nasa.gov/details/webb_first_deep_field",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "f132183e95268b9fba94d20e4430394533b9b6ebd5257f96b475b034cbeb7e11",
+      "bytes": 200308,
+      "modifications": "Resized from 1881x1920 to 1176x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0019",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "Galaxy collision",
+    "explanation": "These are the Antennae Galaxies, two once-normal spirals that have been colliding for a few hundred million years. The clash has ripped stars from both galaxies and triggered bursts of new star formation.",
+    "fact": "In wide-field images, long streamers of stars and gas flung out by this collision look like an insect's antennae, which gave the pair its name.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: the player must read the distorted shapes as an interaction; the options are plausible alternative explanations.",
+      "sources": [
+        {
+          "title": "NASA Hubble Sees Sparring Antennae Galaxies - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001327",
+          "accessedOn": "2026-12-21",
+          "section": "NASA Hubble Sees Sparring Antennae Galaxies",
+          "supportedClaims": [
+            "The Antennae Galaxies, NGC 4038 and NGC 4039, were once normal spirals and have spent a few hundred million years colliding; stars were ripped away and long streamers stretch into space, giving the name."
+          ]
+        },
+        {
+          "title": "28.2 Galaxy Mergers and Active Galactic Nuclei - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/28-2-galaxy-mergers-and-active-galactic-nuclei",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 28.2: Galaxy Mergers and Active Galactic Nuclei",
+          "supportedClaims": [
+            "Galaxy interactions pull out tidal tails of stars and trigger bursts of star formation."
+          ]
+        }
+      ],
+      "notes": "Image record GSFC_20171208_Archive_e001327 (credit NASA/European Space Agency). Collision description from the record; tidal tails and triggered star formation from OpenStax 28.2. ESA co-credit; CC BY 4.0."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This image shows a famous pair of galaxies with twisted shapes, dust lanes and bright pink star-forming clumps. What is happening here?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A chance alignment"
+      },
+      {
+        "id": "b",
+        "text": "Galaxy collision"
+      },
+      {
+        "id": "c",
+        "text": "A galaxy forming"
+      },
+      {
+        "id": "d",
+        "text": "A galactic jet"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "A chance alignment would show two normal, undistorted galaxies, not twisted and torn shapes.",
+      "b": "Correct: two spiral galaxies are colliding, which distorts them and sets off bursts of star formation.",
+      "c": "Young forming galaxies are seen mainly far away in the early universe, not as a nearby pair of mature spirals.",
+      "d": "A jet is a narrow beam shooting from a galaxy's core, not two tangled disks."
+    },
+    "image": {
+      "path": "/astro/nts-0019-5494e486.webp",
+      "alt": "Two tangled, distorted galaxies overlapping, with dark dust lanes and many bright pink and blue knots of glowing gas and stars.",
+      "revealedAlt": "The Antennae Galaxies (NGC 4038 and NGC 4039), a colliding pair, imaged by Hubble.",
+      "width": 1200,
+      "height": 1192,
+      "credit": "NASA/European Space Agency",
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001327",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "5494e486ae53e43a39a65d2a0944864dcc982ddc8c56b789009d258a56f62782",
+      "bytes": 253622,
+      "modifications": "Resized from 1280x1271 to 1200x1192 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0020",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "Elliptical galaxy",
+    "explanation": "Elliptical galaxies range from round to oval and show little structure, with little gas and dust and mostly older stars. M87 is a giant one, with a jet powered by its central supermassive black hole.",
+    "fact": "M87 holds several trillion stars and a family of roughly 15,000 globular star clusters.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-21",
+      "difficultyRationale": "Hard: classification from visible structure, with plausible galaxy and star-cluster types as alternatives.",
+      "sources": [
+        {
+          "title": "Messier 87 - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 87",
+          "supportedClaims": [
+            "M87 is an enormous elliptical galaxy with several trillion stars and about 15,000 globular clusters; Hubble shows a black-hole-powered jet."
+          ]
+        },
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxy Types: Elliptical Galaxies",
+          "supportedClaims": [
+            "Elliptical galaxies range from round to oval, usually contain little gas and dust, show little structure and have generally older stars."
+          ]
+        }
+      ],
+      "notes": "Image, credit and M87 facts from NASA Hubble Messier 87 page; elliptical galaxy properties from NASA Galaxy Types. ESA co-credit; CC BY 4.0."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This enormous galaxy shows no spiral arms or dust lanes, just a smooth glow brightest at the center, with a small bluish jet. What type of galaxy is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spiral galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Irregular galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Globular cluster"
+      },
+      {
+        "id": "d",
+        "text": "Elliptical galaxy"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "A spiral galaxy would show arms and dust lanes in its disk.",
+      "b": "An irregular galaxy has a patchy, shapeless look, not a smooth symmetrical glow.",
+      "c": "A globular cluster is a ball of stars within a galaxy, far too small to launch a jet from a supermassive black hole.",
+      "d": "Correct: a smooth, round-to-oval glow with little structure is an elliptical galaxy, here the giant M87."
+    },
+    "image": {
+      "path": "/astro/nts-0020-1dab6271.webp",
+      "alt": "A smooth, round yellowish-white glow that fades toward the edges, with a thin bluish streak near the bright center.",
+      "revealedAlt": "The giant elliptical galaxy Messier 87 and its black-hole-powered jet, imaged by Hubble.",
+      "width": 1200,
+      "height": 1188,
+      "credit": "NASA, ESA and the Hubble Heritage Team (STScI/AURA); Acknowledgment: P. Cote (Herzberg Institute of Astrophysics) and E. Baltz (Stanford University)",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "1dab6271563b4e4ead86cc69caf89ed4311160e1eeca28402a38a1642c7ee535",
+      "bytes": 50234,
+      "modifications": "Resized from 3854x3815 to 1200x1188 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  }
+]
