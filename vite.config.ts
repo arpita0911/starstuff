@@ -64,14 +64,14 @@ function pagesConfig(supabaseUrl: string | undefined): Plugin {
 /icons/*
   Cache-Control: public, max-age=86400
 `;
-  // Real files are served before this fallback by Cloudflare Pages; only unknown paths get the SPA.
-  const redirects = '/*    /index.html   200\n';
   return {
     name: 'starstuff-pages-config',
     apply: 'build',
+    // No _redirects: the SPA fallback comes from `not_found_handling` in wrangler.jsonc (Workers),
+    // or from Pages' default single-page behaviour when there is no 404.html. Cloudflare rejects
+    // a `/* /index.html 200` rule on Workers as an infinite loop.
     generateBundle() {
       this.emitFile({ type: 'asset', fileName: '_headers', source: headers });
-      this.emitFile({ type: 'asset', fileName: '_redirects', source: redirects });
     },
   };
 }

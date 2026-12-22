@@ -1,0 +1,490 @@
+// Name That Space batch 5 authoring (nts-0081..nts-0100), extension pack ext-20261222-1.
+// Images: originals retrieved per ../image-research.json and viewed on contact sheets after download.
+// Rejected: a Saturn north-pole view with no visible hexagon, a two-panel hexagon comparison, a Tethys
+// flyby coverage map, a Hoag's Object release image with the object's name printed on it (the unlabeled
+// rendition on the same page is used), and a coronal-hole image with a viewer watermark and labels.
+// Difficulty: Easy 81-86; Medium 87-95; Hard 96-100.
+// Correct option balance: a = 81,87,89,93,99; b = 82,88,90,94,97; c = 83,85,91,95,98; d = 84,86,92,96,100.
+import type { NtsDraft } from '../../../../../../scripts/research/build-batch.ts';
+
+const NASA_LICENSE = 'NASA media usage guidelines (generally not subject to U.S. copyright)';
+const NASA_LICENSE_URL = 'https://www.nasa.gov/nasa-brand-center/images-and-media/';
+const CCBY_LICENSE = 'CC BY 4.0 (ESA partner credit) with NASA media usage guidelines';
+const CCBY_URL = 'https://creativecommons.org/licenses/by/4.0/';
+const LIB = 'https://images.nasa.gov/details';
+
+export default [
+  {
+    id: 'nts-0081', d: 'easy', t: 'planetary', label: 'Great Red Spot',
+    prompt: 'Juno flew over this giant reddish oval of swirling clouds, a storm larger than Earth that has raged for hundreds of years. What is it?',
+    opts: ['Great Red Spot', 'Hurricane on Earth', 'Olympus Mons', 'Sunspot'], ans: 'a',
+    rat: {
+      a: 'Correct: Jupiter\'s Great Red Spot is a long-lived storm wider than Earth.',
+      b: 'Earth\'s hurricanes last days or weeks and are far smaller than our planet.',
+      c: 'Olympus Mons is a volcano on Mars, not a storm of clouds.',
+      d: 'A sunspot is a dark, cooler patch on the Sun, not a swirling cloud storm.',
+    },
+    img: {
+      alt: 'A large, salmon-colored oval of swirling clouds set within pale cream and tan bands curving across a giant planet.',
+      revealedAlt: 'Jupiter\'s Great Red Spot in true color, processed by citizen scientist Björn Jónsson from JunoCam data taken on July 10, 2017.',
+      credit: 'NASA/JPL-Caltech/SwRI/MSSS/Björn Jónsson', sourcePage: `${LIB}/PIA21775`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'The Great Red Spot is a huge high-pressure storm in Jupiter\'s atmosphere. It is so big that Earth could fit inside it.',
+    f: 'The Great Red Spot has been watched for more than 300 years.',
+    why: 'Easy: a giant, long-lived red storm is one of the best-known features in the solar system.',
+    notes: 'Image record PIA21775 (JunoCam true color, processed by citizen scientist Björn Jónsson per the description). Storm size and age from NASA Jupiter facts. The credit names the processor, not the feature. Different from the whole-Jupiter record (nts-0002).',
+    ev: [
+      { s: 'img-nts-0081', sec: 'PIA21775: Jupiter\'s Great Red Spot in True Color', claims: ['The image is a true-color JunoCam view of Jupiter\'s Great Red Spot, processed by a citizen scientist.'], q: ['This true-color image offers a natural color rendition of what the Great Red Spot'] },
+      { s: 'nasa-jupiter-facts', sec: 'Jupiter Facts', claims: ['The Great Red Spot is a storm bigger than Earth that has been observed for more than 300 years.'], q: ['Great Red Spot is a giant storm bigger than Earth', 'has been observed on the giant planet for more than 300 years'] },
+    ],
+  },
+  {
+    id: 'nts-0082', d: 'easy', t: 'planetary', label: 'Callisto',
+    prompt: 'Galileo photographed this dark moon of Jupiter, peppered with bright craters. It is the most heavily cratered object in the solar system. Which moon is it?',
+    opts: ['Io', 'Callisto', 'Europa', 'Titan'], ans: 'b',
+    rat: {
+      a: 'Io is yellow-orange and covered in volcanoes, with almost no craters.',
+      b: 'Correct: Callisto\'s old, dark surface is crowded with bright impact craters.',
+      c: 'Europa is smooth, bright ice with few craters.',
+      d: 'Titan orbits Saturn and is hidden under thick orange haze.',
+    },
+    img: {
+      alt: 'A round, dark brownish moon covered with countless bright white spots of different sizes.',
+      revealedAlt: 'Jupiter\'s moon Callisto from NASA\'s Galileo spacecraft, its dark surface scarred by bright impact craters.',
+      credit: 'NASA/JPL/DLR', sourcePage: `${LIB}/PIA03456`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'Callisto\'s surface is very old, so it has collected impacts for billions of years. Fresh craters dig up bright ice, which shows as white spots on the darker ground.',
+    f: 'Galileo data suggest Callisto may have an ocean hidden beneath its surface.',
+    why: 'Easy: the prompt names it as the most heavily cratered object; Io and Europa look very different.',
+    notes: 'Image record PIA03456 (Galileo). Most heavily cratered object and possible ocean from NASA Callisto overview. Credit neutral. Distinct from Ganymede (nts-0068) and Io (nts-0013).',
+    ev: [
+      { s: 'img-nts-0082', sec: 'PIA03456: Callisto', claims: ['Bright scars on a darker surface record a long history of impacts on Callisto, imaged by Galileo.'], q: ['Bright scars on a darker surface testify to a long history of impacts'] },
+      { s: 'nasa-callisto', sec: 'Callisto overview', claims: ['Callisto is the most heavily cratered object in the solar system and may have an ocean beneath its surface.'], q: ['Callisto is the most heavily cratered object in our solar system', 'ocean beneath its surface'] },
+    ],
+  },
+  {
+    id: 'nts-0083', d: 'easy', t: 'planetary', label: 'Olympus Mons',
+    prompt: 'A Viking orbiter photographed this giant volcano, ringed by cliffs and topped by a crater. It is the largest volcano in the solar system. What is it?',
+    opts: ['Mauna Kea', 'Mount Everest', 'Olympus Mons', 'Maat Mons'], ans: 'c',
+    rat: {
+      a: 'Mauna Kea is a large volcano in Hawaii, but it is on Earth and much smaller.',
+      b: 'Mount Everest is Earth\'s highest mountain, not a volcano, and far smaller.',
+      c: 'Correct: Olympus Mons on Mars is the largest volcano known in the solar system.',
+      d: 'Maat Mons is a large volcano on Venus, hidden under clouds and much smaller.',
+    },
+    img: {
+      alt: 'A view from orbit of a huge, gently sloped mountain with a cluster of craters at its summit, surrounded by a ring of steep cliffs on reddish-tan plains.',
+      revealedAlt: 'A color mosaic of Olympus Mons on Mars from the Viking 1 Orbiter, taken on June 22, 1978.',
+      credit: 'NASA/JPL', sourcePage: `${LIB}/PIA02982`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'Olympus Mons is a shield volcano built by flowing lava over a very long time. Mars has low gravity and no moving plates, so its volcanoes could grow enormous.',
+    f: 'Olympus Mons stands more than 25 miles (40 kilometers) tall, dwarfing Mount Everest.',
+    why: 'Easy: the prompt says outright that it is the largest volcano in the solar system.',
+    notes: 'Image record PIA02982 (Viking 1 mosaic). Height and largest volcano from NASA Mars facts. Credit neutral. Different from the Mars globe (nts-0003) and the Mars sunset (nts-0065).',
+    ev: [
+      { s: 'img-nts-0083', sec: 'PIA02982: Color Mosaic of Olympus Mons', claims: ['The mosaic shows Olympus Mons on Mars from the Viking 1 Orbiter.'], q: ['Color mosaic of Olympus Mons volcano on Mars from the Viking 1 Orbiter'] },
+      { s: 'nasa-mars-facts', sec: 'Mars Facts: The Largest Volcano', claims: ['Olympus Mons is the largest volcano in the solar system, more than 25 miles tall.'], q: ['Mars is home to the largest volcano in the solar system', 'Olympus Mons stands more than 25 miles'] },
+    ],
+  },
+  {
+    id: 'nts-0084', d: 'easy', t: 'solar', label: 'Solar flare',
+    prompt: 'A space observatory recorded this sudden, intense flash of light bursting from an active region on the Sun. What is the event called?',
+    opts: ['Solar eclipse', 'Sunspot', 'Transit of Venus', 'Solar flare'], ans: 'd',
+    rat: {
+      a: 'In a solar eclipse the Moon blocks the Sun; nothing blocks it here.',
+      b: 'A sunspot is a dark, cooler patch, while this is an intense burst of bright light.',
+      c: 'A transit of Venus shows a small black dot crossing the Sun.',
+      d: 'Correct: a solar flare is a sudden, powerful burst of light and energy from the Sun.',
+    },
+    img: {
+      alt: 'A close-up of the Sun\'s glowing golden-brown edge with looping bright strands; one spot blazes white with a bright vertical streak and spikes from the camera. A small date stamp sits in a corner.',
+      revealedAlt: 'A major solar flare on September 6, 2017, seen by NASA\'s Solar Dynamics Observatory; the vertical streak and spikes are instrument effects of the bright flash.',
+      credit: 'NASA/GSFC/Solar Dynamics Observatory', sourcePage: `${LIB}/PIA21949`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'Solar flares happen when tangled magnetic fields above sunspots suddenly release energy. The flash can disrupt radio signals on Earth.',
+    f: 'This flare was the largest of its decade and caused a strong radio blackout over Europe, Africa and the Atlantic Ocean.',
+    why: 'Easy: a sudden bright burst on the Sun is a flare; sunspots and transits look like dark marks.',
+    notes: 'Image record PIA21949 (SDO, September 6, 2017). The date stamp does not hint at the answer, and the instrument streak is disclosed. Facts from the image description. Distinct from the sunspot (nts-0045) and prominence (nts-0033) records.',
+    ev: [
+      { s: 'img-nts-0084', sec: 'PIA21949: Major Solar Flare', claims: ['A sunspot produced a powerful flare, the largest of the decade, which caused a strong shortwave radio blackout; the bright line is an instrument aberration.'], q: ['The flare was the largest solar flare of the last decade', 'created a strong shortwave radio blackout over Europe, Africa and the Atlantic Ocean', 'are aberrations in our instruments caused by the bright flash of the flare'] },
+    ],
+  },
+  {
+    id: 'nts-0085', d: 'easy', t: 'solar', label: 'Transit of Venus',
+    prompt: 'A small, perfectly round black dot is crossing the face of the Sun, apart from the scattered sunspots. This rare event was seen in 2012. What is it?',
+    opts: ['Moon in eclipse', 'Large sunspot', 'Transit of Venus', 'Comet passing the Sun'], ans: 'c',
+    rat: {
+      a: 'In an eclipse the Moon covers much or all of the Sun, not a tiny dot.',
+      b: 'Sunspots have ragged shapes with lighter edges; the round black dot is different.',
+      c: 'Correct: Venus passed directly between Earth and the Sun in June 2012.',
+      d: 'A comet would look fuzzy and would not form a sharp black disk.',
+    },
+    img: {
+      alt: 'The orange-white disk of the Sun with a few small dark spots scattered across it and one small, perfectly round black dot near the upper-left edge.',
+      revealedAlt: 'Venus crossing the face of the Sun on June 5, 2012, seen by NASA\'s Solar Dynamics Observatory.',
+      credit: 'NASA/SDO, HMI', sourcePage: `${LIB}/GSFC_20171208_Archive_e001742`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'A transit happens when a planet passes directly between Earth and the Sun. Venus looks like a small black dot because it is so far away.',
+    f: 'Transits of Venus come in pairs eight years apart; after 2004 and 2012, the next will not happen until 2117.',
+    why: 'Easy: a round black dot crossing the Sun is a transit; sunspots are the look-alike.',
+    notes: 'Image record GSFC_20171208_Archive_e001742 (SDO HMI). Credit "NASA/SDO, HMI" from the description. Pairing and 2117 from the description. Different from the Venus globe record (nts-0061).',
+    ev: [
+      { s: 'img-nts-0085', sec: 'NASA\'s SDO Satellite Captures 2012 Venus Transit', claims: ['SDO imaged the 2012 transit of Venus; transits occur in pairs eight years apart, and the next is in 2117.'], q: ['the transit of Venus across the face of the sun', 'This event happens in pairs eight years apart', 'the next will not happen until 2117'] },
+    ],
+  },
+  {
+    id: 'nts-0086', d: 'easy', t: 'planetary', label: 'Saturn\'s hexagon',
+    prompt: 'Cassini saw a six-sided jet stream circling the north pole of a ringed planet, with the rings in the background. Which feature is it?',
+    opts: ['Jupiter\'s Great Red Spot', 'Neptune\'s Great Dark Spot', 'Earth\'s ozone hole', 'Saturn\'s hexagon'], ans: 'd',
+    rat: {
+      a: 'The Great Red Spot is an oval storm near Jupiter\'s equator, not a six-sided polar pattern.',
+      b: 'Neptune\'s dark spot was an oval storm, and Neptune\'s rings are faint.',
+      c: 'The ozone hole is a thinning of a gas layer, not a visible cloud shape.',
+      d: 'Correct: Saturn has a six-sided jet stream around its north pole.',
+    },
+    img: {
+      alt: 'A black-and-white view looking down on a planet\'s pole, where a large six-sided band of clouds surrounds a swirl at the center; rings cut across the upper corner.',
+      revealedAlt: 'The hexagon-shaped jet stream around Saturn\'s north pole, with the rings in the background, seen by Cassini.',
+      credit: 'NASA/JPL-Caltech/Space Science Institute', sourcePage: `${LIB}/PIA14646`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'Saturn\'s hexagon is a jet stream of fast winds that follows a six-sided path around the north pole. Smaller storms dot the region inside it.',
+    f: 'Many smaller storms dot the polar region inside and around the hexagon.',
+    why: 'Easy: the six-sided shape and the rings make Saturn the only fit.',
+    notes: 'Image record PIA14646 (Cassini). Hexagon and polar storms from the image description. The credit is neutral. Different from the whole-Saturn record (nts-0001).',
+    ev: [
+      { s: 'img-nts-0086', sec: 'PIA14646: Hexagon and Rings', claims: ['Saturn\'s north polar hexagon is shown with smaller storms and the rings in the background.'], q: ['Saturn north polar hexagon basks in the Sun light', 'Many smaller storms dot the north polar region'] },
+    ],
+  },
+  {
+    id: 'nts-0087', d: 'medium', t: 'planetary', label: 'Deimos',
+    prompt: 'A Mars orbiter took these two views of a tiny, lumpy moon with a smooth, dusty surface. It is the smaller of Mars\'s two moons. Which moon is it?',
+    opts: ['Deimos', 'Phobos', 'Dactyl', 'Hyperion'], ans: 'a',
+    rat: {
+      a: 'Correct: Deimos is the smaller moon of Mars, with craters partly filled by dust.',
+      b: 'Phobos is the larger Martian moon and has a huge crater and long grooves.',
+      c: 'Dactyl is a tiny moon of the asteroid Ida, not of Mars.',
+      d: 'Hyperion is a spongy-looking moon of Saturn.',
+    },
+    img: {
+      alt: 'Two side-by-side views of the same small, lumpy, pale tan moon with a few soft craters, and a small scale bar.',
+      revealedAlt: 'Two views of Mars\'s moon Deimos from the HiRISE camera on Mars Reconnaissance Orbiter, in enhanced color.',
+      credit: 'NASA/JPL-Caltech/University of Arizona', sourcePage: `${LIB}/PIA11826`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'Deimos is only about 9 miles (15 kilometers) across. Dust has partly filled its craters, so it looks smoother than its bigger sibling Phobos.',
+    f: 'Deimos orbits Mars about once every 30 hours.',
+    why: 'Medium: you need to tell Deimos from Phobos, which was the answer to nts-0034.',
+    notes: 'Image record PIA11826 (HiRISE; two views of the same moon, disclosed in alt, with a scale bar that does not hint at the answer). Facts from NASA Deimos overview. Credit neutral.',
+    ev: [
+      { s: 'img-nts-0087', sec: 'PIA11826: Martian Moon Deimos in High Resolution', claims: ['The image shows Mars\'s moon Deimos in high resolution.'], q: ['Martian Moon Deimos in High Resolution'] },
+      { s: 'nasa-deimos', sec: 'Deimos overview', claims: ['Deimos is the smaller of Mars\'s two moons, orbits every 30 hours, and looks smoother because its craters are partly filled.'], q: ['Deimos is the smaller of Mars', 'Deimos orbits Mars every 30 hours', 'Deimos has a smoother appearance caused by the partial filling of some of its craters'] },
+    ],
+  },
+  {
+    id: 'nts-0088', d: 'medium', t: 'planetary', label: 'Martian dust devil',
+    prompt: 'From orbit, a spacecraft spotted this whirling column of dust casting a long, snake-like shadow across a dusty plain on another planet. What is it?',
+    opts: ['Volcanic eruption', 'Martian dust devil', 'Meteor impact', 'Geyser of water vapor'], ans: 'b',
+    rat: {
+      a: 'A volcanic eruption would come from a vent and leave lava, not a twisting dust column.',
+      b: 'Correct: dust devils are spinning columns of warm air that lift dust on Mars.',
+      c: 'A meteor impact would leave a crater, not a tall twisting plume and shadow.',
+      d: 'Geysers of vapor are seen on icy moons such as Enceladus, not on dusty plains.',
+    },
+    img: {
+      alt: 'A reddish-brown, textured plain seen from above, with a pale, twisting column of dust and its long, curving dark shadow.',
+      revealedAlt: 'A towering dust devil and its serpent-shaped shadow in Amazonis Planitia on Mars, seen by Mars Reconnaissance Orbiter.',
+      credit: 'NASA/JPL-Caltech/Univ. of Arizona', sourcePage: `${LIB}/PIA15116`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'Dust devils form when the ground heats the air above it, and the rising warm air starts to spin. On Mars they can be very tall and leave dark tracks where they strip away bright dust.',
+    f: 'This dust devil was seen on a late-spring afternoon in the Amazonis Planitia region of northern Mars.',
+    why: 'Medium: from above, the plume could be mistaken for an eruption; the long twisting shadow is the clue.',
+    notes: 'Image record PIA15116 (HiRISE). Location and setting from the image description; formation mechanism is general background. Credit neutral.',
+    ev: [
+      { s: 'img-nts-0088', sec: 'PIA15116: The Serpent Dust Devil of Mars', claims: ['A towering dust devil casts a serpentine shadow in Amazonis Planitia on a late-spring afternoon, seen by Mars Reconnaissance Orbiter.'], q: ['A towering dust devil casts a serpentine shadow over the Martian surface', 'late-spring afternoon in the Amazonis Planitia region of northern Mars'] },
+    ],
+  },
+  {
+    id: 'nts-0089', d: 'medium', t: 'planetary', label: 'Far side of the Moon',
+    prompt: 'A camera a million miles away caught the Moon passing in front of a sunlit Earth, showing the half of the Moon we never see from the ground. What are we looking at?',
+    opts: ['Far side of the Moon', 'Near side of the Moon', 'A lunar eclipse', 'Moon\'s shadow on Earth'], ans: 'a',
+    rat: {
+      a: 'Correct: from beyond the Moon, the camera saw the fully lit far side.',
+      b: 'The near side has large dark "seas"; this side has very few.',
+      c: 'In a lunar eclipse the Moon moves into Earth\'s shadow and turns dark red.',
+      d: 'The Moon itself sits in front of Earth here; its shadow would be a dark smudge on the clouds.',
+    },
+    img: {
+      alt: 'A blue Earth with white clouds and brown continents fills the frame; a gray, evenly lit Moon with few dark patches sits in front of it.',
+      revealedAlt: 'The Moon\'s far side crossing in front of Earth, seen by NASA\'s EPIC camera on the DSCOVR satellite about one million miles away.',
+      credit: 'NASA/NOAA', sourcePage: `${LIB}/GSFC_20171208_Archive_e000670`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'The Moon spins once for each orbit, so one side always faces Earth. To see the other side, a camera has to look from beyond the Moon, as this one did.',
+    f: 'People never saw the far side until a Soviet spacecraft flew past it in 1959.',
+    why: 'Medium: the familiar near side has big dark patches; you need to notice they are missing here.',
+    notes: 'Image record GSFC_20171208_Archive_e000670 (DSCOVR EPIC; credit "NASA/NOAA" from the description). The first far-side view is from NASA Moon facts. Distinct from the Moon (nts-0021) and Earth (nts-0004) records.',
+    ev: [
+      { s: 'img-nts-0089', sec: 'From a Million Miles Away, NASA Camera Shows Moon Crossing Face of Earth', claims: ['DSCOVR\'s EPIC camera captured the sunlit far side of the Moon crossing in front of Earth from one million miles away.'], q: ['shows the far side of the moon, illuminated by the sun'] },
+      { s: 'nasa-moon-facts', sec: 'Earth\'s Moon: Facts', claims: ['Humans first saw the lunar far side when a Soviet spacecraft flew past in 1959.'], q: ['see the lunar far side until a Soviet spacecraft flew past in 1959'] },
+    ],
+  },
+  {
+    id: 'nts-0090', d: 'medium', t: 'planetary', label: 'Cassini Division',
+    prompt: 'This view shows a dark gap separating a bright inner ring from a dimmer outer ring around a giant planet. The gap is nearly as wide as Mercury. What is it called?',
+    opts: ['Encke Gap', 'Cassini Division', 'Kirkwood gap', 'Roche limit'], ans: 'b',
+    rat: {
+      a: 'The Encke Gap is a much narrower gap near the outer edge of the A ring.',
+      b: 'Correct: the Cassini Division separates Saturn\'s bright B ring from the A ring.',
+      c: 'Kirkwood gaps are empty zones in the asteroid belt, not in planetary rings.',
+      d: 'The Roche limit is a distance inside which moons are torn apart, not a visible gap.',
+    },
+    img: {
+      alt: 'A black-and-white close-up of broad, curving planetary rings, with a wide dark band separating bright inner rings from fainter outer ones.',
+      revealedAlt: 'The Cassini Division between Saturn\'s B ring and A ring, photographed by the Cassini spacecraft.',
+      credit: 'NASA/JPL-Caltech/Space Science Institute', sourcePage: `${LIB}/PIA18365`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'The Cassini Division is a wide gap in Saturn\'s rings. It is not completely empty, just much thinner in ring material.',
+    f: 'It is named after Giovanni Domenico Cassini, who first saw it through a telescope in 1675.',
+    why: 'Medium: you need to know the name of the main gap in Saturn\'s rings; the Encke Gap is the close competitor.',
+    notes: 'Image record PIA18365 (Cassini). Width comparison from the description; the discovery fact is from OpenStax 12.5. The credit names the institute, not the gap, and it is distinct from the Saturn record (nts-0001).',
+    ev: [
+      { s: 'img-nts-0090', sec: 'PIA18365: The Great Divide', claims: ['The Cassini Division between the B and A rings is almost as wide as Mercury.'], q: ['the Cassini Division seen here between the bright B ring and dimmer A ring is almost as wide as the planet Mercury'] },
+      { s: 'ox-12-5', sec: 'OpenStax Astronomy 2e 12.5: Planetary Rings', claims: ['The Cassini Division lies between the A and B Rings and was first glimpsed by Cassini in 1675.'], q: ['Between the A and B Rings is a wide gap named the Cassini Division', 'who first glimpsed it through a telescope in 1675'] },
+    ],
+  },
+  {
+    id: 'nts-0091', d: 'medium', t: 'galaxies', label: 'Deep field of distant galaxies',
+    prompt: 'Webb stared at a tiny patch of sky for hours and found it packed with thousands of faint smudges of many colors, some stretched into arcs. What does this image show?',
+    opts: ['Globular star cluster', 'Open star cluster', 'Deep field of distant galaxies', 'Dusty nebula'], ans: 'c',
+    rat: {
+      a: 'A globular cluster is a dense ball of similar-looking stars, not thousands of different shapes.',
+      b: 'An open cluster holds a loose group of stars, not countless fuzzy galaxies.',
+      c: 'Correct: almost every smudge here is a whole galaxy, many very far away.',
+      d: 'A nebula is a cloud of glowing gas and dust; this field is mostly black with separate objects.',
+    },
+    img: {
+      alt: 'A black field crowded with thousands of tiny glowing shapes in white, orange and red, some stretched into thin arcs, plus a few bright stars with long spikes.',
+      revealedAlt: 'Webb\'s First Deep Field: galaxy cluster SMACS 0723 and thousands of more distant galaxies, some bent into arcs by gravitational lensing.',
+      credit: 'NASA, ESA, CSA, STScI', sourcePage: 'https://science.nasa.gov/asset/webb/webbs-first-deep-field-nircam-image/', license: CCBY_LICENSE, licenseUrl: CCBY_URL,
+    },
+    ex: 'A deep field is a long exposure of a small, dark patch of sky. Nearly every dot is a galaxy, and the faintest are so far away that we see them as they were billions of years ago.',
+    f: 'This was Webb\'s first deep field, centered on the galaxy cluster SMACS 0723.',
+    why: 'Medium: the image looks like a star field at first; the variety of shapes reveals galaxies.',
+    notes: 'Image from the NASA Webb asset page (NASA, ESA, CSA, STScI; CC BY). Facts from the same page. Credit neutral. The record asks about the deep field, not lensing, so it does not duplicate nts-0018; no lensing option is offered.',
+    ev: [
+      { s: 'webb-deep-field', sec: 'Webb\'s First Deep Field (NIRCam Image)', claims: ['Thousands of galaxies fill this near-infrared image of galaxy cluster SMACS 0723, with lensing distorting some.'], q: ['Thousands of galaxies flood this near-infrared image of galaxy cluster SMACS 0723'] },
+    ],
+  },
+  {
+    id: 'nts-0092', d: 'medium', t: 'stellar_physics', label: 'Reflection nebula',
+    prompt: 'This dusty cloud does not make its own light. It glows because its dust scatters light from a nearby star, like sunlight in our sky. What kind of nebula is it?',
+    opts: ['Emission nebula', 'Planetary nebula', 'Supernova remnant', 'Reflection nebula'], ans: 'd',
+    rat: {
+      a: 'Emission nebulae glow on their own because their gas is heated and energized by hot stars.',
+      b: 'A planetary nebula is a shell of gas pushed off by a dying star.',
+      c: 'A supernova remnant is debris from an exploded star.',
+      d: 'Correct: reflection nebulae shine with borrowed starlight scattered by dust.',
+    },
+    img: {
+      alt: 'Soft, billowing clouds of brown, pink and pale white dust with a few small reddish stars scattered through them.',
+      revealedAlt: 'A close-up of the Iris Nebula (Caldwell 4, NGC 7023), a reflection nebula in Cepheus, imaged by Hubble.',
+      credit: 'NASA & ESA', sourcePage: 'https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-4/', license: CCBY_LICENSE, licenseUrl: CCBY_URL,
+    },
+    ex: 'Reflection nebulae are clouds of tiny dust grains that scatter the light of a nearby star. Blue light scatters most, so they usually look bluish, like our daytime sky.',
+    f: 'This is the Iris Nebula, about 1,400 light-years away in Cepheus; its glowing "petals" stretch roughly 6 light-years across.',
+    why: 'Medium: you need to tell how a nebula shines; emission nebulae are the main competitor.',
+    notes: 'Image from the NASA Hubble Caldwell 4 page (credit "NASA & ESA" shown on that page; CC BY). Facts from the same page. Credit neutral.',
+    ev: [
+      { s: 'hubble-c4', sec: 'Caldwell 4', claims: ['Caldwell 4, the Iris Nebula, is a reflection nebula whose color comes from scattered light of its central star, 1,400 light-years away in Cepheus.'], q: ['is a reflection nebula', 'its color comes from the scattered light of its central star', 'Located some 1,400 light-years away from Earth', 'stretch roughly 6 light-years across'] },
+    ],
+  },
+  {
+    id: 'nts-0093', d: 'medium', t: 'planetary', label: 'Moon of an asteroid',
+    prompt: 'On its way to Jupiter, Galileo flew past this potato-shaped asteroid and found something no one expected, the tiny dot to its right. What is the dot?',
+    opts: ['Moon of an asteroid', 'A distant star', 'A comet', 'A broken piece of the spacecraft'], ans: 'a',
+    rat: {
+      a: 'Correct: the dot is Dactyl, a small moon orbiting the asteroid Ida.',
+      b: 'Stars are too faint to show in short exposures of a bright, sunlit asteroid.',
+      c: 'A comet would have a fuzzy head or a tail.',
+      d: 'Galileo stayed intact; the dot was a natural object in orbit.',
+    },
+    img: {
+      alt: 'A long, lumpy, cratered gray-tan asteroid on black space, with a very small round dot some distance to its right.',
+      revealedAlt: 'The asteroid Ida and its small moon Dactyl (the dot at right), in enhanced color from the Galileo spacecraft in 1993.',
+      credit: 'NASA/JPL', sourcePage: `${LIB}/PIA00069`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'Galileo\'s flyby of Ida in 1993 found the first known moon of an asteroid, named Dactyl. Watching a moon orbit lets scientists work out the mass of the body it circles.',
+    f: 'Dactyl is only about 1.5 kilometers across, smaller than many college campuses.',
+    why: 'Medium: the clue is the tiny companion; knowing that asteroids can have moons is the key.',
+    notes: 'Image record PIA00069 (Galileo, enhanced color). Discovery, size and mass measurement from OpenStax 13.1. The credit is neutral. Bennu (nts-0046) and Vesta (nts-0048) are other asteroid records but ask about different subjects.',
+    ev: [
+      { s: 'img-nts-0093', sec: 'PIA00069: Ida and Dactyl in Enhanced Color', claims: ['Galileo imaged asteroid Ida about 14 minutes before closest approach in August 1993.'], q: ['before its closest approach to asteroid 243 Ida on August 28, 1993'] },
+      { s: 'ox-13-1', sec: 'OpenStax Astronomy 2e 13.1: Asteroids', claims: ['The Galileo flyby of Ida discovered its moon Dactyl, about 1.5 km across, which allowed Ida\'s mass to be measured.'], q: ['The greatest surprise of the Galileo flyby of Ida was the discovery of a moon', 'smaller than many college campuses'] },
+    ],
+  },
+  {
+    id: 'nts-0094', d: 'medium', t: 'planetary', label: 'Aurora on Jupiter',
+    prompt: 'Hubble used ultraviolet light to catch this glowing blue ring over the north pole of the largest planet. What is the glow?',
+    opts: ['Lightning storm', 'Aurora on Jupiter', 'Ring system', 'Volcanic plume from Io'], ans: 'b',
+    rat: {
+      a: 'Lightning makes brief flashes in clouds, not a steady ring around the pole.',
+      b: 'Correct: Jupiter has powerful auroras around its magnetic poles.',
+      c: 'Jupiter\'s faint rings circle its equator, not its pole.',
+      d: 'Io\'s plumes rise from the moon itself, not from Jupiter\'s pole.',
+    },
+    img: {
+      alt: 'A banded planet with a large reddish oval storm; above its north pole glows a bright blue, ring-shaped light.',
+      revealedAlt: 'Ultraviolet auroras over Jupiter\'s north pole, combined with a visible-light view of the planet, from Hubble.',
+      credit: 'NASA, ESA, and J. Nichols (University of Leicester)', sourcePage: `${LIB}/GSFC_20171208_Archive_e000276`, license: CCBY_LICENSE, licenseUrl: CCBY_URL,
+    },
+    ex: 'Auroras happen when high-energy particles are guided by a planet\'s magnetic field into its atmosphere near the poles, where they make gas glow.',
+    f: 'Hubble watched these auroras to learn how they respond to changes in the solar wind.',
+    why: 'Medium: Earth\'s aurora is familiar, but you need to recognize the same process on Jupiter in ultraviolet light.',
+    notes: 'Image record GSFC_20171208_Archive_e000276 (Hubble; credit "NASA, ESA, and J. Nichols (University of Leicester)" from the description; CC BY because of ESA). Facts from the description. Distinct from the Earth aurora (nts-0015) and Great Red Spot (nts-0081) records.',
+    ev: [
+      { s: 'img-nts-0094', sec: 'Hubble Captures Vivid Auroras in Jupiter\'s Atmosphere', claims: ['Hubble studied ultraviolet auroras at Jupiter\'s poles; auroras form when high-energy particles enter the atmosphere near the magnetic poles; the program studied response to the solar wind.'], q: ['They are created when high-energy particles enter a planet', 'respond to different conditions in the solar wind'] },
+    ],
+  },
+  {
+    id: 'nts-0095', d: 'medium', t: 'planetary', label: 'Tethys',
+    prompt: 'Cassini photographed this bright, icy moon of Saturn, crossed by a long canyon. Its features are named after characters from Homer\'s "Odyssey". Which moon is it?',
+    opts: ['Mimas', 'Enceladus', 'Tethys', 'Iapetus'], ans: 'c',
+    rat: {
+      a: 'Mimas has one giant crater that dominates its face, not a long canyon.',
+      b: 'Enceladus is famous for geysers and fresh, crack-lined ice in its south.',
+      c: 'Correct: Tethys has the huge crater Odysseus and the long canyon Ithaca Chasma.',
+      d: 'Iapetus is two-toned, with one dark side and one bright side.',
+    },
+    img: {
+      alt: 'A pale gray, cratered icy moon lit from one side, with a long valley curving across its surface.',
+      revealedAlt: 'Saturn\'s moon Tethys seen by Cassini, showing craters and part of the great canyon Ithaca Chasma.',
+      credit: 'NASA/JPL/Space Science Institute', sourcePage: `${LIB}/PIA08291`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'Tethys is made mostly of water ice. Its giant canyon, Ithaca Chasma, runs most of the way from pole to pole.',
+    f: 'Ithaca Chasma is about 62 miles wide and 1,200 miles long.',
+    why: 'Medium: Saturn\'s icy moons look alike, and the "Odyssey" names are the deciding clue.',
+    notes: 'Image record PIA08291 (Cassini). Odyssey naming from OpenStax 7.1 and the canyon from NASA Tethys overview. Credit neutral. Mimas (nts-0047), Enceladus (nts-0027) and Iapetus (nts-0039) are distractors only.',
+    ev: [
+      { s: 'nasa-tethys', sec: 'Tethys overview', claims: ['Tethys has the crater Odysseus and the valley Ithaca Chasma, about 62 miles wide and 1,200 miles long, and is mostly water ice.'], q: ['a valley called Ithaca Chasma', 'It is 62 miles wide', 'water ice plus a small amount of rock'] },
+      { s: 'ox-7-1', sec: 'OpenStax Astronomy 2e 7.1: Overview of Our Planetary System', claims: ['On Tethys, features are named after characters and places in Homer\'s Odyssey.'], q: ['all the features are named after characters and places in Homer'] },
+    ],
+  },
+  {
+    id: 'nts-0096', d: 'hard', t: 'planetary', label: 'Pan',
+    prompt: 'Cassini took these two views of a tiny moon with a sharp ridge around its middle, like a ravioli. It orbits inside a gap in Saturn\'s rings. Which moon is it?',
+    opts: ['Mimas', 'Hyperion', 'Phobos', 'Pan'], ans: 'd',
+    rat: {
+      a: 'Mimas is large and round, with one giant crater.',
+      b: 'Hyperion looks like a sponge and does not orbit within the rings.',
+      c: 'Phobos is a lumpy moon of Mars, with no equatorial ridge.',
+      d: 'Correct: Pan orbits within a gap in Saturn\'s A ring and gathered ring material around its equator.',
+    },
+    img: {
+      alt: 'Two side-by-side views of a small, pale moon shaped like a flattened dumpling, with a sharp ridge wrapped around its middle.',
+      revealedAlt: 'Two views of Saturn\'s moon Pan, its northern and southern hemispheres, from Cassini\'s closest flyby on March 7, 2017.',
+      credit: 'NASA/JPL-Caltech/Space Science Institute', sourcePage: `${LIB}/PIA21436`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'Pan sweeps clear a gap in Saturn\'s A ring. Scientists think it formed within the rings, with ring material collecting into its odd ridge.',
+    f: 'Pan is the innermost of Saturn\'s known moons and stirs up wave-like "wakes" in the ring material on either side of its gap.',
+    why: 'Hard: a small, rarely shown moon; its ridge and the ring gap are the only clues.',
+    notes: 'Image record PIA21436 (Cassini, two views of the same moon, disclosed in alt). Formation within the rings from the description; innermost moon and wakes from NASA Pan overview. Credit neutral.',
+    ev: [
+      { s: 'img-nts-0096', sec: 'PIA21436: Pan', claims: ['Cassini passed within 15,300 miles of Pan on March 7, 2017; scientists think Pan formed within Saturn\'s rings.'], q: ['Cassini imaging scientists think that Pan formed within Saturn'] },
+      { s: 'nasa-pan', sec: 'Pan overview', claims: ['Pan is Saturn\'s innermost known moon and creates wakes in the ring material on either side of its gap.'], q: ['Pan, the innermost of Saturn', 'Pan creates stripes, called "wakes," in the ring material on either side of it'] },
+    ],
+  },
+  {
+    id: 'nts-0097', d: 'hard', t: 'stellar_physics', label: 'Eta Carinae',
+    prompt: 'Hubble imaged two huge billowing lobes of gas thrown off in a giant eruption in the 1840s by one of the most massive stars known. Which star is it?',
+    opts: ['Betelgeuse', 'Eta Carinae', 'Sirius', 'Polaris'], ans: 'b',
+    rat: {
+      a: 'Betelgeuse is a red supergiant, but it has no huge pair of bright lobes.',
+      b: 'Correct: Eta Carinae\'s 1840s eruption blew out the two-lobed cloud.',
+      c: 'Sirius is a bright nearby star with no surrounding nebula.',
+      d: 'Polaris, the North Star, is not surrounded by twin lobes of ejected gas.',
+    },
+    img: {
+      alt: 'Two large, puffy orange and pink lobes of gas bulging out on either side of a brilliant white center, with a thin disk between them, against reddish clouds.',
+      revealedAlt: 'The massive star Eta Carinae and its two-lobed cloud from the 1840s eruption, imaged by Hubble.',
+      credit: 'NASA, ESA and the Hubble SM4 ERO Team', sourcePage: `${LIB}/PIA20294`, license: CCBY_LICENSE, licenseUrl: CCBY_URL,
+    },
+    ex: 'Eta Carinae is a giant star at least 100 times the Sun\'s mass. In the 1840s it erupted and threw off the gas that now forms the two lobes.',
+    f: 'Astronomers still cannot fully explain what caused Eta Carinae\'s great eruption.',
+    why: 'Hard: you need to link the twin-lobed cloud and the 1840s eruption to the right star.',
+    notes: 'Image record PIA20294 (Hubble WFPC2; credit "NASA, ESA and the Hubble SM4 ERO Team"; CC BY because of ESA). Mass from OpenStax 22.5; the eruption from the description. Credit neutral. Distinct from the Carina Nebula (nts-0011).',
+    ev: [
+      { s: 'img-nts-0097', sec: 'PIA20294: WFPC2 Image of the Variable Star Eta Carinae', claims: ['Astronomers cannot yet explain the titanic eruption of Eta Carinae in the 1840s.'], q: ['Astronomers cannot yet explain what caused the titanic eruption of star Eta Carinae in the 1840s'] },
+      { s: 'ox-22-5', sec: 'OpenStax Astronomy 2e 22.5: The Evolution of More Massive Stars', claims: ['Eta Carinae, with at least 100 solar masses, is one of the most massive stars known.'], q: ['With a mass at least 100 times that of the Sun, the hot supergiant Eta Carinae is one of the most massive stars known'] },
+    ],
+  },
+  {
+    id: 'nts-0098', d: 'hard', t: 'galaxies', label: 'Ring galaxy',
+    prompt: 'Hubble photographed this galaxy: a nearly perfect ring of hot blue stars around a round yellow core, with a dark gap between them. What kind of galaxy is it?',
+    opts: ['Barred spiral galaxy', 'Elliptical galaxy', 'Ring galaxy', 'Edge-on spiral galaxy'], ans: 'c',
+    rat: {
+      a: 'A barred spiral has a straight bar of stars and arms, not a detached ring.',
+      b: 'An elliptical galaxy is a smooth oval with no ring.',
+      c: 'Correct: this is Hoag\'s Object, a rare ring galaxy.',
+      d: 'An edge-on spiral looks like a thin line, not a circle.',
+    },
+    img: {
+      alt: 'A bright yellow ball at the center surrounded by a separate, nearly perfect ring of blue stars, with a dark gap between them, against black space with a few tiny galaxies.',
+      revealedAlt: 'Hoag\'s Object, a ring galaxy about 120,000 light-years across, imaged by Hubble.',
+      credit: 'NASA and The Hubble Heritage Team (STScI/AURA); Acknowledgment: Ray A. Lucas (STScI/AURA)', sourcePage: 'https://science.nasa.gov/asset/hubble/ring-of-hot-blue-stars-pinwheels-around-yellow-nucleus-of-hoags-object-galaxy/', license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'Hoag\'s Object has a ring of young blue stars around an older yellow core. Astronomers still debate how it formed; unlike many ring galaxies, it shows no sign of a galaxy that crashed through it.',
+    f: 'The whole galaxy is about 120,000 light-years wide, slightly larger than the Milky Way.',
+    why: 'Hard: ring galaxies are rare; the Cartwheel (nts-0052) formed by collision, while this one has no visible intruder.',
+    notes: 'Image from the NASA Hubble asset page; the unlabeled rendition on that page is used because the release version prints the name. NASA license (no ESA credit). Facts from the asset page and the "A Wheel within a Wheel" article. Credit names people, not the galaxy.',
+    ev: [
+      { s: 'hubble-hoag', sec: 'Ring of Hot Blue Stars Pinwheels Around Yellow Nucleus of Hoag\'s Object Galaxy', claims: ['Hubble imaged the ring galaxy Hoag\'s Object, about 120,000 light-years wide, with no sign of a second galaxy that might have formed the ring.'], q: ['The entire galaxy is about 120,000 light-years wide, which is slightly larger than our Milky Way Galaxy', 'there is no sign of the second galaxy'] },
+      { s: 'hubble-hoag2', sec: 'A Wheel within a Wheel', claims: ['A nearly perfect ring of blue stars circles the yellow nucleus of Hoag\'s Object.'], q: ['the yellow nucleus of an unusual galaxy known as Hoag'] },
+    ],
+  },
+  {
+    id: 'nts-0099', d: 'hard', t: 'planetary', label: 'Hematite spheres on Mars',
+    prompt: 'A rover\'s microscope camera found many tiny gray balls, nicknamed "blueberries", lying in the soil. They are rich in a mineral that forms in water. What are they?',
+    opts: ['Hematite spheres on Mars', 'Hailstones on Earth', 'Volcanic bombs on Io', 'Ice pellets on Europa'], ans: 'a',
+    rat: {
+      a: 'Correct: Opportunity found hematite-rich spheres on Mars, a sign of past water.',
+      b: 'Hail would melt; a rover\'s microscope was studying soil, not weather.',
+      c: 'No rover has visited Io.',
+      d: 'No rover has landed on Europa.',
+    },
+    img: {
+      alt: 'A black-and-white mosaic of a soil surface scattered with many small, smooth, round balls of different sizes.',
+      revealedAlt: 'Hematite-rich "blueberry" spheres in Martian soil at Meridiani Planum, imaged up close by the Opportunity rover\'s microscopic imager.',
+      credit: 'NASA/JPL/Cornell/USGS', sourcePage: `${LIB}/PIA05273`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'Opportunity found these small spheres at Meridiani Planum. They contain hematite, a mineral that forms in watery environments, so they helped show that the area was once wet.',
+    f: 'The same rocks held chemical signs of evaporation, suggesting a shallow salty lake there long ago.',
+    why: 'Hard: you need to connect the "blueberries" nickname and water-formed mineral to Opportunity on Mars.',
+    notes: 'Image record PIA05273 (Opportunity microscopic imager mosaic). Hematite and water from OpenStax 10.5. The credit names institutions. This is the fourth Mars-related record in the pack but on a distinct subject (soil minerals).',
+    ev: [
+      { s: 'img-nts-0099', sec: 'PIA05273: "Berries" on the Ground', claims: ['The mosaic shows round, blueberry-shaped formations in Martian soil at Meridiani Planum from Opportunity\'s microscopic imager.'], q: ['round, blueberry-shaped formations in the martian soil'] },
+      { s: 'ox-10-5', sec: 'OpenStax Astronomy 2e 10.5: Divergent Planetary Evolution', claims: ['Small hematite-rich spheres, nicknamed "blueberries", formed in watery environments; the rocks also suggested a shallow salty lake.'], q: ['small spheres that were rich in the mineral hematite, which forms only in watery environments', 'suggesting there had been a shallow salty lake in that location'] },
+    ],
+  },
+  {
+    id: 'nts-0100', d: 'hard', t: 'solar', label: 'Coronal holes',
+    prompt: 'In ultraviolet light, two large dark patches appear in the Sun\'s glowing outer atmosphere. They are regions of thin, cooler gas where the solar wind streams out. What are they?',
+    opts: ['Sunspots', 'Solar flares', 'Planet transits', 'Coronal holes'], ans: 'd',
+    rat: {
+      a: 'Sunspots are small dark spots on the visible surface, not huge dark areas in the outer atmosphere.',
+      b: 'Flares are bright bursts, not dark patches.',
+      c: 'A transiting planet appears as a small, perfectly round black dot.',
+      d: 'Correct: coronal holes are thin, dark regions of the corona where magnetic field lines open into space.',
+    },
+    img: {
+      alt: 'The Sun in golden ultraviolet light, its disk covered with bright loops, with a long dark patch near the top and a large dark patch at the bottom.',
+      revealedAlt: 'Two coronal holes, one near the south pole and a long, narrow one toward the north, seen by NASA\'s Solar Dynamics Observatory on March 16, 2015.',
+      credit: 'NASA/Goddard/SDO', sourcePage: `${LIB}/GSFC_20171208_Archive_e000759`, license: NASA_LICENSE, licenseUrl: NASA_LICENSE_URL,
+    },
+    ex: 'Coronal holes are lower-density regions of the Sun\'s corona. Their magnetic field lines open out into space, letting the solar wind flow out freely.',
+    f: 'The large hole near the south pole covered about 6 to 8 percent of the Sun\'s surface, one of the largest polar holes seen in decades.',
+    why: 'Hard: dark patches on the Sun suggest sunspots, but these are large dark areas in the outer atmosphere.',
+    notes: 'Image record GSFC_20171208_Archive_e000759 (SDO; credit "NASA/Goddard/SDO" from the description). Facts from the description and NASA Sun facts. Credit neutral. Distinct from the sunspot (nts-0045) and flare (nts-0084) records.',
+    ev: [
+      { s: 'img-nts-0100', sec: 'Two Coronal Holes on the Sun Viewed by SDO', claims: ['SDO showed two coronal holes on March 16, 2015; the southern one covered about 6 to 8 percent of the solar surface.'], q: ['which clearly shows two dark patches, known as coronal holes', 'covers an estimated 6- to 8-percent of the total solar surface'] },
+      { s: 'nasa-sun-facts', sec: 'Sun Facts: Key Sun Features', claims: ['A coronal hole is a low-density patch of the Sun\'s atmosphere that looks dark in ultraviolet views.'], q: ['A coronal hole is a patch of the Sun', 'In ultraviolet views of the Sun, coronal holes appear as dark splotches'] },
+    ],
+  },
+] satisfies NtsDraft[];

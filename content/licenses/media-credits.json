@@ -718,5 +718,185 @@
     "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
     "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
     "modifications": "Resized from 1024x1024 to 1024x1024 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0081",
+    "path": "/astro/nts-0081-4359c67d.webp",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS/Björn Jónsson",
+    "sourcePage": "https://images.nasa.gov/details/PIA21775",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 1620x1440 to 1200x1067 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0082",
+    "path": "/astro/nts-0082-77368b25.webp",
+    "credit": "NASA/JPL/DLR",
+    "sourcePage": "https://images.nasa.gov/details/PIA03456",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 740x753 to 740x753 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0083",
+    "path": "/astro/nts-0083-1e88c87e.webp",
+    "credit": "NASA/JPL",
+    "sourcePage": "https://images.nasa.gov/details/PIA02982",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 1124x1040 to 1124x1040 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0084",
+    "path": "/astro/nts-0084-5109b475.webp",
+    "credit": "NASA/GSFC/Solar Dynamics Observatory",
+    "sourcePage": "https://images.nasa.gov/details/PIA21949",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 1800x1800 to 1200x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0085",
+    "path": "/astro/nts-0085-933674b1.webp",
+    "credit": "NASA/SDO, HMI",
+    "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001742",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0086",
+    "path": "/astro/nts-0086-235c17ea.webp",
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "sourcePage": "https://images.nasa.gov/details/PIA14646",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 1016x1016 to 1016x1016 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0087",
+    "path": "/astro/nts-0087-c1ab7393.webp",
+    "credit": "NASA/JPL-Caltech/University of Arizona",
+    "sourcePage": "https://images.nasa.gov/details/PIA11826",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 1505x772 to 1200x616 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0088",
+    "path": "/astro/nts-0088-44170187.webp",
+    "credit": "NASA/JPL-Caltech/Univ. of Arizona",
+    "sourcePage": "https://images.nasa.gov/details/PIA15116",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 2093x1389 to 1200x796 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0089",
+    "path": "/astro/nts-0089-11c5255f.webp",
+    "credit": "NASA/NOAA",
+    "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000670",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0090",
+    "path": "/astro/nts-0090-de738c0e.webp",
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "sourcePage": "https://images.nasa.gov/details/PIA18365",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 1020x1020 to 1020x1020 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0091",
+    "path": "/astro/nts-0091-aae2f801.webp",
+    "credit": "NASA, ESA, CSA, STScI",
+    "sourcePage": "https://science.nasa.gov/asset/webb/webbs-first-deep-field-nircam-image/",
+    "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Resized from 1960x2000 to 1176x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0092",
+    "path": "/astro/nts-0092-1be31738.webp",
+    "credit": "NASA & ESA",
+    "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-4/",
+    "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Resized from 1280x1240 to 1200x1163 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0093",
+    "path": "/astro/nts-0093-c45ca26d.webp",
+    "credit": "NASA/JPL",
+    "sourcePage": "https://images.nasa.gov/details/PIA00069",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 905x655 to 905x655 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0094",
+    "path": "/astro/nts-0094-9d0bb01d.webp",
+    "credit": "NASA, ESA, and J. Nichols (University of Leicester)",
+    "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000276",
+    "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Resized from 1920x1913 to 1200x1196 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0095",
+    "path": "/astro/nts-0095-afaa6e5a.webp",
+    "credit": "NASA/JPL/Space Science Institute",
+    "sourcePage": "https://images.nasa.gov/details/PIA08291",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 554x577 to 554x577 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0096",
+    "path": "/astro/nts-0096-7f01b5bf.webp",
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "sourcePage": "https://images.nasa.gov/details/PIA21436",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 535x357 to 535x357 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0097",
+    "path": "/astro/nts-0097-e1a4cde2.webp",
+    "credit": "NASA, ESA and the Hubble SM4 ERO Team",
+    "sourcePage": "https://images.nasa.gov/details/PIA20294",
+    "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Resized from 738x726 to 738x726 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0098",
+    "path": "/astro/nts-0098-1e536541.webp",
+    "credit": "NASA and The Hubble Heritage Team (STScI/AURA); Acknowledgment: Ray A. Lucas (STScI/AURA)",
+    "sourcePage": "https://science.nasa.gov/asset/hubble/ring-of-hot-blue-stars-pinwheels-around-yellow-nucleus-of-hoags-object-galaxy/",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 1521x1489 to 1200x1175 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0099",
+    "path": "/astro/nts-0099-6d83c115.webp",
+    "credit": "NASA/JPL/Cornell/USGS",
+    "sourcePage": "https://images.nasa.gov/details/PIA05273",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 2058x1092 to 1200x637 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+  },
+  {
+    "id": "nts-0100",
+    "path": "/astro/nts-0100-0bffd65b.webp",
+    "credit": "NASA/Goddard/SDO",
+    "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000759",
+    "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized from 1920x1845 to 1200x1153 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
   }
 ]

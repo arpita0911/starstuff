@@ -1,0 +1,14 @@
+{
+  "id": "ext-20261222-1",
+  "version": 1,
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "games": {
+    "cosmic_mystery": { "easy": 0, "medium": 0, "hard": 0 },
+    "name_that_space": { "easy": 24, "medium": 36, "hard": 20 },
+    "fact_or_fiction": { "easy": 0, "medium": 0, "hard": 0 },
+    "space_trivia": { "easy": 0, "medium": 0, "hard": 0 },
+    "starspell": { "easy": 0, "medium": 0, "hard": 0 }
+  },
+  "dictionaryVersion": "guesses-v1"
+}

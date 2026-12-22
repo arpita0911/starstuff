@@ -137,7 +137,7 @@ Check the function logs after 19:00 IST: `skipped`, `sent`, `failed`, `removed`.
 
 ## 9. Frontend PWA (Cloudflare Pages, free plan)
 
-The app is a static build (`dist/`) with no server of its own. Cloudflare Pages is the documented host; any static host that applies `_headers` and `_redirects` the same way also works. Nothing here has been deployed yet.
+The app is a static build (`dist/`) with no server of its own. Cloudflare Pages is the documented host; any static host that applies `_headers` and falls back to `index.html` for unknown paths also works. Nothing here has been deployed yet.
 
 1. **Build-time values (public only).** Set these as Pages *build* environment variables, or in `.env.production.local` for a local build. Never put a service key, VAPID private key or cron secret in a `VITE_` variable.
    - `VITE_SUPABASE_URL`: `https://<project-ref>.supabase.co`
@@ -148,7 +148,7 @@ The app is a static build (`dist/`) with no server of its own. Cloudflare Pages 
    - **Pages (older dashboards):** Framework preset: none. Build command: `npm ci && npm run build`. Output directory: `dist`. Node version: `22`, matching `.nvmrc`.
 3. **What the build emits.**
    - `dist/_headers`: CSP with `connect-src 'self' <exact Supabase origin>`, `nosniff`, `Referrer-Policy: no-referrer`, `X-Frame-Options: DENY` and a restrictive `Permissions-Policy`. `index.html`, `sw.js` and the manifest are `no-cache`; hashed `/assets/*` and `/astro/*` are immutable.
-   - `dist/_redirects`: SPA fallback (`/* /index.html 200`).
+   - No `_redirects` file. Cloudflare rejects `/* /index.html 200` on Workers as an infinite loop (code 100324). The SPA fallback comes from `not_found_handling` in `wrangler.jsonc`, or on Pages from its default single-page behaviour.
    - The 20 Name That Space photos are served from `/astro/` but are **not** precached. The app downloads and SHA-256-verifies them into IndexedDB for the 14-day window.
 4. **Allow the origin in the Edge Function.** Add the exact Pages origin, for example `https://starstuff.pages.dev` (plus any custom domain), to `ALLOWED_ORIGINS`: `supabase secrets set ALLOWED_ORIGINS=https://<your-origin>`. Then redeploy `game-api` with the command from section 4.
 5. **Auth URL settings.** In Authentication → URL Configuration, set the Site URL to the Pages origin. Sign-up stays disabled (section 2).
