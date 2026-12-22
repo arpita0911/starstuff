@@ -85,7 +85,7 @@
   gap: 2px;
   margin: 0 calc(var(--pad-x) * -1);
   padding: var(--space-3) var(--pad-x) calc(var(--space-2) + var(--safe-bottom));
-  background: linear-gradient(180deg, rgba(20, 19, 32, 0), rgba(20, 19, 32, 0.94) 30%);
+  background: var(--bg-deep);
 }
 
 /* Reveal answer: quiet, secondary, always reachable (44px target). */
@@ -161,7 +161,7 @@
   gap: 12px;
   padding: 12px 14px;
   border-radius: 16px;
-  background: linear-gradient(160deg, #262d47, #20243a);
+  background: #232841;
   border: 1px solid rgba(124, 103, 122, 0.35);
   font-size: 16px;
   line-height: 1.5;
@@ -365,7 +365,7 @@
   margin: 0;
   padding: 18px 16px 18px 18px;
   border-radius: var(--radius-panel);
-  background: linear-gradient(160deg, #2b2840, #20233a);
+  background: #26253d;
   border: 1px solid rgba(124, 103, 122, 0.35);
   font-size: 18px;
   line-height: 1.45;
@@ -380,7 +380,7 @@
   bottom: 18px;
   width: 3px;
   border-radius: 0 3px 3px 0;
-  background: linear-gradient(var(--primary), var(--rose-muted));
+  background: var(--primary);
 }
 
 @media (max-width: 359px) {

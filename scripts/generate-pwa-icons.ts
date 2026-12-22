@@ -35,8 +35,7 @@ function mark(): string {
 function iconSvg(scale: number, background = true): string {
   const s = (512 / 400) * scale;
   const bg = background
-    ? `<defs><radialGradient id="g" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#2A2440"/><stop offset="1" stop-color="${BG}"/></radialGradient></defs>
-       <rect width="512" height="512" fill="url(#g)"/>`
+    ? `<rect width="512" height="512" fill="${BG}"/>`
     : '';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">${bg}
     <g transform="translate(256 256) scale(${s.toFixed(4)})">${mark()}</g></svg>`;

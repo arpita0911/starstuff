@@ -244,7 +244,7 @@
   min-height: 136px;
   padding: 12px 12px 12px 14px;
   border-radius: var(--radius-card);
-  background: linear-gradient(155deg, var(--g-a), var(--g-b) 70%);
+  background: color-mix(in srgb, var(--g-a), var(--g-b));
   border: 1px solid rgba(255, 224, 230, 0.08);
   box-shadow: inset 0 1px 0 rgba(255, 224, 230, 0.06);
   color: var(--text);
@@ -261,7 +261,6 @@
   width: 90%;
   height: 110%;
   border-radius: 50%;
-  background: radial-gradient(closest-side, var(--g-glow), transparent);
   pointer-events: none;
 }
 
@@ -456,8 +455,7 @@
 /* ---------------------------------------------------------------- skeleton / empty */
 .skeleton {
   border-radius: var(--radius-card);
-  background: linear-gradient(90deg, rgba(48, 42, 64, 0.6), rgba(58, 53, 75, 0.85), rgba(48, 42, 64, 0.6));
-  background-size: 200% 100%;
+  background: rgba(53, 47, 69, 0.75);
   animation: shimmer 1.6s linear infinite;
 }
 
@@ -579,9 +577,9 @@
 select.input {
   appearance: none;
   padding-right: 40px;
-  background-image: linear-gradient(45deg, transparent 50%, var(--text-muted) 50%), linear-gradient(135deg, var(--text-muted) 50%, transparent 50%);
-  background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%;
-  background-size: 5px 5px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M0 0h10L5 6z' fill='%23d1c4d6'/%3E%3C/svg%3E");
+  background-position: calc(100% - 15px) 50%;
+  background-size: 10px 6px;
   background-repeat: no-repeat;
 }
 
@@ -817,7 +815,7 @@ dialog.dialog.wide {
   margin-top: var(--space-2);
   padding: var(--space-4);
   border-radius: var(--radius-panel);
-  background: linear-gradient(170deg, #2a2540, #221f31 60%);
+  background: #262236;
   border: 1px solid var(--border);
   display: grid;
   gap: 14px;
@@ -832,11 +830,6 @@ dialog.dialog.wide {
   width: 200px;
   height: 200px;
   border-radius: 50%;
-  background: radial-gradient(closest-side, rgba(177, 139, 154, 0.2), transparent);
-}
-
-.result-panel.o-won::before {
-  background: radial-gradient(closest-side, rgba(143, 207, 182, 0.16), transparent);
 }
 
 .result-panel.o-revealed {
@@ -1199,7 +1192,7 @@ a.day-row:hover {
   border-radius: 12px;
   display: grid;
   place-items: center;
-  background: linear-gradient(155deg, var(--g-a), var(--g-b));
+  background: color-mix(in srgb, var(--g-a), var(--g-b));
   border: 1px solid rgba(255, 224, 230, 0.07);
 }
 
@@ -1359,7 +1352,7 @@ a.day-row:hover {
   --c-b: #1d1b2c;
   overflow: hidden;
   border-radius: var(--radius-panel);
-  background: linear-gradient(170deg, var(--c-a), var(--c-b) 65%);
+  background: color-mix(in srgb, var(--c-a), var(--c-b));
   border: 1px solid rgba(255, 224, 230, 0.09);
   box-shadow: inset 0 1px 0 rgba(255, 224, 230, 0.06);
 }
@@ -1382,7 +1375,6 @@ a.day-row:hover {
 .discovery-art {
   height: clamp(116px, 30vw, 150px);
   border-bottom: 1px solid rgba(255, 224, 230, 0.06);
-  background: radial-gradient(70% 120% at 50% 50%, rgba(177, 139, 154, 0.16), transparent 70%);
 }
 
 .topic-art {
@@ -1598,7 +1590,7 @@ dialog.date-dialog {
   gap: var(--space-4);
   padding: var(--space-5) var(--space-4) var(--space-4);
   border-radius: var(--radius-panel);
-  background: linear-gradient(165deg, var(--g-a), var(--g-b) 75%);
+  background: color-mix(in srgb, var(--g-a), var(--g-b));
   border: 1px solid rgba(255, 224, 230, 0.08);
   animation: reveal 320ms var(--ease-out) both;
 }
@@ -1612,7 +1604,6 @@ dialog.date-dialog {
   width: 70%;
   height: 70%;
   border-radius: 50%;
-  background: radial-gradient(closest-side, var(--g-glow), transparent);
 }
 
 .accuracy-orb {
@@ -1860,7 +1851,6 @@ dialog.date-dialog {
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  background: radial-gradient(circle at 50% 45%, rgba(177, 139, 154, 0.22), rgba(87, 73, 99, 0.08) 55%, transparent 70%);
 }
 
 .login-mark svg {

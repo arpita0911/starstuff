@@ -47,9 +47,11 @@ The password is prompted twice without echo. Re-running the command is safe: it 
 `verify_jwt = false` is declared per function in `supabase/config.jsonc`, because `game-api` validates every token itself with `auth.getUser` and `send-reminders` uses the cron secret.
 
 ```sh
-npx supabase functions deploy game-api
-npx supabase functions deploy send-reminders
+npx supabase functions deploy game-api --import-map supabase/functions/deno.json --use-api
+npx supabase functions deploy send-reminders --import-map supabase/functions/deno.json --use-api
 ```
+
+Both functions share one import map, `supabase/functions/deno.json`, which sits above the function folders. The CLI only looks for a `deno.json` inside each function's own folder, so `--import-map` is required; without it the bundler fails with `Relative import path "@supabase/supabase-js" not prefixed with / or ./ or ../`. `--use-api` bundles on Supabase's side, so Docker isn't needed.
 
 Afterwards, confirm in the dashboard that JWT verification is off for both functions. If your CLI version doesn't apply the config, redeploy with `--no-verify-jwt`.
 
@@ -146,7 +148,7 @@ The app is a static build (`dist/`) with no server of its own. Cloudflare Pages 
    - `dist/_headers`: CSP with `connect-src 'self' <exact Supabase origin>`, `nosniff`, `Referrer-Policy: no-referrer`, `X-Frame-Options: DENY` and a restrictive `Permissions-Policy`. `index.html`, `sw.js` and the manifest are `no-cache`; hashed `/assets/*` and `/astro/*` are immutable.
    - `dist/_redirects`: SPA fallback (`/* /index.html 200`).
    - The 20 Name That Space photos are served from `/astro/` but are **not** precached. The app downloads and SHA-256-verifies them into IndexedDB for the 14-day window.
-4. **Allow the origin in the Edge Function.** Add the exact Pages origin, for example `https://starstuff.pages.dev` (plus any custom domain), to `ALLOWED_ORIGINS`: `supabase secrets set ALLOWED_ORIGINS=https://<your-origin>`. Then redeploy `game-api`.
+4. **Allow the origin in the Edge Function.** Add the exact Pages origin, for example `https://starstuff.pages.dev` (plus any custom domain), to `ALLOWED_ORIGINS`: `supabase secrets set ALLOWED_ORIGINS=https://<your-origin>`. Then redeploy `game-api` with the command from section 4.
 5. **Auth URL settings.** In Authentication → URL Configuration, set the Site URL to the Pages origin. Sign-up stays disabled (section 2).
 6. **Reminders (optional).** Use the same VAPID public key as the server secret `VAPID_PUBLIC_KEY`. Enable reminders on each device from Settings.
    - iPhone: Safari → Share → *Add to Home Screen*, open Starstuff from the Home Screen (iOS 16.4+), then turn reminders on there.

@@ -1,6 +1,5 @@
 // Original, lightweight line illustrations, one per game, drawn in the app palette (inline SVG,
 // decorative only). Gentle motion lives in CSS and stops under prefers-reduced-motion.
-import { useId } from 'react';
 import type { GameId } from '@domain/types.ts';
 
 const ROSE = '#B18B9A';
@@ -28,18 +27,11 @@ function Mystery() {
   );
 }
 
-function Planet({ gid }: { gid: string }) {
+function Planet() {
   return (
     <>
-      <defs>
-        <linearGradient id={`${gid}p`} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor={PINK} stopOpacity="0.9" />
-          <stop offset="0.55" stopColor={ROSE} />
-          <stop offset="1" stopColor="#3b3352" />
-        </linearGradient>
-      </defs>
       <ellipse cx="32" cy="34" rx="26" ry="7.5" fill="none" stroke={PINK} strokeWidth="1.3" opacity="0.4" transform="rotate(-18 32 34)" />
-      <circle cx="32" cy="34" r="14" fill={`url(#${gid}p)`} />
+      <circle cx="32" cy="34" r="14" fill={ROSE} />
       {/* front half of the ring passes over the planet */}
       <path d="M 6 34 A 26 7.5 0 0 0 58 34" fill="none" stroke={PINK} strokeWidth="1.3" opacity="0.9" transform="rotate(-18 32 34)" />
       <circle cx="53" cy="14" r="2.4" fill={PINK} opacity="0.85" />
@@ -63,21 +55,13 @@ function FactFiction() {
   );
 }
 
-function Horizon({ gid }: { gid: string }) {
+function Horizon() {
   return (
     <>
-      <defs>
-        <radialGradient id={`${gid}h`}>
-          <stop offset="0.55" stopColor="#0c0b14" />
-          <stop offset="0.78" stopColor={ROSE} stopOpacity="0.55" />
-          <stop offset="1" stopColor={ROSE} stopOpacity="0" />
-        </radialGradient>
-      </defs>
       <g className="art-spin">
         <ellipse cx="32" cy="32" rx="27" ry="9" fill="none" stroke={LAV} strokeWidth="1" opacity="0.8" transform="rotate(20 32 32)" />
         <circle cx="57" cy="41" r="1.8" fill={PINK} transform="rotate(20 32 32)" />
       </g>
-      <circle cx="32" cy="32" r="14" fill={`url(#${gid}h)`} />
       <circle cx="32" cy="32" r="8.2" fill="#0c0b14" stroke={PINK} strokeWidth="1.2" />
       <ellipse cx="32" cy="32" rx="19" ry="4.2" fill="none" stroke={PINK} strokeWidth="1.2" opacity="0.75" transform="rotate(-12 32 32)" />
     </>
@@ -105,13 +89,12 @@ function Tiles() {
 }
 
 export function GameArt({ gameId, className }: { gameId: GameId; className?: string }) {
-  const gid = useId().replace(/:/g, '');
   return (
     <svg className={`game-art ${className ?? ''}`} viewBox="0 0 64 64" aria-hidden="true" focusable="false">
       {gameId === 'cosmic_mystery' ? <Mystery /> : null}
-      {gameId === 'name_that_space' ? <Planet gid={gid} /> : null}
+      {gameId === 'name_that_space' ? <Planet /> : null}
       {gameId === 'fact_or_fiction' ? <FactFiction /> : null}
-      {gameId === 'space_trivia' ? <Horizon gid={gid} /> : null}
+      {gameId === 'space_trivia' ? <Horizon /> : null}
       {gameId === 'starspell' ? <Tiles /> : null}
     </svg>
   );

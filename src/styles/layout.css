@@ -13,7 +13,6 @@
   width: 90vmax;
   height: 70vmax;
   border-radius: 50%;
-  background: radial-gradient(closest-side, rgba(110, 84, 108, 0.16), rgba(36, 46, 73, 0.1) 55%, transparent 75%);
   opacity: 0.9;
 }
 
