@@ -1,0 +1,14 @@
+// Cloudflare Workers static-assets config for the Starstuff PWA (no server code).
+// Cloudflare builds with `npm ci && npm run build` and deploys `dist/` with `npx wrangler deploy`.
+// `_headers` in dist/ (emitted by vite.config.ts) supplies security and cache headers.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Must match the Worker's name in the Cloudflare dashboard.
+  "name": "starstuff",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./dist",
+    // Unknown paths (e.g. /today, /play/...) load index.html so the app's router handles them.
+    "not_found_handling": "single-page-application"
+  }
+}

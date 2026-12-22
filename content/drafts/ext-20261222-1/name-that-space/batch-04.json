@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "nts-0061",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Venus",
+    "explanation": "Venus is wrapped in thick clouds, so ordinary cameras cannot see its surface. Magellan bounced radar off the ground and turned the echoes into this globe; the orange coloring is added, not real.",
+    "fact": "Venus's thick atmosphere traps heat in a runaway greenhouse effect, making it the hottest planet in the solar system, even hotter than Mercury.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: \"permanent clouds\" plus a radar map point to Venus; the other choices have little or no atmosphere.",
+      "sources": [
+        {
+          "title": "Venus - Computer Simulated Global View Centered at 180 Degrees East Longitude - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA00104",
+          "accessedOn": "2026-12-22",
+          "section": "PIA00104: Venus - Computer Simulated Global View",
+          "supportedClaims": [
+            "The image is a global view of the surface of Venus from NASA's Magellan spacecraft."
+          ]
+        },
+        {
+          "title": "Venus: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/venus/venus-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Venus Facts: Introduction",
+          "supportedClaims": [
+            "Venus's thick atmosphere traps heat in a runaway greenhouse effect, making it the hottest planet."
+          ]
+        }
+      ],
+      "notes": "Image record PIA00104 (Magellan radar global view; NASA/JPL). The image is a computer-simulated globe from radar data with simulated color, disclosed in alt text. Hottest-planet fact from NASA Venus facts. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Radar let the Magellan spacecraft map this rocky planet's surface straight through its thick, permanent clouds. Which planet is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Venus"
+      },
+      {
+        "id": "b",
+        "text": "Mars"
+      },
+      {
+        "id": "c",
+        "text": "Mercury"
+      },
+      {
+        "id": "d",
+        "text": "Io"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: Venus hides under a complete cloud cover, so Magellan used radar to map its volcanic plains.",
+      "b": "Mars has a thin atmosphere, so cameras can see its surface directly without radar.",
+      "c": "Mercury has almost no atmosphere and no clouds to see through.",
+      "d": "Io is a moon of Jupiter, not a planet, and it has no thick cloud layer."
+    },
+    "image": {
+      "path": "/astro/nts-0061-35111f96.webp",
+      "alt": "A computer-made globe of a rocky world in golden-orange tones, its surface covered with swirling bright lava flows and dark patches. The colors are simulated.",
+      "revealedAlt": "Venus as a computer-simulated globe built from Magellan radar maps, centered at 180 degrees east longitude, in simulated orange colors.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/JPL",
+      "sourcePage": "https://images.nasa.gov/details/PIA00104",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "35111f9678d1135738570e1073d0339067a24e94e341412afb173dd325eb48d4",
+      "bytes": 179472,
+      "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0062",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Mercury",
+    "explanation": "These colors are not what your eyes would see. Scientists stretched them to bring out differences in Mercury's rocks, such as old volcanic plains and fresh crater material.",
+    "fact": "Mercury is only slightly larger than Earth's Moon.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the prompt says outright that this is the smallest planet and the one nearest the Sun; the Moon is the look-alike.",
+      "sources": [
+        {
+          "title": "False Color View of Mercury - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001545",
+          "accessedOn": "2026-12-22",
+          "section": "False Color View of Mercury",
+          "supportedClaims": [
+            "The colors are enhanced and are not what Mercury would look like to the eye; MESSENGER was the first spacecraft to orbit Mercury."
+          ]
+        },
+        {
+          "title": "Mercury: Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mercury/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mercury Facts: Introduction",
+          "supportedClaims": [
+            "Mercury is the smallest planet, nearest the Sun, and only slightly larger than the Moon."
+          ]
+        }
+      ],
+      "notes": "Image record GSFC_20171208_Archive_e001545 (MESSENGER; false color disclosed in alt). Smallest planet nearest the Sun and size compared to the Moon from NASA Mercury facts. The credit names institutions, not the planet."
+    },
+    "gameId": "name_that_space",
+    "prompt": "The first spacecraft ever to orbit this planet colored its map to show the different rocks on the surface. Which world is this, the smallest planet and the one nearest the Sun?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Moon"
+      },
+      {
+        "id": "b",
+        "text": "Mercury"
+      },
+      {
+        "id": "c",
+        "text": "Mars"
+      },
+      {
+        "id": "d",
+        "text": "Ceres"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "The Moon is heavily cratered too, but it is a moon of Earth, not the planet nearest the Sun.",
+      "b": "Correct: MESSENGER orbited Mercury and mapped its rocks in enhanced color.",
+      "c": "Mars is the fourth planet from the Sun and much farther out than Mercury.",
+      "d": "Ceres is a dwarf planet in the asteroid belt, far from the Sun."
+    },
+    "image": {
+      "path": "/astro/nts-0062-87358407.webp",
+      "alt": "A cratered globe in false color, with patches of deep blue, tan and light blue marking different surface materials.",
+      "revealedAlt": "Mercury in enhanced false color from MESSENGER, with the colors exaggerating differences in surface rocks; the tan circle upper right of center is the Caloris basin.",
+      "width": 1200,
+      "height": 675,
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001545",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "87358407e3e9f4887da08b4852c0d8d84c992dc328b70176dc42ef0abd2d6a79",
+      "bytes": 153714,
+      "modifications": "Resized from 1920x1080 to 1200x675 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0063",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Titan",
+    "explanation": "Titan is Saturn's largest moon. Its nitrogen-rich atmosphere is thicker than Earth's, and a smoggy haze hides the surface from ordinary cameras.",
+    "fact": "Titan is the only place besides Earth known to have liquid on its surface: lakes and seas of methane and ethane.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a thick orange haze in front of a ringed planet means Titan; Enceladus is the other Saturn moon on the list.",
+      "sources": [
+        {
+          "title": "Titan Up Front - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA14909",
+          "accessedOn": "2026-12-22",
+          "section": "PIA14909: Titan Up Front",
+          "supportedClaims": [
+            "Titan passes in front of Saturn and its rings in this true color Cassini image."
+          ]
+        },
+        {
+          "title": "Titan",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/moons/titan/",
+          "accessedOn": "2026-12-22",
+          "section": "Titan overview",
+          "supportedClaims": [
+            "Titan is the only moon with a thick atmosphere and the only place besides Earth known to have surface liquids."
+          ]
+        }
+      ],
+      "notes": "Image record PIA14909 (Cassini true color). Thick atmosphere and surface liquids from NASA Titan overview. Credit neutral. Distinct from the Saturn record in initial-v1 (nts-0001)."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Cassini caught this hazy orange moon passing in front of its giant ringed planet. It is the only moon with a thick atmosphere. Which moon is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Europa"
+      },
+      {
+        "id": "b",
+        "text": "Io"
+      },
+      {
+        "id": "c",
+        "text": "Titan"
+      },
+      {
+        "id": "d",
+        "text": "Enceladus"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Europa orbits Jupiter and has a bright, cracked icy surface with almost no atmosphere.",
+      "b": "Io orbits Jupiter and is yellow with volcanoes, not wrapped in orange haze.",
+      "c": "Correct: Titan, Saturn's largest moon, is hidden under a thick orange haze.",
+      "d": "Enceladus also orbits Saturn, but it is small, brilliant white and has almost no atmosphere."
+    },
+    "image": {
+      "path": "/astro/nts-0063-2a3bb1d2.webp",
+      "alt": "A fuzzy orange-tan moon in front of a pale yellow planet, with thin rings crossing the scene edge-on.",
+      "revealedAlt": "Titan passing in front of Saturn and its edge-on rings, in a true color view from Cassini.",
+      "width": 993,
+      "height": 1017,
+      "credit": "NASA/JPL-Caltech/Space Science Institute",
+      "sourcePage": "https://images.nasa.gov/details/PIA14909",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "2a3bb1d28e061b62ac5bb91c7b169b7a30cc631db0855d259caa7aa6d4eb1535",
+      "bytes": 19354,
+      "modifications": "Resized from 993x1017 to 993x1017 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0064",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Europa",
+    "explanation": "Europa's cracks form as its ice shell is flexed by tides from Jupiter. The shell is thought to cover a deep ocean of salty water.",
+    "fact": "Europa's hidden ocean makes it one of the best places to look for conditions where life could exist beyond Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a Jupiter moon of smooth ice crossed by cracks is Europa; the other Galilean moons look quite different.",
+      "sources": [
+        {
+          "title": "Europa Stunning Surface - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA19048",
+          "accessedOn": "2026-12-22",
+          "section": "PIA19048: Europa Stunning Surface",
+          "supportedClaims": [
+            "The image shows the surface of Jupiter's icy moon Europa in reprocessed color from Galileo."
+          ]
+        },
+        {
+          "title": "Europa - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
+          "accessedOn": "2026-12-21",
+          "section": "Europa overview",
+          "supportedClaims": [
+            "Europa likely has a saltwater ocean that may be one of the best places to look for environments suitable for life."
+          ]
+        }
+      ],
+      "notes": "Image record PIA19048 (Galileo, reprocessed color). Ocean fact from NASA Europa overview. Credit neutral. The Europa image is in a different style from the Io record (nts-0013)."
+    },
+    "gameId": "name_that_space",
+    "prompt": "A spacecraft photographed this icy moon of Jupiter, which is criss-crossed by reddish-brown cracks. Scientists think a salty ocean lies under its shell. Which moon is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Callisto"
+      },
+      {
+        "id": "b",
+        "text": "Ganymede"
+      },
+      {
+        "id": "c",
+        "text": "Io"
+      },
+      {
+        "id": "d",
+        "text": "Europa"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Callisto is dark and covered in craters, not smooth ice laced with long cracks.",
+      "b": "Ganymede has patches of dark and grooved bright terrain rather than long reddish cracks.",
+      "c": "Io is yellow and orange with active volcanoes, not icy.",
+      "d": "Correct: Europa's smooth icy shell is crossed by long reddish fractures."
+    },
+    "image": {
+      "path": "/astro/nts-0064-dd6e1444.webp",
+      "alt": "Half of a pale, icy moon against black space, its smooth surface crossed by many long reddish-brown lines and cracks.",
+      "revealedAlt": "Europa in reprocessed color from Galileo images taken in the late 1990s, showing its fractured icy surface.",
+      "width": 1200,
+      "height": 887,
+      "credit": "NASA/JPL-Caltech/SETI Institute",
+      "sourcePage": "https://images.nasa.gov/details/PIA19048",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "dd6e1444056090d2e8ab15dce2cfe41355b9703dfd199c0677a649e305925805",
+      "bytes": 188120,
+      "modifications": "Resized from 2300x1700 to 1200x887 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0065",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Sunset on Mars",
+    "explanation": "Mars is dusty, and the dust particles are just the right size to let blue light pass through more easily toward the Sun's direction. So Martian sunsets look bluish, the reverse of Earth's.",
+    "fact": "This was the first sunset Curiosity observed in color.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a rover photo plus a blue sunset glow points to Mars; Earth's sunsets are the familiar orange contrast.",
+      "sources": [
+        {
+          "title": "Sunset in Mars Gale Crater - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA19400",
+          "accessedOn": "2026-12-22",
+          "section": "PIA19400: Sunset in Mars Gale Crater",
+          "supportedClaims": [
+            "Curiosity observed its first color sunset; fine dust lets blue light penetrate more efficiently near the Sun."
+          ]
+        }
+      ],
+      "notes": "Image record PIA19400 (Curiosity Mastcam, color calibrated). Blue-sunset explanation and first color sunset from the image description. Credit lists institutions, not the location. Not a duplicate of the Mars globe in initial-v1 (nts-0003)."
+    },
+    "gameId": "name_that_space",
+    "prompt": "A rover took this picture of the Sun going down behind distant hills. The glow around the Sun is blue, not orange. Where was the picture taken?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sunset on the Moon"
+      },
+      {
+        "id": "b",
+        "text": "Sunset on Mars"
+      },
+      {
+        "id": "c",
+        "text": "Sunset on Earth"
+      },
+      {
+        "id": "d",
+        "text": "Sunset on Titan"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "The Moon has no air to scatter light, so its sky stays black even at sunset.",
+      "b": "Correct: fine dust in the Martian air lets blue light through near the Sun, giving Mars blue sunsets.",
+      "c": "Earth's sunsets glow orange and red near the Sun, not blue.",
+      "d": "Titan's thick haze would hide the Sun's disk; no rover has visited it."
+    },
+    "image": {
+      "path": "/astro/nts-0065-e2bf6a47.webp",
+      "alt": "A dim, dusty gray sky over a dark ridge, with a small bright Sun near the horizon surrounded by a pale blue glow.",
+      "revealedAlt": "Sunset in Gale Crater on Mars, photographed in color by the Curiosity rover's Mastcam on April 15, 2015.",
+      "width": 1200,
+      "height": 964,
+      "credit": "NASA/JPL-Caltech/MSSS/Texas A&M Univ.",
+      "sourcePage": "https://images.nasa.gov/details/PIA19400",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "e2bf6a478985270455292cd85b3036774bd7b470af03d269627820041bc98421",
+      "bytes": 31678,
+      "modifications": "Resized from 1344x1080 to 1200x964 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0066",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "galaxies",
+    "answerLabel": "Face-on spiral galaxy",
+    "explanation": "This is Messier 74, a spiral galaxy turned face-on toward us. The pink knots are clouds of hydrogen gas lit up by hot young stars, so they mark where new stars are being born.",
+    "fact": "Astronomers call these glowing pink clouds \"H II regions\"; they show where star formation has happened recently.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the full pinwheel view gives away a spiral seen face-on; the edge-on option tests the orientation.",
+      "sources": [
+        {
+          "title": "Messier 74 - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-74/",
+          "accessedOn": "2026-12-22",
+          "section": "Messier 74",
+          "supportedClaims": [
+            "M74 is a face-on spiral galaxy imaged by Hubble; its glowing hydrogen clouds (H II regions) mark recent star formation."
+          ]
+        }
+      ],
+      "notes": "Image from the NASA Hubble Messier 74 page (credit ESA/Hubble & NASA, R. Chandar; CC BY 4.0). Facts from the same page. Credit neutral. Distinct from the Whirlpool (nts-0009) and barred spiral (nts-0016) records."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Hubble looked straight down on this galaxy and saw graceful arms dotted with pink glowing patches. What kind of galaxy is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elliptical galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Irregular galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Face-on spiral galaxy"
+      },
+      {
+        "id": "d",
+        "text": "Edge-on spiral galaxy"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "An elliptical galaxy is a smooth, featureless oval without spiral arms.",
+      "b": "An irregular galaxy has no clear shape, not neat winding arms.",
+      "c": "Correct: we see the full spiral pattern because the disk faces us.",
+      "d": "An edge-on spiral appears as a thin line with a dark dust lane, not as a full pinwheel."
+    },
+    "image": {
+      "path": "/astro/nts-0066-d1bd87be.webp",
+      "alt": "A pinwheel of blue-white arms winding out from a bright yellowish center, with many small pink-red glowing knots along the arms.",
+      "revealedAlt": "The face-on spiral galaxy Messier 74, about 32 million light-years away in Pisces, imaged by Hubble.",
+      "width": 1200,
+      "height": 1085,
+      "credit": "ESA/Hubble & NASA, R. Chandar",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-74/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "d1bd87be5449f1d37f781b12a1bbeb944a1fddeb65a042584f8a1be0b5d39b91",
+      "bytes": 343992,
+      "modifications": "Resized from 2000x1809 to 1200x1085 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0067",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Charon",
+    "explanation": "Charon is so large compared with Pluto that the two are sometimes called a double dwarf planet. The same sides of Charon and Pluto always face each other.",
+    "fact": "Relative to its parent body, Charon is the largest known moon in the solar system.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: you need to link New Horizons and \"half the size\" to Pluto's moon Charon rather than other icy moons.",
+      "sources": [
+        {
+          "title": "Charon in Enhanced Color - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA19968",
+          "accessedOn": "2026-12-22",
+          "section": "PIA19968: Charon in Enhanced Color",
+          "supportedClaims": [
+            "New Horizons captured an enhanced color view of Charon just before closest approach."
+          ]
+        },
+        {
+          "title": "Charon - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/moons/charon/",
+          "accessedOn": "2026-12-22",
+          "section": "Charon overview",
+          "supportedClaims": [
+            "Charon is half the size of Pluto, the largest satellite relative to its parent, and the pair are mutually tidally locked."
+          ]
+        }
+      ],
+      "notes": "Image record PIA19968 (New Horizons enhanced color; disclosed in revealedAlt). Size ratio and mutual tidal locking from NASA Charon overview. Credit neutral. The Pluto record (nts-0014) shows Pluto itself."
+    },
+    "gameId": "name_that_space",
+    "prompt": "New Horizons photographed this gray moon with a reddish polar cap. It is half the size of the dwarf planet it orbits, and the two always show each other the same face. Which moon is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Charon"
+      },
+      {
+        "id": "b",
+        "text": "Triton"
+      },
+      {
+        "id": "c",
+        "text": "Phobos"
+      },
+      {
+        "id": "d",
+        "text": "Callisto"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: Charon is Pluto's largest moon, and the pair are tidally locked to each other.",
+      "b": "Triton orbits Neptune and was seen by Voyager 2, not New Horizons.",
+      "c": "Phobos is a tiny, lumpy moon of Mars, not a round gray world.",
+      "d": "Callisto orbits Jupiter and is far smaller than Jupiter, nowhere near half its size."
+    },
+    "image": {
+      "path": "/astro/nts-0067-7f0aa9ba.webp",
+      "alt": "A round gray moon with a dark reddish patch at the top, a band of cliffs and canyons across the middle, and smoother plains below.",
+      "revealedAlt": "Charon in enhanced color from New Horizons just before closest approach on July 14, 2015.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+      "sourcePage": "https://images.nasa.gov/details/PIA19968",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "7f0aa9bae20de4d2fcc1051fc965d23eeca7a5aaafa1bdec0a1a705bf78ea740",
+      "bytes": 197932,
+      "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0068",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Ganymede",
+    "explanation": "Ganymede is bigger than the planet Mercury. Its surface mixes old, dark, cratered regions with younger lighter areas full of grooves and ridges.",
+    "fact": "Ganymede is the only moon known to have its own magnetic field, which gives it auroras.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: Callisto looks similar in gray tones; the grooved bright terrain and \"largest moon\" clue settle it.",
+      "sources": [
+        {
+          "title": "Juno's Ganymede Close-up - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA24681",
+          "accessedOn": "2026-12-22",
+          "section": "PIA24681: Juno's Ganymede Close-up",
+          "supportedClaims": [
+            "JunoCam imaged Ganymede during the June 7, 2021 flyby."
+          ]
+        },
+        {
+          "title": "Ganymede",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+          "accessedOn": "2026-12-21",
+          "section": "Ganymede overview",
+          "supportedClaims": [
+            "Ganymede is the largest moon in the solar system and the only moon with its own magnetic field."
+          ]
+        }
+      ],
+      "notes": "Image record PIA24681 (JunoCam, 2021). Largest moon and magnetic field from NASA Ganymede overview. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Juno flew past this moon of Jupiter and saw a mix of dark, cratered regions and lighter grooved ground. It is the largest moon in the solar system. Which moon is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Callisto"
+      },
+      {
+        "id": "b",
+        "text": "Ganymede"
+      },
+      {
+        "id": "c",
+        "text": "Europa"
+      },
+      {
+        "id": "d",
+        "text": "Titan"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Callisto is darker and evenly covered in craters, without the bright grooved bands.",
+      "b": "Correct: Ganymede is the largest moon and has a patchwork of dark and grooved bright terrain.",
+      "c": "Europa is smaller, with smooth ice crossed by reddish cracks.",
+      "d": "Titan is Saturn's largest moon and is hidden under orange haze."
+    },
+    "image": {
+      "path": "/astro/nts-0068-bc750ed1.webp",
+      "alt": "A gray, partly lit moon showing dark patches separated by lighter, grooved bands, with a bright rayed crater near the bottom.",
+      "revealedAlt": "Ganymede photographed by JunoCam during Juno's June 7, 2021, flyby.",
+      "width": 773,
+      "height": 1200,
+      "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+      "sourcePage": "https://images.nasa.gov/details/PIA24681",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "bc750ed11ea666cad1c043318dbe31aecd5f1d518ccaaa63be1186b82a573094",
+      "bytes": 158322,
+      "modifications": "Resized from 1625x2524 to 773x1200 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0069",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Triton",
+    "explanation": "Triton is Neptune's largest moon. It is the only large moon that orbits opposite to its planet's spin, which is why scientists think Neptune captured it from the Kuiper Belt.",
+    "fact": "Triton is so cold that most of its nitrogen has frozen onto the surface; it is the only moon known to have a surface made mainly of nitrogen ice.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the backward orbit and Kuiper Belt clue point to Triton rather than other icy moons.",
+      "sources": [
+        {
+          "title": "Global Color Mosaic of Triton - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA00317",
+          "accessedOn": "2026-12-22",
+          "section": "PIA00317: Global Color Mosaic of Triton",
+          "supportedClaims": [
+            "The mosaic of Triton was made from Voyager 2 images in 1989; its surface is mainly nitrogen ice."
+          ]
+        },
+        {
+          "title": "Triton - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/neptune/moons/triton/",
+          "accessedOn": "2026-12-22",
+          "section": "Triton overview",
+          "supportedClaims": [
+            "Triton is the only large moon with a retrograde orbit and is thought to be a captured Kuiper Belt object."
+          ]
+        }
+      ],
+      "notes": "Image record PIA00317 (Voyager 2 mosaic; the egg shape comes from the map projection of the lit hemisphere). Retrograde orbit and capture from NASA Triton overview; nitrogen ice from the image description. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Voyager 2 mapped this frozen moon, with a pinkish polar cap and wrinkled terrain. It orbits backward around its planet and may be a captured Kuiper Belt object. Which moon is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Charon"
+      },
+      {
+        "id": "b",
+        "text": "Miranda"
+      },
+      {
+        "id": "c",
+        "text": "Europa"
+      },
+      {
+        "id": "d",
+        "text": "Triton"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Charon orbits Pluto and was seen by New Horizons, not Voyager 2.",
+      "b": "Miranda is a small moon of Uranus with patchwork canyons, and it orbits in the usual direction.",
+      "c": "Europa orbits Jupiter in the usual direction and is crossed by long reddish cracks.",
+      "d": "Correct: Triton orbits Neptune backward, which suggests it was captured."
+    },
+    "image": {
+      "path": "/astro/nts-0069-f45fc6b4.webp",
+      "alt": "A large, egg-shaped section of a moon's globe: a pale pinkish cap at the bottom with dark streaks, and bluish-green wrinkled terrain above it.",
+      "revealedAlt": "A global color mosaic of Triton made from Voyager 2 images in 1989, showing its pinkish south polar cap.",
+      "width": 1200,
+      "height": 933,
+      "credit": "NASA/JPL/USGS",
+      "sourcePage": "https://images.nasa.gov/details/PIA00317",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "f45fc6b485c3cd57288809384908935660827f42d662d5e39b0cd61549ff918f",
+      "bytes": 176770,
+      "modifications": "Resized from 1920x1493 to 1200x933 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0070",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Cigar Galaxy",
+    "explanation": "M82 is a starburst galaxy. Gravity from a neighbor stirred up its gas and triggered a burst of star formation. Exploding stars and strong winds push the red hydrogen gas out of its center.",
+    "fact": "M82 forms stars about ten times faster than our whole Milky Way.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: you need to match a cigar-shaped starburst with red outflows to the right nickname.",
+      "sources": [
+        {
+          "title": "Messier 82 (The Cigar Galaxy) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 82",
+          "supportedClaims": [
+            "M82 forms stars 10 times faster than the Milky Way; red marks hydrogen indicating starburst activity."
+          ]
+        },
+        {
+          "title": "Messier 82 (The Cigar Galaxy) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+          "accessedOn": "2026-12-22",
+          "section": "Messier 82",
+          "supportedClaims": [
+            "M82 is known as the Cigar galaxy."
+          ]
+        }
+      ],
+      "notes": "Image from the NASA Hubble Messier 82 page (NASA, ESA and Hubble Heritage Team; CC BY). Star formation rate and starburst from the same pages. Credit does not name the galaxy. Sombrero and Whirlpool already appear in initial-v1 records as answers, so they serve as familiar distractors."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This narrow galaxy is making stars about ten times faster than the Milky Way, and red plumes of hydrogen burst from its middle. What is its nickname?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sombrero Galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Whirlpool Galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Cigar Galaxy"
+      },
+      {
+        "id": "d",
+        "text": "Andromeda Galaxy"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "The Sombrero has a bright bulge and a neat dust ring, not red plumes from its center.",
+      "b": "The Whirlpool is a face-on spiral with clear winding arms.",
+      "c": "Correct: M82, the Cigar Galaxy, is a starburst galaxy blasting gas from its core.",
+      "d": "Andromeda is a large, calm spiral, not a starburst with red outflows."
+    },
+    "image": {
+      "path": "/astro/nts-0070-f2eba868.webp",
+      "alt": "A long, narrow blue-white galaxy seen at an angle, with dark dust in the middle and fiery red filaments streaming above and below it.",
+      "revealedAlt": "The starburst galaxy Messier 82, the Cigar Galaxy, in a Hubble mosaic; red marks hydrogen gas driven out by intense star formation.",
+      "width": 1200,
+      "height": 936,
+      "credit": "NASA, ESA and the Hubble Heritage Team (STScI/AURA); Acknowledgment: J. Gallagher (University of Wisconsin), M. Mountain (STScI) and P. Puxley (National Science Foundation)",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "f2eba868badbe9bae30e4e65968cccb86667f77ddd813d70ca47c3fd401e1286",
+      "bytes": 257190,
+      "modifications": "Resized from 2472x1928 to 1200x936 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0071",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Black Eye Galaxy",
+    "explanation": "M64 is a spiral galaxy about 17 million light-years away. A thick band of dust in front of its core gives it a \"black eye\" look.",
+    "fact": "M64 has an odd internal motion: gas in its outer regions turns in the opposite direction to the gas and stars in its inner regions.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the dark band over a bright core is the clue, and you need to know the nickname it earned.",
+      "sources": [
+        {
+          "title": "Messier 64 (The Black Eye Galaxy) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-64/",
+          "accessedOn": "2026-12-22",
+          "section": "Messier 64",
+          "supportedClaims": [
+            "M64, the Black Eye Galaxy, has a band of dark dust that partly hides its bright core and shows unusual internal motion."
+          ]
+        }
+      ],
+      "notes": "Image from the NASA Hubble Messier 64 page, an unlabeled file (the banner version was rejected). CC BY because of the ESA/CSA credit. Facts from the same page. Credit names people and institutions only. Cartwheel (nts-0052) is a distractor only."
+    },
+    "gameId": "name_that_space",
+    "prompt": "A dark band of dust sweeps across the bright center of this spiral galaxy, giving it a nickname that suggests a bruise. What is it called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Black Eye Galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Cartwheel Galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Pinwheel Galaxy"
+      },
+      {
+        "id": "d",
+        "text": "Sunflower Galaxy"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: M64, the Black Eye Galaxy, has a striking band of dark dust over its core.",
+      "b": "The Cartwheel is a ring-shaped galaxy left by a collision.",
+      "c": "The Pinwheel is a large face-on spiral with open arms, not a dusty \"eye\".",
+      "d": "The Sunflower Galaxy has many short, patchy arms rather than one dark band."
+    },
+    "image": {
+      "path": "/astro/nts-0071-d5f488ed.webp",
+      "alt": "A tilted spiral galaxy with a smooth bluish-white glow, a bright yellow core and a thick, dark brown lane of dust curving across one side of the center.",
+      "revealedAlt": "Messier 64, the Black Eye Galaxy, imaged by Hubble; its dark dust band partly hides the bright core.",
+      "width": 1136,
+      "height": 1200,
+      "credit": "NASA, CSA, ESA, F. Belfiore (European Southern Observatory – Germany), J. Lee (Space Telescope Science Institute), A. Leroy (The Ohio State University), and D. Thilker (The Johns Hopkins University); Processing: Gladys Kober (NASA/Catholic University of America)",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-64/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "d5f488ed6dbf6c3f732afce4f267f2a68c1de5f6ad10f45050d68992cdc6d270",
+      "bytes": 179830,
+      "modifications": "Resized from 3853x4070 to 1136x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0072",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Veil Nebula",
+    "explanation": "The Veil Nebula is what remains of a massive star that blew up. Its shock waves are still sweeping through space and lighting up thin threads of gas.",
+    "fact": "The Veil Nebula is also called the Cygnus Loop because of its arc-shaped strands, and it lies about 2,000 light-years away.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the Crab is the tempting supernova remnant; Cygnus and the ribbon-like strands point to the Veil.",
+      "sources": [
+        {
+          "title": "Caldwell 34 - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-34/",
+          "accessedOn": "2026-12-22",
+          "section": "Caldwell 34",
+          "supportedClaims": [
+            "Caldwell 34 is the western part of the Veil Nebula, the remains of a star about 20 times the Sun's mass that exploded several thousand years ago, about 2,000 light-years away in Cygnus, also called the Cygnus Loop."
+          ]
+        }
+      ],
+      "notes": "Image from the NASA Hubble Caldwell 34 page (NASA, ESA, Hubble Heritage Team; CC BY). It replaced a GSFC file that turned out to be a 3D-visualization frame. Facts from the same page. Credit neutral. Cas A (nts-0030) and the Crab (nts-0007) are different remnants."
+    },
+    "gameId": "name_that_space",
+    "prompt": "These glowing ribbons in Cygnus are a small part of the expanding remains of a star about 20 times the Sun's mass that exploded thousands of years ago. Which nebula is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Orion Nebula"
+      },
+      {
+        "id": "b",
+        "text": "Crab Nebula"
+      },
+      {
+        "id": "c",
+        "text": "Veil Nebula"
+      },
+      {
+        "id": "d",
+        "text": "Ring Nebula"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "The Orion Nebula is a star-forming cloud, not the remains of an explosion.",
+      "b": "The Crab is a supernova remnant too, but it lies in Taurus and has a pulsar at its center.",
+      "c": "Correct: the Veil Nebula is a huge, ribbon-like supernova remnant in Cygnus.",
+      "d": "The Ring Nebula is a gentle shell blown off by a dying Sun-like star."
+    },
+    "image": {
+      "path": "/astro/nts-0072-21c9d320.webp",
+      "alt": "A diagonal stream of tangled, glowing filaments in blue, pink, yellow and red across a dark, star-filled background.",
+      "revealedAlt": "A small section of the Veil Nebula, the western part known as Caldwell 34, imaged by Hubble.",
+      "width": 1200,
+      "height": 800,
+      "credit": "NASA, ESA, and the Hubble Heritage Team",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-34/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "21c9d32014a624c4acdb2f5a8c013d33e5a14220c69baea9c12b2964df22825a",
+      "bytes": 154578,
+      "modifications": "Resized from 1280x853 to 1200x800 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0073",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Large Magellanic Cloud",
+    "explanation": "The Large Magellanic Cloud is a small, irregular galaxy that orbits the Milky Way. In infrared, its glowing dust and central bar of older stars stand out.",
+    "fact": "This Spitzer mosaic is built from more than 100,000 separate image tiles and revealed nearly one million objects for the first time.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: you need to know which nearby galaxy is a satellite of ours; the other choices are independent galaxies.",
+      "sources": [
+        {
+          "title": "Our Chaotic Neighbor - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA07136",
+          "accessedOn": "2026-12-22",
+          "section": "PIA07136: Our Chaotic Neighbor",
+          "supportedClaims": [
+            "Spitzer shows the Large Magellanic Cloud, a satellite galaxy of the Milky Way, in a mosaic of more than 100,000 tiles that revealed nearly one million objects."
+          ]
+        }
+      ],
+      "notes": "Image record PIA07136 (Spitzer infrared mosaic). Satellite galaxy and mosaic facts from the image description. Credit neutral. Andromeda (nts-0043) and Triangulum (nts-0029) appear here only as distractors."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Spitzer pieced together this infrared view of a small satellite galaxy of the Milky Way, best seen from the Southern Hemisphere. Which galaxy is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Andromeda Galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Triangulum Galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Sombrero Galaxy"
+      },
+      {
+        "id": "d",
+        "text": "Large Magellanic Cloud"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Andromeda is a large spiral galaxy and not a satellite of the Milky Way.",
+      "b": "Triangulum is a separate spiral galaxy in our Local Group, not a Milky Way satellite.",
+      "c": "The Sombrero lies about 30 million light-years away and is not a satellite.",
+      "d": "Correct: the Large Magellanic Cloud is a nearby satellite galaxy of the Milky Way."
+    },
+    "image": {
+      "path": "/astro/nts-0073-c9bd0fde.webp",
+      "alt": "An irregular cloud of pink and red glowing patches with a bluish bar of stars across its middle, set against a dark field dotted with stars.",
+      "revealedAlt": "The Large Magellanic Cloud in an infrared mosaic from the Spitzer Space Telescope; blue shows stars and red shows dust.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/JPL-Caltech/STScI",
+      "sourcePage": "https://images.nasa.gov/details/PIA07136",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "c9bd0fde63dec41ebf1389be2c73cefb0f7d0f0483549d998b4e7e6aeba987ae",
+      "bytes": 435172,
+      "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0074",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Planetary nebula",
+    "explanation": "Planetary nebulae form when Sun-like stars run out of fuel and push their outer layers into space. They have nothing to do with planets; the name comes from their round look in early telescopes.",
+    "fact": "The star that made this nebula is not the bright one in the middle. A fainter companion beside it ejected at least eight layers of gas and dust over thousands of years.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the Ring (nts-0008) and Helix (nts-0028) are known examples, but this one needs you to recognize the type from its layered shell.",
+      "sources": [
+        {
+          "title": "Southern Ring Nebula (NIRCam Image) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/asset/webb/southern-ring-nebula-nircam-image/",
+          "accessedOn": "2026-12-22",
+          "section": "Southern Ring Nebula (NIRCam Image)",
+          "supportedClaims": [
+            "A second, fainter star is the nebula's source and has ejected at least eight layers of gas and dust; the object is a planetary nebula."
+          ]
+        }
+      ],
+      "notes": "Image from the NASA Webb Southern Ring Nebula asset page (NASA, ESA, CSA, STScI; CC BY). Facts from the same page. Credit neutral. The answer is the object type, so the label avoids clashing with the named Ring Nebula record."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Webb imaged this glowing blue shell framed by orange gas. A dying star near the middle has ejected layer after layer of gas and dust. What kind of object is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Planetary nebula"
+      },
+      {
+        "id": "b",
+        "text": "Spiral galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Star-forming region"
+      },
+      {
+        "id": "d",
+        "text": "Supernova remnant"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: this is the Southern Ring Nebula, gas shed by a dying star.",
+      "b": "A galaxy is made of billions of stars, not a single shell of gas around one star.",
+      "c": "Star-forming clouds are dusty nurseries, not shells pushed out by an old star.",
+      "d": "A supernova remnant comes from a violent explosion, which leaves tangled filaments, not neat layered shells."
+    },
+    "image": {
+      "path": "/astro/nts-0074-604e9a15.webp",
+      "alt": "An oval blue shell of gas with a bright star near its center, surrounded by layers of orange, wispy material, against a dark sky with many tiny galaxies and stars.",
+      "revealedAlt": "The Southern Ring Nebula, a planetary nebula, in a near-infrared image from Webb's NIRCam.",
+      "width": 1200,
+      "height": 1118,
+      "credit": "NASA, ESA, CSA, STScI",
+      "sourcePage": "https://science.nasa.gov/asset/webb/southern-ring-nebula-nircam-image/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "604e9a1580d6820766004933d9c731cd6b848b3ce7e76ed17c170d5ee8665ebd",
+      "bytes": 183106,
+      "modifications": "Resized from 2000x1863 to 1200x1118 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0075",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Rho Ophiuchi cloud complex",
+    "explanation": "Rho Ophiuchi is a small, quiet stellar nursery close to us. In Webb's image, jets from young stars slam into the surrounding gas and light it up.",
+    "fact": "This image was released to mark one year of Webb's science operations.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: Orion is the famous nursery, but the \"closest star-forming region\" clue points to Rho Ophiuchi.",
+      "sources": [
+        {
+          "title": "Rho Ophiuchi (NIRCam Image) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/asset/webb/rho-ophiuchi-nircam-image/",
+          "accessedOn": "2026-12-22",
+          "section": "Rho Ophiuchi (NIRCam Image)",
+          "supportedClaims": [
+            "Rho Ophiuchi is the closest star-forming region to Earth, with jets from young stars; the image marked Webb's first year of science."
+          ]
+        }
+      ],
+      "notes": "Image from the NASA Webb Rho Ophiuchi asset page (CC BY). Closest star-forming region and jets from the same page; the anniversary fact is from the same page. Credit names people only. Orion (nts-0026), Carina (nts-0011) and Lagoon (nts-0031) are distractors only."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Webb looked into the closest star-forming region to Earth and saw jets from young stars carving glowing caves in the gas. Which region is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Orion Nebula"
+      },
+      {
+        "id": "b",
+        "text": "Rho Ophiuchi cloud complex"
+      },
+      {
+        "id": "c",
+        "text": "Carina Nebula"
+      },
+      {
+        "id": "d",
+        "text": "Lagoon Nebula"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "The Orion Nebula is the nearest large, massive star factory, but it is not the closest star-forming region.",
+      "b": "Correct: Rho Ophiuchi is the closest star-forming region to Earth.",
+      "c": "The Carina Nebula is a giant star-forming region much farther away.",
+      "d": "The Lagoon Nebula is a bright nebula in Sagittarius, thousands of light-years away."
+    },
+    "image": {
+      "path": "/astro/nts-0075-2c4aef37.webp",
+      "alt": "Bright stars with six-pointed spikes above billowing cream and brown clouds; reddish streaks and arcs cut through the gas.",
+      "revealedAlt": "The Rho Ophiuchi cloud complex imaged by Webb's NIRCam; red streaks are jets from newborn stars hitting the surrounding gas.",
+      "width": 1200,
+      "height": 1124,
+      "credit": "NASA, ESA, CSA, STScI, Klaus Pontoppidan (STScI); Image Processing: Alyssa Pagan (STScI)",
+      "sourcePage": "https://science.nasa.gov/asset/webb/rho-ophiuchi-nircam-image/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "2c4aef37a2ce99b6ccc7cd6df1bb0de7c63a8975d3bf21f4d75906dc0424ec38",
+      "bytes": 143038,
+      "modifications": "Resized from 2000x1873 to 1200x1124 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0076",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "Center of the Milky Way",
+    "explanation": "Visible light cannot reach us from our galaxy's center because dust blocks it. Infrared and X-rays get through, revealing crowded stars, hot gas and the activity near the core.",
+    "fact": "The whole image spans only about half a degree of sky, roughly the width of the full Moon.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: the image could pass for many nebulae; you need to connect \"infrared and X-rays through dust\" with the galaxy's center.",
+      "sources": [
+        {
+          "title": "Great Observatories Unique Views of the Milky Way - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA12348",
+          "accessedOn": "2026-12-22",
+          "section": "PIA12348: Great Observatories Unique Views of the Milky Way",
+          "supportedClaims": [
+            "Infrared and X-ray observations see through the dust to the activity near the galactic core; the image spans about the width of the full Moon."
+          ]
+        },
+        {
+          "title": "25.4 The Center of the Galaxy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/25-4-the-center-of-the-galaxy",
+          "accessedOn": "2026-12-21",
+          "section": "OpenStax Astronomy 2e 25.4: The Mysterious Center of the Galaxy",
+          "supportedClaims": [
+            "Interstellar dust absorbs visible light, so we cannot see into the center of the Galaxy in visible light."
+          ]
+        }
+      ],
+      "notes": "Image record PIA12348 (Great Observatories composite: Spitzer, Hubble, Chandra). CC BY because ESA appears in the credit. Facts from the image description; dust blocking visible light from OpenStax 25.4. Credit names observatories, not the target. Different from the Milky Way band record (nts-0042)."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Three space telescopes combined infrared and X-ray light to see through thick dust toward the busy heart of our own galaxy. What region is shown?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Andromeda Galaxy core"
+      },
+      {
+        "id": "b",
+        "text": "Orion Nebula"
+      },
+      {
+        "id": "c",
+        "text": "Large Magellanic Cloud"
+      },
+      {
+        "id": "d",
+        "text": "Center of the Milky Way"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Andromeda is a separate galaxy; this image looks toward the middle of our own.",
+      "b": "The Orion Nebula is one star-forming cloud, far from the galaxy's center.",
+      "c": "The Large Magellanic Cloud is a separate satellite galaxy.",
+      "d": "Correct: this is the crowded central region of the Milky Way."
+    },
+    "image": {
+      "path": "/astro/nts-0076-1bc59dfb.webp",
+      "alt": "A wide, crowded band of stars and glowing gas in purple, blue, yellow and red, with a bright white patch right of center and arcs of glowing material.",
+      "revealedAlt": "The Milky Way's central region in a composite of Spitzer infrared, Hubble near-infrared and Chandra X-ray data; the galactic center lies in the bright white area right of and below the middle.",
+      "width": 1200,
+      "height": 599,
+      "credit": "NASA/JPL-Caltech/ESA/CXC/STScI",
+      "sourcePage": "https://images.nasa.gov/details/PIA12348",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "1bc59dfbb8452f4261f73beb766a0a1ffb235bd7a8dafdd3c66f226ffdb9611e",
+      "bytes": 213326,
+      "modifications": "Resized from 1920x959 to 1200x599 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0077",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Planet-forming disk",
+    "explanation": "Young stars are surrounded by flat disks of gas and dust where planets can form. Seen edge-on, the disk blocks the star's light and looks like a dark lane, while jets shoot out along the star's poles.",
+    "fact": "HH 30 is considered the prototype example of an edge-on protoplanetary disk.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: the dark lane can be mistaken for a galaxy dust lane; the hidden young star and jet are the clues.",
+      "sources": [
+        {
+          "title": "Dark Disks Around Young Stars - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA17835",
+          "accessedOn": "2026-12-22",
+          "section": "PIA17835: Dark Disks Around Young Stars",
+          "supportedClaims": [
+            "The Hubble image shows HH 30, the prototype of a gas-rich disk around a young star."
+          ]
+        },
+        {
+          "title": "Webb investigates a dusty and dynamic disc",
+          "publisher": "European Space Agency",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/webb-investigates-a-dusty-and-dynamic-disc",
+          "accessedOn": "2026-12-22",
+          "section": "Webb investigates a dusty and dynamic disc",
+          "supportedClaims": [
+            "HH 30 is an edge-on protoplanetary disc surrounded by jets; the source star is hidden behind the disc."
+          ]
+        }
+      ],
+      "notes": "Image record PIA17835 (Hubble, HH 30). The low pixel count reflects the source and is disclosed in alt. Facts from the image description and the ESA Webb HH 30 article. Credit neutral. nts-0040 asked about the jets; this record asks about the disk, with a different object and label."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Hubble saw a dark lane between two glowing lobes, with a thin jet shooting straight out. The young star is hidden in the middle. What is the dark lane?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Black hole shadow"
+      },
+      {
+        "id": "b",
+        "text": "Ring of a dying star"
+      },
+      {
+        "id": "c",
+        "text": "Galaxy dust lane"
+      },
+      {
+        "id": "d",
+        "text": "Planet-forming disk"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "A black hole's shadow is a round dark spot in a ring of light, not a flat lane around a young star.",
+      "b": "A dying star's shell is roughly round and lacks a thin jet from a hidden newborn star.",
+      "c": "A galaxy's dust lane spans billions of stars, not a single young star.",
+      "d": "Correct: HH 30 is a flat disk of gas and dust seen edge-on, where planets may form."
+    },
+    "image": {
+      "path": "/astro/nts-0077-46326cbf.webp",
+      "alt": "A small, pixelated image: a horizontal dark gap between two glowing white-orange layers, with a vertical green jet rising and falling from the center.",
+      "revealedAlt": "Herbig-Haro 30 in a Hubble image: an edge-on disk around a young star, with jets from its poles shown in green.",
+      "width": 1005,
+      "height": 1005,
+      "credit": "NASA/Hubble/STScI",
+      "sourcePage": "https://images.nasa.gov/details/PIA17835",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "46326cbf10ee18495d19761c8d9ba820d81a251579eb15a085572f71b1c56308",
+      "bytes": 55064,
+      "modifications": "Resized from 1005x1005 to 1005x1005 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0078",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Wolf-Rayet star",
+    "explanation": "Wolf-Rayet stars are massive stars near the end of their lives. They blow off their outer layers in strong winds, building clumpy clouds of gas and dust around them.",
+    "fact": "WR 124 lies about 15,000 light-years away in the constellation Sagitta.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: you need to know the name of the brief, mass-shedding stage of very massive stars.",
+      "sources": [
+        {
+          "title": "WR 124 (NIRCam and MIRI Composite Image) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/asset/webb/wr-124-nircam-and-miri-composite-image/",
+          "accessedOn": "2026-12-22",
+          "section": "WR 124 (NIRCam and MIRI Composite Image)",
+          "supportedClaims": [
+            "The nebula of gas and dust was ejected by the aging massive star."
+          ]
+        },
+        {
+          "title": "NASA’s Webb Telescope Captures Rarely Seen Prelude to Supernova - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/missions/webb/nasas-webb-telescope-captures-rarely-seen-prelude-to-supernova/",
+          "accessedOn": "2026-12-22",
+          "section": "NASA's Webb Telescope Captures Rarely Seen Prelude to Supernova",
+          "supportedClaims": [
+            "Only some massive stars go through a brief Wolf-Rayet phase before going supernova; WR 124 is 15,000 light-years away in Sagitta."
+          ]
+        }
+      ],
+      "notes": "Image from the NASA Webb WR 124 asset page (CC BY). Brief Wolf-Rayet phase before supernova, ejected nebula and distance from the Webb asset page and news release. Credit names the team only."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Webb found a brilliant, massive star wrapped in a clumpy cloud of gas and dust it has thrown off, a brief stage that only some stars reach before going supernova. What kind of star is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wolf-Rayet star"
+      },
+      {
+        "id": "b",
+        "text": "Red dwarf"
+      },
+      {
+        "id": "c",
+        "text": "White dwarf"
+      },
+      {
+        "id": "d",
+        "text": "Brown dwarf"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: WR 124 is a Wolf-Rayet star shedding its outer layers before a likely supernova.",
+      "b": "Red dwarfs are small, cool and long-lived, with no cloud of ejected gas.",
+      "c": "A white dwarf is the faint leftover core of a Sun-like star, not a brilliant massive star.",
+      "d": "A brown dwarf is too small to fuse hydrogen and could not make such a nebula."
+    },
+    "image": {
+      "path": "/astro/nts-0078-c2cd30eb.webp",
+      "alt": "A very bright star with long six-pointed spikes at the center of a pink, clumpy cloud of gas and dust, surrounded by many blue-white stars.",
+      "revealedAlt": "The Wolf-Rayet star WR 124 and its surrounding nebula in a Webb near- and mid-infrared composite.",
+      "width": 1200,
+      "height": 1182,
+      "credit": "NASA, ESA, CSA, STScI, Webb ERO Production Team",
+      "sourcePage": "https://science.nasa.gov/asset/webb/wr-124-nircam-and-miri-composite-image/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "c2cd30eb95ecef0fcb4b5aa614e9e22db6dcafddbce56c4404397a7a8781e644",
+      "bytes": 219254,
+      "modifications": "Resized from 2000x1970 to 1200x1182 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0079",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Miranda",
+    "explanation": "Miranda has patches of grooved ridges and valleys sitting next to old cratered ground, separated by sharp borders. Scientists still debate how such a mixed-up surface formed.",
+    "fact": "Miranda's giant fault canyons are up to 12 times as deep as the Grand Canyon.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: the \"patchwork\" description and Uranus clue are needed to pick out a small, rarely shown moon.",
+      "sources": [
+        {
+          "title": "Miranda Icy Face - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA18185",
+          "accessedOn": "2026-12-22",
+          "section": "PIA18185: Miranda Icy Face",
+          "supportedClaims": [
+            "Voyager 2 imaged Uranus's icy moon Miranda on January 24, 1986."
+          ]
+        },
+        {
+          "title": "Miranda - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/uranus/moons/miranda/",
+          "accessedOn": "2026-12-22",
+          "section": "Miranda overview",
+          "supportedClaims": [
+            "Miranda looks pieced together from mismatched parts; its fault canyons are up to 12 times as deep as the Grand Canyon."
+          ]
+        }
+      ],
+      "notes": "Image record PIA18185 (Voyager 2, 1986). Patchwork terrain and canyon depth from NASA Miranda overview. Credit neutral. Mimas (nts-0047) is a distractor only."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Voyager 2 saw this small icy moon of Uranus, which looks as if it were stitched together from mismatched patches, with canyons far deeper than the Grand Canyon. Which moon is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mimas"
+      },
+      {
+        "id": "b",
+        "text": "Miranda"
+      },
+      {
+        "id": "c",
+        "text": "Callisto"
+      },
+      {
+        "id": "d",
+        "text": "Phobos"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Mimas is a Saturn moon known for one giant crater, not patchwork terrain.",
+      "b": "Correct: Miranda's jumbled terrain and huge cliffs make it one of the strangest moons.",
+      "c": "Callisto orbits Jupiter and is evenly covered with craters.",
+      "d": "Phobos is a tiny potato-shaped moon of Mars."
+    },
+    "image": {
+      "path": "/astro/nts-0079-30cb13a2.webp",
+      "alt": "A gray, round icy moon with smoother cratered areas next to strange grooved and ridged patches, including a bright, layered region near the middle.",
+      "revealedAlt": "Miranda, a moon of Uranus, photographed by Voyager 2 on January 24, 1986.",
+      "width": 571,
+      "height": 574,
+      "credit": "NASA/JPL-Caltech",
+      "sourcePage": "https://images.nasa.gov/details/PIA18185",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "30cb13a2812f2cc121caf75b82b43e379e610a346b7a308bf1e35c813a444039",
+      "bytes": 87072,
+      "modifications": "Resized from 571x574 to 571x574 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0080",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Ceres",
+    "explanation": "Ceres is the largest object in the asteroid belt. Its bright crater spots are salty deposits that stand out against the darker surface.",
+    "fact": "Ceres' salts are not table salt; they are minerals such as magnesium sulfate.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: Vesta was visited by the same spacecraft; the dwarf planet and salt clues point to Ceres.",
+      "sources": [
+        {
+          "title": "Dawn Takes a Closer Look at Occator - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA19889",
+          "accessedOn": "2026-12-22",
+          "section": "PIA19889: Dawn Takes a Closer Look at Occator",
+          "supportedClaims": [
+            "Dawn imaged Occator crater on Ceres, with its bright spots."
+          ]
+        },
+        {
+          "title": "Ceres",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dwarf-planets/ceres/",
+          "accessedOn": "2026-12-22",
+          "section": "Ceres overview",
+          "supportedClaims": [
+            "Ceres is the largest object in the asteroid belt."
+          ]
+        },
+        {
+          "title": "Ceres: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
+          "accessedOn": "2026-12-22",
+          "section": "Ceres: Facts",
+          "supportedClaims": [
+            "Ceres' crust has large salt deposits made of minerals such as magnesium sulfate."
+          ]
+        }
+      ],
+      "notes": "Image record PIA19889 (Dawn, Occator crater). Bright spots from the image description; largest asteroid-belt object and salt deposits from NASA Ceres pages. The credit lists institutions only. Vesta (nts-0048) and Bennu (nts-0046) are distractors only."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Dawn found bright spots of salt inside a crater on this dwarf planet, the largest object in the asteroid belt. Which world is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vesta"
+      },
+      {
+        "id": "b",
+        "text": "Pluto"
+      },
+      {
+        "id": "c",
+        "text": "Ceres"
+      },
+      {
+        "id": "d",
+        "text": "Bennu"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Vesta was also visited by Dawn, but it is a large asteroid, not a dwarf planet, and lacks these bright salt patches.",
+      "b": "Pluto is a dwarf planet far beyond Neptune, not in the asteroid belt.",
+      "c": "Correct: Ceres is the only dwarf planet in the inner solar system, and its Occator crater holds bright salt deposits.",
+      "d": "Bennu is a small near-Earth asteroid, far smaller than a dwarf planet."
+    },
+    "image": {
+      "path": "/astro/nts-0080-fd8fa71e.webp",
+      "alt": "A gray, heavily cratered surface showing one large crater with brilliant white spots clustered near its center.",
+      "revealedAlt": "Occator crater on the dwarf planet Ceres, with its bright spots, imaged by NASA's Dawn spacecraft in 2015.",
+      "width": 1024,
+      "height": 1024,
+      "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+      "sourcePage": "https://images.nasa.gov/details/PIA19889",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "fd8fa71eb33ab92cad55fca08ade712f6b1b47e2b4e3c48b4dbe1d9ee05929cd",
+      "bytes": 187728,
+      "modifications": "Resized from 1024x1024 to 1024x1024 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  }
+]

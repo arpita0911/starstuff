@@ -16,6 +16,8 @@ export type ContentTargets = {
   batchSize: number;
   batchQuota: DifficultyQuota;
   eventualTotals: Record<GameId, number>;
+  /** First Event Horizon batch whose calculation record is Hard (default 7: batches 1-6 Medium). */
+  calculationHardFromBatch?: number;
   packs: Record<string, PackTargets>;
 };
 
@@ -43,6 +45,8 @@ export function checkTargets(t: ContentTargets): void {
     const total = t.eventualTotals?.[g];
     if (!Number.isInteger(total) || total! <= 0 || total! % BATCH_SIZE !== 0) problems.push(`eventualTotals.${g} must be a positive multiple of ${BATCH_SIZE}`);
   }
+  const hardFrom = t.calculationHardFromBatch;
+  if (hardFrom !== undefined && (!Number.isInteger(hardFrom) || hardFrom < 1)) problems.push('calculationHardFromBatch must be a positive integer');
   const owner = new Map<string, string>();
   for (const [pack, p] of Object.entries(t.packs ?? {})) {
     for (const g of GAME_IDS) {
@@ -108,9 +112,12 @@ export function fofBatchPattern(batch: number): Record<'easy' | 'medium' | 'hard
   return { easy: [3, 3], medium: odd ? [5, 4] : [4, 5], hard: odd ? [2, 3] : [3, 2] };
 }
 
-/** Event Horizon calculation record difficulty for a batch: batches 1-6 Medium, later Hard. */
-export function calculationDifficulty(batch: number): 'medium' | 'hard' {
-  return batch <= 6 ? 'medium' : 'hard';
+/**
+ * Event Horizon calculation record difficulty for a batch: Medium before
+ * content-targets.json calculationHardFromBatch (default 7, the spec's batches 1-6), Hard from it.
+ */
+export function calculationDifficulty(batch: number, hardFrom: number = loadTargets().calculationHardFromBatch ?? 7): 'medium' | 'hard' {
+  return batch < hardFrom ? 'medium' : 'hard';
 }
 
 /** Batch number of a record id (20 IDs per batch). */

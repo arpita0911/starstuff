@@ -2,7 +2,8 @@
 // cited claims can be checked against what the page actually says. Page text is untrusted data.
 // Usage: npx tsx scripts/research/fetch-source.ts --game-dir cosmic-mystery key=url [key=url ...]
 //        npx tsx scripts/research/fetch-source.ts --game-dir cosmic-mystery --grep key "phrase"
-// Registry: content/drafts/initial-v1/<game-dir>/work/sources.json; cache: work/cache/<key>.txt (git-ignored).
+// Registry: content/drafts/<pack>/<game-dir>/work/sources.json; cache: work/cache/<key>.txt (git-ignored).
+// --pack <id> selects the draft pack (default initial-v1; extension packs keep their own registry).
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, writeAtomic, writeJsonAtomic } from '../lib/content.ts';
@@ -65,15 +66,15 @@ export function publisherFor(url: string): string {
   return h;
 }
 
-export const workDir = (gameDir: string) => join(ROOT, 'content', 'drafts', 'initial-v1', gameDir, 'work');
+export const workDir = (gameDir: string, pack = 'initial-v1') => join(ROOT, 'content', 'drafts', pack, gameDir, 'work');
 
-export function loadRegistry(gameDir: string): Record<string, SourceEntry> {
-  const f = join(workDir(gameDir), 'sources.json');
+export function loadRegistry(gameDir: string, pack = 'initial-v1'): Record<string, SourceEntry> {
+  const f = join(workDir(gameDir, pack), 'sources.json');
   return existsSync(f) ? (JSON.parse(readFileSync(f, 'utf8')) as Record<string, SourceEntry>) : {};
 }
 
-export function cachedText(gameDir: string, key: string): string | undefined {
-  const f = join(workDir(gameDir), 'cache', `${key}.txt`);
+export function cachedText(gameDir: string, key: string, pack = 'initial-v1'): string | undefined {
+  const f = join(workDir(gameDir, pack), 'cache', `${key}.txt`);
   return existsSync(f) ? readFileSync(f, 'utf8') : undefined;
 }
 
@@ -92,10 +93,14 @@ async function main(): Promise<void> {
   if (gi < 0 || !argv[gi + 1]) throw new Error('--game-dir is required');
   const gameDir = argv[gi + 1]!;
   argv.splice(gi, 2);
-  const reg = loadRegistry(gameDir);
+  const pi = argv.indexOf('--pack');
+  const pack = pi >= 0 ? argv[pi + 1] : 'initial-v1';
+  if (!pack) throw new Error('--pack requires a value');
+  if (pi >= 0) argv.splice(pi, 2);
+  const reg = loadRegistry(gameDir, pack);
   if (argv[0] === '--grep') {
     const [, key, ...phrases] = argv;
-    const text = cachedText(gameDir, key!);
+    const text = cachedText(gameDir, key!, pack);
     if (!text) throw new Error(`no cache for ${key}`);
     for (const p of phrases) {
       const re = new RegExp(p, 'gi');
@@ -121,7 +126,7 @@ async function main(): Promise<void> {
         const { status, finalUrl, html } = await fetchOne(url);
         const { title, text } = htmlToText(html);
         if (status === 200 && text.length > 500) {
-          writeAtomic(join(workDir(gameDir), 'cache', `${key}.txt`), `${text}\n`);
+          writeAtomic(join(workDir(gameDir, pack), 'cache', `${key}.txt`), `${text}\n`);
           reg[key] = { url, finalUrl, title, publisher: publisherFor(finalUrl), status, accessedOn: today, chars: text.length };
         }
         return `${status === 200 ? 'OK ' : 'ERR'} ${key} ${status} ${text.length}ch "${title.slice(0, 90)}"${finalUrl !== url ? ` -> ${finalUrl}` : ''}`;
@@ -130,7 +135,7 @@ async function main(): Promise<void> {
       }
     }),
   );
-  writeJsonAtomic(join(workDir(gameDir), 'sources.json'), Object.fromEntries(Object.entries(reg).sort(([a], [b]) => a.localeCompare(b))));
+  writeJsonAtomic(join(workDir(gameDir, pack), 'sources.json'), Object.fromEntries(Object.entries(reg).sort(([a], [b]) => a.localeCompare(b))));
   for (const r of results) console.log(r);
 }
 

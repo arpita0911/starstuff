@@ -11,13 +11,16 @@
 //
 // download saves the original to content/incoming-media/<nts-id>.<ext> (git-ignored), rejects
 // HTML/error bodies and undecodable files, and records the retrieval in work/image-research.json.
+// STARSTUFF_PACK=<pack> selects the draft pack whose work/ folder is used (default initial-v1).
 import { existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import sharp, { type Metadata } from 'sharp';
 import { ROOT, readJson, sha256, writeAtomic, writeJsonAtomic } from '../lib/content.ts';
 
 const API = 'https://images-api.nasa.gov';
-const RESEARCH = join(ROOT, 'content', 'drafts', 'initial-v1', 'name-that-space', 'work', 'image-research.json');
+const PACK = process.env.STARSTUFF_PACK || 'initial-v1';
+const WORK = join(ROOT, 'content', 'drafts', PACK, 'name-that-space', 'work');
+const RESEARCH = join(WORK, 'image-research.json');
 const HEADERS = { 'User-Agent': 'starstuff-content-research/1.0' };
 
 async function getJson<T>(url: string): Promise<T> {
@@ -191,7 +194,7 @@ async function page(url: string): Promise<void> {
  */
 async function register(): Promise<void> {
   const all = existsSync(RESEARCH) ? readJson<ResearchEntry[]>(RESEARCH) : [];
-  const work = join(ROOT, 'content', 'drafts', 'initial-v1', 'name-that-space', 'work');
+  const work = WORK;
   const regFile = join(work, 'sources.json');
   const reg = existsSync(regFile) ? readJson<Record<string, unknown>>(regFile) : {};
   for (const e of all.filter((x) => x.nasaId)) {

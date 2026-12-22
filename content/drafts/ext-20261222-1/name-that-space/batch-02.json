@@ -1,0 +1,1552 @@
+[
+  {
+    "id": "nts-0021",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "The Moon",
+    "explanation": "The dark patches are maria, ancient plains of solidified lava, and the brighter areas are older, heavily cratered highlands. Galileo looked back at the Moon on its way to Jupiter.",
+    "fact": "The Moon is so far away that about 30 Earth-sized planets could fit in the gap between Earth and the Moon.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the familiar face of the Moon with its dark maria is recognizable to almost everyone.",
+      "sources": [
+        {
+          "title": "Earth Moon - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA00405",
+          "accessedOn": "2026-12-22",
+          "section": "PIA00405: Earth Moon",
+          "supportedClaims": [
+            "Galileo imaged Earth's Moon on Dec. 7, 1992 on its way to Jupiter; the bright rayed crater near the bottom is Tycho."
+          ]
+        },
+        {
+          "title": "Moon Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Moon: Facts, Size and Distance",
+          "supportedClaims": [
+            "The Moon averages 384,400 km from Earth, enough room for about 30 Earth-sized planets in between."
+          ]
+        }
+      ],
+      "notes": "Image record PIA00405 (Galileo, Dec. 7, 1992; Tycho identified in the description). Distance comparison from NASA Moon facts (the recession-rate fact was avoided because cm-0024 uses it). Credit is neutral. Distractors are other gray cratered bodies."
+    },
+    "gameId": "name_that_space",
+    "prompt": "The Galileo spacecraft took this picture in 1992 while leaving Earth behind on its way to Jupiter. Which world is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mercury"
+      },
+      {
+        "id": "b",
+        "text": "Callisto"
+      },
+      {
+        "id": "c",
+        "text": "The Moon"
+      },
+      {
+        "id": "d",
+        "text": "Ceres"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Mercury is also gray and cratered, but it lacks the large dark plains seen here, and Galileo never photographed it.",
+      "b": "Callisto is a dark, evenly cratered moon of Jupiter without broad smooth dark patches.",
+      "c": "Correct: dark lava plains (maria), bright highlands and the rayed crater Tycho near the bottom mark Earth's Moon.",
+      "d": "Ceres is a small dwarf planet in the asteroid belt, much less detailed than this from afar and without maria."
+    },
+    "image": {
+      "path": "/astro/nts-0021-012f98d2.webp",
+      "alt": "A round gray world with large dark patches across its face, bright cratered regions and a bright crater with long rays near the bottom.",
+      "revealedAlt": "Earth's Moon photographed by the Galileo spacecraft on Dec. 7, 1992, with the rayed crater Tycho near the bottom.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/JPL/USGS",
+      "sourcePage": "https://images.nasa.gov/details/PIA00405",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "012f98d2bcd4136961d577ffc2ab339dad36c13d6e05698fb768bf3f2765c634",
+      "bytes": 159660,
+      "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0022",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Neptune",
+    "explanation": "Neptune's blue color comes from methane in its atmosphere. The dark oval is the Great Dark Spot, a storm large enough to swallow Earth that later disappeared.",
+    "fact": "Neptune is the windiest planet: its winds whip clouds of frozen methane at more than 1,200 miles per hour (2,000 km/h).",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the prompt says it is a distant blue planet visited by Voyager 2; Uranus is the close competitor.",
+      "sources": [
+        {
+          "title": "PIA01492 - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA01492",
+          "accessedOn": "2026-12-22",
+          "section": "PIA01492: Neptune from Voyager 2",
+          "supportedClaims": [
+            "Voyager 2's last whole-planet images of Neptune show the Great Dark Spot and its bright companion clouds."
+          ]
+        },
+        {
+          "title": "Neptune: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/neptune/neptune-facts/",
+          "accessedOn": "2026-12-22",
+          "section": "Neptune: Facts, Atmosphere",
+          "supportedClaims": [
+            "Neptune is the windiest world, with winds above 1,200 mph; the 1989 Great Dark Spot could hold Earth and has since disappeared."
+          ]
+        }
+      ],
+      "notes": "Image record PIA01492 (Voyager 2 green/orange filter whole-planet image showing the Great Dark Spot). Storm size, disappearance and wind speeds from NASA Neptune facts. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Voyager 2 took this picture in 1989 as it became the only spacecraft ever to fly past this distant blue planet. Which planet is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Neptune"
+      },
+      {
+        "id": "b",
+        "text": "Uranus"
+      },
+      {
+        "id": "c",
+        "text": "Earth"
+      },
+      {
+        "id": "d",
+        "text": "Saturn"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: a deep blue disk with a large dark storm and bright wispy clouds is Neptune as Voyager 2 saw it.",
+      "b": "Uranus is a paler blue-green and looked almost featureless to Voyager 2.",
+      "c": "Earth shows white swirling clouds, oceans and land, not a uniform blue gas disk with a dark oval.",
+      "d": "Saturn is pale gold and surrounded by bright, broad rings."
+    },
+    "image": {
+      "path": "/astro/nts-0022-f4ad2759.webp",
+      "alt": "A deep blue planet with a large dark oval storm near the middle, a few bright white wisps beside it and faint bands toward the bottom.",
+      "revealedAlt": "Neptune photographed by Voyager 2 in 1989, showing the Great Dark Spot and its bright companion clouds.",
+      "width": 1200,
+      "height": 1198,
+      "credit": "NASA/JPL",
+      "sourcePage": "https://images.nasa.gov/details/PIA01492",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "f4ad2759be8bea50001ad6ab7178e3656cb0c525389d537b40a57c5bb877cd30",
+      "bytes": 120136,
+      "modifications": "Resized from 1920x1917 to 1200x1198 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0023",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Comet",
+    "explanation": "Comets are icy bodies that release gas and dust when they near the Sun, forming a glowing head and a tail. Comet NEOWISE was easy to see without a telescope in mid-2020.",
+    "fact": "Comets actually grow two tails: a curved dust tail and a straighter tail of electrically charged gas.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the head-and-tail shape is the classic comet; the distractors are other things seen in the night sky.",
+      "sources": [
+        {
+          "title": "Comet NEOWISE Over Washington - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/NHQ202007120001",
+          "accessedOn": "2026-12-22",
+          "section": "NHQ202007120001: Comet NEOWISE Over Washington",
+          "supportedClaims": [
+            "Comet NEOWISE was photographed before sunrise over Washington on July 12, 2020."
+          ]
+        },
+        {
+          "title": "Comet Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/comets/facts/",
+          "accessedOn": "2026-12-22",
+          "section": "Comet Facts",
+          "supportedClaims": [
+            "Sunlight and the solar wind can push a comet's dust and gas into a long tail; comets have a dust tail and an ion (gas) tail."
+          ]
+        }
+      ],
+      "notes": "Image record NHQ202007120001 (NASA/Bill Ingalls; metadata: Released to Public, NASA guidelines). Comet identity in the description. Two tails from NASA comet facts. Credit is a photographer name, not the comet."
+    },
+    "gameId": "name_that_space",
+    "prompt": "A NASA photographer captured this fuzzy streak in the dawn sky over Washington, D.C., in July 2020. What kind of object is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Meteor"
+      },
+      {
+        "id": "b",
+        "text": "Satellite"
+      },
+      {
+        "id": "c",
+        "text": "Aurora"
+      },
+      {
+        "id": "d",
+        "text": "Comet"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "A meteor flashes across the sky in a second or two; this object stayed in the sky for weeks with a fixed fan-shaped tail.",
+      "b": "A satellite looks like a moving point of light, not a glowing head with a tail.",
+      "c": "An aurora is a broad curtain of colored light, not a small object with a tail.",
+      "d": "Correct: a bright head with a tail streaming away from the Sun is a comet, here Comet NEOWISE."
+    },
+    "image": {
+      "path": "/astro/nts-0023-c659fca4.webp",
+      "alt": "A dark pre-dawn sky with a small bright point trailing a faint, curving fan of light.",
+      "revealedAlt": "Comet NEOWISE (C/2020 F3) seen before sunrise over Washington, D.C., on July 12, 2020.",
+      "width": 1200,
+      "height": 968,
+      "credit": "NASA/Bill Ingalls",
+      "sourcePage": "https://images.nasa.gov/details/NHQ202007120001",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "c659fca410dd011be67ac2cf084d69db31f9855375fd5ca0282f194b0090f3f8",
+      "bytes": 42578,
+      "modifications": "Resized from 1919x1548 to 1200x968 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0024",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "stellar_physics",
+    "answerLabel": "Pleiades",
+    "explanation": "The Pleiades, also called the Seven Sisters, is a young open cluster of stars loosely held together by gravity. In this infrared image the dust clouds around the stars glow pink.",
+    "fact": "The Pleiades holds more than a thousand stars, but only a handful of its brightest are visible to the eye.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the prompt's naked-eye \"tiny dipper\" in Taurus points to the best-known star cluster; the Hyades are the close competitor.",
+      "sources": [
+        {
+          "title": "Pink Pleiades - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA09262",
+          "accessedOn": "2026-12-22",
+          "section": "PIA09262: Pink Pleiades",
+          "supportedClaims": [
+            "Spitzer's infrared image shows the Seven Sisters, the Pleiades star cluster, among clouds of dust."
+          ]
+        },
+        {
+          "title": "Messier 45 (The Pleiades) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/",
+          "accessedOn": "2026-12-22",
+          "section": "Messier 45 (The Pleiades)",
+          "supportedClaims": [
+            "The Pleiades, or Seven Sisters, is an open cluster in Taurus visible to the unaided eye, with over a thousand loosely bound stars."
+          ]
+        }
+      ],
+      "notes": "Image record PIA09262 (Spitzer infrared). Cluster facts from the Hubble Messier 45 page (open cluster, Taurus, over a thousand stars). Credit neutral. Hyades/Beehive are real naked-eye open clusters used as distractors."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This infrared view shows a star cluster in Taurus that many people can spot with the naked eye as a tiny dipper-shaped group. Which cluster is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Omega Centauri"
+      },
+      {
+        "id": "b",
+        "text": "Pleiades"
+      },
+      {
+        "id": "c",
+        "text": "Beehive Cluster"
+      },
+      {
+        "id": "d",
+        "text": "Hyades"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Omega Centauri is a huge globular cluster in the southern sky that looks like a fuzzy ball, not a small dipper shape.",
+      "b": "Correct: the Pleiades, or Seven Sisters, is the small dipper-shaped cluster in Taurus, wrapped here in glowing dust.",
+      "c": "The Beehive is an open cluster too, but it lies in Cancer and looks like a faint smudge to the eye.",
+      "d": "The Hyades also lie in Taurus, but they form a larger V shape around the star Aldebaran."
+    },
+    "image": {
+      "path": "/astro/nts-0024-f8d3c35e.webp",
+      "alt": "A field of bright bluish-white stars set against wispy pink and red clouds of dust.",
+      "revealedAlt": "The Pleiades (Seven Sisters) star cluster in infrared light from the Spitzer Space Telescope, surrounded by clouds of dust.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/JPL-Caltech",
+      "sourcePage": "https://images.nasa.gov/details/PIA09262",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "f8d3c35ec301a4d7335e88dfbd641358cb666b75352efbf931de8209bf13c568",
+      "bytes": 153716,
+      "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0025",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Lunar eclipse",
+    "explanation": "A lunar eclipse happens at full moon when Earth passes directly between the Sun and the Moon, so Earth's shadow falls on the Moon. The shadow's edge is curved because Earth is round.",
+    "fact": "During totality the Moon often turns red, because Earth's atmosphere scatters away blue light and bends reddish sunlight into the shadow.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the prompt mentions a shadow crossing the full Moon; the distractors are common phase and eclipse mix-ups.",
+      "sources": [
+        {
+          "title": "Total Lunar Eclipse - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/201012210001HQ",
+          "accessedOn": "2026-12-22",
+          "section": "201012210001HQ: Total Lunar Eclipse",
+          "supportedClaims": [
+            "The photo shows the full Moon being shadowed by Earth at the start of the Dec. 21, 2010 total lunar eclipse."
+          ]
+        },
+        {
+          "title": "Eclipses and the Moon - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/eclipses/",
+          "accessedOn": "2026-12-22",
+          "section": "Lunar Eclipse Basics; Types of Lunar Eclipses",
+          "supportedClaims": [
+            "Lunar eclipses occur at full moon when Earth is between the Sun and Moon; in totality, red and orange light filtered through Earth's atmosphere dimly lights the Moon."
+          ]
+        }
+      ],
+      "notes": "Image record 201012210001HQ (NASA/Bill Ingalls, early phase of the Dec. 21, 2010 total lunar eclipse). Mechanism and red color from NASA \"The Moon & Eclipses\". Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "On the night of Dec. 21, 2010, a curved shadow slowly crept across the full Moon. What event does this photo show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solar eclipse"
+      },
+      {
+        "id": "b",
+        "text": "Lunar eclipse"
+      },
+      {
+        "id": "c",
+        "text": "New moon"
+      },
+      {
+        "id": "d",
+        "text": "Crescent moon"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "In a solar eclipse the Moon blocks the Sun; here it is the Moon itself being darkened.",
+      "b": "Correct: Earth's round shadow is falling on the full Moon, which is a lunar eclipse.",
+      "c": "At new moon the Moon's sunlit side faces away from us, so it is not visible at all at night.",
+      "d": "A crescent is a normal phase with a sharp sunlit edge; it does not happen at full moon."
+    },
+    "image": {
+      "path": "/astro/nts-0025-a137cadd.webp",
+      "alt": "A bright gray Moon against a black sky, with its left side covered by a dark, curved shadow.",
+      "revealedAlt": "The start of the total lunar eclipse of Dec. 21, 2010, photographed from Arlington, Virginia, as Earth's shadow covers part of the full Moon.",
+      "width": 1200,
+      "height": 799,
+      "credit": "NASA/Bill Ingalls",
+      "sourcePage": "https://images.nasa.gov/details/201012210001HQ",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "a137cadd07c194805cdfa9adcd9ef0ea2e146f3ad790bd0b749776846dcae8f7",
+      "bytes": 18748,
+      "modifications": "Resized from 2210x1471 to 1200x799 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0026",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "stellar_physics",
+    "answerLabel": "Orion Nebula",
+    "explanation": "The Orion Nebula is a vast cloud where new stars are forming, lit up by hot young stars at its heart. It is the fuzzy \"star\" in the middle of Orion's sword.",
+    "fact": "At about 1,500 light-years away, the Orion Nebula is the closest large star-forming region to Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the Orion Nebula is one of the most famous sights in the sky, and the prompt points to Orion's sword.",
+      "sources": [
+        {
+          "title": "Chaos at the Heart of Orion - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA01322",
+          "accessedOn": "2026-12-22",
+          "section": "PIA01322: Chaos at the Heart of Orion",
+          "supportedClaims": [
+            "Spitzer and Hubble together imaged the star-forming Orion nebula about 1,500 light-years away."
+          ]
+        },
+        {
+          "title": "Messier 42 (The Orion Nebula) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 42 (Orion Nebula)",
+          "supportedClaims": [
+            "The Orion Nebula is visible to the unaided eye, lies 1,500 light-years away and is the closest large star-forming region to Earth."
+          ]
+        }
+      ],
+      "notes": "Image record PIA01322 (Spitzer + Hubble, NASA/JPL-Caltech/STScI). A Hubble Messier 42 image was rejected because its required credit names the Orion Treasury project. Distance and \"closest large star-forming region\" from the Hubble Messier 42 page."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Spitzer and Hubble combined their views of this star-forming cloud, which is visible to the naked eye in the \"sword\" of a famous winter constellation. Which nebula is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Crab Nebula"
+      },
+      {
+        "id": "b",
+        "text": "Helix Nebula"
+      },
+      {
+        "id": "c",
+        "text": "Orion Nebula"
+      },
+      {
+        "id": "d",
+        "text": "Ring Nebula"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "The Crab Nebula is the wreck of an exploded star and is far too faint to see without a telescope.",
+      "b": "The Helix Nebula is a shell of gas around a dying star, not a stellar nursery.",
+      "c": "Correct: the bright star-forming cloud in the sword of Orion is the Orion Nebula.",
+      "d": "The Ring Nebula is a small glowing shell around a dying star in Lyra."
+    },
+    "image": {
+      "path": "/astro/nts-0026-d74a62d4.webp",
+      "alt": "A billowing cloud of gas and dust in orange, gold and teal, with a bright glowing center and scattered stars.",
+      "revealedAlt": "The Orion Nebula in a combined Spitzer (infrared) and Hubble (visible) image, a star-forming cloud about 1,500 light-years away.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/JPL-Caltech/STScI",
+      "sourcePage": "https://images.nasa.gov/details/PIA01322",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "d74a62d461e2991afd29f4466c4c319559862528e9db09f4e143868aa69f6c5e",
+      "bytes": 175978,
+      "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0027",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Enceladus",
+    "explanation": "Enceladus sprays water vapor and ice grains from fractures nicknamed \"tiger stripes.\" The water comes from a salty ocean hidden under its icy crust.",
+    "fact": "Because Enceladus shoots its ocean into space, Cassini could sample it simply by flying through the plumes.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: Enceladus's geysers are famous among space fans; Europa is the close competitor as another icy ocean moon.",
+      "sources": [
+        {
+          "title": "Bursting at the Seams: the Geyser Basin of Enceladus - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA11688",
+          "accessedOn": "2026-12-22",
+          "section": "PIA11688: Bursting at the Seams: the Geyser Basin of Enceladus",
+          "supportedClaims": [
+            "Cassini captured plumes spraying water ice from many locations along the tiger stripes near the south pole of Enceladus."
+          ]
+        },
+        {
+          "title": "Enceladus - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+          "accessedOn": "2026-12-21",
+          "section": "Enceladus: Overview",
+          "supportedClaims": [
+            "Enceladus has geyser-like jets of water vapor and ice and sprays its subsurface ocean into space where spacecraft can sample it."
+          ]
+        }
+      ],
+      "notes": "Image record PIA11688 (Cassini, geyser basin plumes along the tiger stripes). Ocean and sampling from NASA Enceladus overview. Credit neutral. An annotated jet-source map and a faint plume image were rejected."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Cassini photographed these fountains of icy spray shooting from cracks near the south pole of a small, bright moon. Which moon is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Europa"
+      },
+      {
+        "id": "b",
+        "text": "Titan"
+      },
+      {
+        "id": "c",
+        "text": "Io"
+      },
+      {
+        "id": "d",
+        "text": "Enceladus"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Europa is an icy moon of Jupiter that may vent water occasionally, but Cassini's famous geyser images are not of Europa.",
+      "b": "Titan is a large moon wrapped in thick orange haze, with no visible jets.",
+      "c": "Io erupts hot sulfur-rich lava from volcanoes, not sprays of water ice.",
+      "d": "Correct: jets of water ice from the \"tiger stripe\" fractures at the south pole belong to Saturn's moon Enceladus."
+    },
+    "image": {
+      "path": "/astro/nts-0027-5f6ee6e0.webp",
+      "alt": "The curved edge of a bright, icy moon against black space, with many thin white jets of spray rising from its surface.",
+      "revealedAlt": "Plumes of water ice spraying from the \"tiger stripe\" fractures near the south pole of Saturn's moon Enceladus, imaged by Cassini.",
+      "width": 1200,
+      "height": 742,
+      "credit": "NASA/JPL/Space Science Institute",
+      "sourcePage": "https://images.nasa.gov/details/PIA11688",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "5f6ee6e09f6dfc49dedc0cc6c1c874f4d99ded2b62fa98da59d7a9606189b009",
+      "bytes": 26474,
+      "modifications": "Resized from 1580x977 to 1200x742 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0028",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Helix Nebula",
+    "explanation": "The Helix is a planetary nebula: the outer layers a dying Sun-like star has puffed away, lit up by the hot core left behind. It shows the eventual fate of our own Sun.",
+    "fact": "Planetary nebulae have nothing to do with planets; early astronomers named them because they looked like the round disks of Uranus and Neptune in small telescopes.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the player must connect \"gas shell of a dying star\" with the right named nebula; the other choices are star-forming clouds.",
+      "sources": [
+        {
+          "title": "NGC 7293, the Helix Nebula - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA15658",
+          "accessedOn": "2026-12-22",
+          "section": "PIA15658: NGC 7293, the Helix Nebula",
+          "supportedClaims": [
+            "The Helix nebula, seen in ultraviolet by GALEX, is the nearest planetary nebula, the eventual fate of a Sun-like star."
+          ]
+        },
+        {
+          "title": "White Dwarfs - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html",
+          "accessedOn": "2026-12-21",
+          "section": "White Dwarf Stars",
+          "supportedClaims": [
+            "A dying star's white dwarf is surrounded by an expanding gas shell called a planetary nebula, named because early observers thought they looked like Uranus and Neptune."
+          ]
+        }
+      ],
+      "notes": "Image record PIA15658 (GALEX ultraviolet; nearest planetary nebula). Naming origin from Imagine the Universe (white dwarfs). Credit neutral. Ring and Cat's Eye avoided as options (Ring used in nts-0008)."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This glowing eye-shaped cloud is the nearest example of the gas shell a Sun-like star throws off as it dies. Which nebula is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Helix Nebula"
+      },
+      {
+        "id": "b",
+        "text": "Lagoon Nebula"
+      },
+      {
+        "id": "c",
+        "text": "Trifid Nebula"
+      },
+      {
+        "id": "d",
+        "text": "Orion Nebula"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: the Helix Nebula is the closest planetary nebula, an eye-like shell of gas around a dying star.",
+      "b": "The Lagoon Nebula is a star-forming cloud, not the remains of a dying star.",
+      "c": "The Trifid Nebula is a star-forming cloud split by dark dust lanes.",
+      "d": "The Orion Nebula is a stellar nursery where new stars are being born."
+    },
+    "image": {
+      "path": "/astro/nts-0028-46b36621.webp",
+      "alt": "A round, eye-like cloud with a bright bluish-white center surrounded by fainter rings, set in a circular field of stars.",
+      "revealedAlt": "The Helix Nebula (NGC 7293) in ultraviolet light from the Galaxy Evolution Explorer, the nearest planetary nebula.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/JPL-Caltech",
+      "sourcePage": "https://images.nasa.gov/details/PIA15658",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "46b36621f2dffb91b1f5f954578815c54f4a8ba8ab23210172cdc9fadd2e2d8e",
+      "bytes": 251102,
+      "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0029",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Triangulum Galaxy",
+    "explanation": "The Triangulum Galaxy is a spiral about half the size of the Milky Way and about 3 million light-years away. Hubble combined dozens of pointings into one gigantic mosaic.",
+    "fact": "On a very dark night, the Triangulum Galaxy can be glimpsed with the naked eye, making it one of the most distant things you can see without a telescope.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: requires knowing the Local Group's membership; Andromeda is excluded by the prompt.",
+      "sources": [
+        {
+          "title": "Messier 33 (The Triangulum Galaxy) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 33 (Triangulum Galaxy)",
+          "supportedClaims": [
+            "M33, about half the Milky Way's size and about 3 million light-years away, is the third-largest galaxy in the Local Group; the image is a Hubble mosaic of about 54 pointings."
+          ]
+        }
+      ],
+      "notes": "Image from the Hubble Messier 33 page (heic1901a mosaic; ESA co-credit, so CC BY 4.0 applies; credit does not name the galaxy). Size, distance, rank and naked-eye visibility under very dark skies from the same page."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Hubble built this huge mosaic of a spiral galaxy that is the third-largest member of our Local Group, after the Milky Way and Andromeda. Which galaxy is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whirlpool Galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Triangulum Galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Sombrero Galaxy"
+      },
+      {
+        "id": "d",
+        "text": "Large Magellanic Cloud"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "The Whirlpool Galaxy is a spiral too, but it lies about 30 million light-years away, far outside the Local Group.",
+      "b": "Correct: the Triangulum Galaxy (M33) is the Local Group's third-largest galaxy.",
+      "c": "The Sombrero Galaxy is far outside the Local Group and is seen nearly edge-on.",
+      "d": "The Large Magellanic Cloud is a much smaller satellite galaxy of the Milky Way."
+    },
+    "image": {
+      "path": "/astro/nts-0029-04726cc1.webp",
+      "alt": "The crowded inner region of a spiral galaxy, filled with millions of stars, a golden glowing center and patches of pink and blue star formation.",
+      "revealedAlt": "Hubble mosaic of the central region and inner spiral arms of the Triangulum Galaxy (Messier 33).",
+      "width": 1200,
+      "height": 675,
+      "credit": "NASA, ESA, and M. Durbin, J. Dalcanton and B. F. Williams (University of Washington)",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "04726cc1660f0a0abb1954b91220a8fb74f51bb894354e4facd31adfd06bdf1e",
+      "bytes": 270660,
+      "modifications": "Resized from 3000x1688 to 1200x675 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0030",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Supernova remnant",
+    "explanation": "Cassiopeia A is the expanding debris of a massive star that blew itself apart. Its colors come from infrared, visible and X-ray light, which trace dust and gases at different temperatures.",
+    "fact": "Material blasted out by a supernova carries newly made heavy elements into space, where they can become part of future stars and planets.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the player must recognize a round shell of explosion debris and tell it apart from a planetary nebula.",
+      "sources": [
+        {
+          "title": "Cassiopeia A: Death Becomes Her - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA03519",
+          "accessedOn": "2026-12-22",
+          "section": "PIA03519: Cassiopeia A: Death Becomes Her",
+          "supportedClaims": [
+            "This false-color image from three Great Observatories shows Cassiopeia A, a supernova remnant 10,000 light-years away."
+          ]
+        },
+        {
+          "title": "Supernovae - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/supernovae1.html",
+          "accessedOn": "2026-12-21",
+          "section": "Supernovae",
+          "supportedClaims": [
+            "Material blasted away by a supernova is called a supernova remnant."
+          ]
+        }
+      ],
+      "notes": "Image record PIA03519 (Spitzer/Hubble/Chandra false-color composite; credit neutral). The prompt names the constellation, not the object. Remnant definition from Imagine the Universe (supernovae)."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Three NASA space telescopes combined their views of this colorful expanding shell, about 10,000 light-years away in Cassiopeia. What kind of object is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Planetary nebula"
+      },
+      {
+        "id": "b",
+        "text": "Spiral galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Supernova remnant"
+      },
+      {
+        "id": "d",
+        "text": "Star-forming nebula"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "A planetary nebula is the gentle shell of a dying Sun-like star; this is the shattered debris of a massive star's explosion.",
+      "b": "A spiral galaxy has a bright core and arms of stars, not a tangled shell of hot gas.",
+      "c": "Correct: this is Cassiopeia A, the expanding debris of a star that exploded as a supernova.",
+      "d": "Star-forming nebulae are dusty clouds lit by young stars, not a round shell of blast debris."
+    },
+    "image": {
+      "path": "/astro/nts-0030-4781c618.webp",
+      "alt": "A round, tangled shell of glowing filaments in red, yellow, green and blue, with a dark center, surrounded by stars.",
+      "revealedAlt": "Supernova remnant Cassiopeia A in a false-color composite from the Spitzer, Hubble and Chandra space telescopes.",
+      "width": 1200,
+      "height": 882,
+      "credit": "NASA/JPL-Caltech/STScI/CXC/SAO",
+      "sourcePage": "https://images.nasa.gov/details/PIA03519",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "4781c618393f9fb801199b74ab4c35dac40da3aacb0e65f98827ab8dd185f5df",
+      "bytes": 195224,
+      "modifications": "Resized from 1835x1348 to 1200x882 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0031",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Lagoon Nebula",
+    "explanation": "The Lagoon Nebula is a giant cloud of gas collapsing into new stars, whose ultraviolet light makes the gas glow and erodes the clouds into the shapes seen here.",
+    "fact": "The Lagoon Nebula is a star nursery about 100 light-years across, 4,000 to 5,000 light-years from Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the prompt gives the naming clue and constellation; the distractors are other famous named nebulae.",
+      "sources": [
+        {
+          "title": "Hubble reveals heart of Lagoon Nebula - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001955",
+          "accessedOn": "2026-12-22",
+          "section": "Hubble reveals heart of Lagoon Nebula",
+          "supportedClaims": [
+            "Hubble's ACS imaged the heart of the Lagoon Nebula (M8), named for its lagoon-shaped dust lane; it lies 4,000-5,000 light-years away in Sagittarius and spans about 100 light-years."
+          ]
+        }
+      ],
+      "notes": "Image record GSFC_20171208_Archive_e001955 (NASA/ESA Hubble ACS close-up; credit line \"NASA, ESA\" in the description, so CC BY 4.0 applies). All facts from that release text."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Hubble zoomed into the heart of this huge star-forming cloud in Sagittarius, named after a wide lagoon-shaped dust lane seen in wider views. Which nebula is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eagle Nebula"
+      },
+      {
+        "id": "b",
+        "text": "Crab Nebula"
+      },
+      {
+        "id": "c",
+        "text": "Horsehead Nebula"
+      },
+      {
+        "id": "d",
+        "text": "Lagoon Nebula"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "The Eagle Nebula is famous for its dark pillars, not a lagoon-shaped dust lane.",
+      "b": "The Crab Nebula is the remains of an exploded star in Taurus.",
+      "c": "The Horsehead is a small dark cloud in Orion.",
+      "d": "Correct: Messier 8 in Sagittarius is called the Lagoon Nebula after its lagoon-shaped dust lane."
+    },
+    "image": {
+      "path": "/astro/nts-0031-0ce4d938.webp",
+      "alt": "Billowing clouds of gas and dust in gold, tan and rust colors with sandy, beach-like textures and a few bright stars.",
+      "revealedAlt": "Hubble close-up of the heart of the Lagoon Nebula (Messier 8), sculpted by radiation from hot young stars.",
+      "width": 1200,
+      "height": 613,
+      "credit": "NASA, ESA",
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001955",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "0ce4d938bf3e78cf009bd0864c9e57cf9abb6fddf86c35e84906689ca369206b",
+      "bytes": 122846,
+      "modifications": "Resized from 1920x981 to 1200x613 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0032",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Phobos",
+    "explanation": "Phobos is a small, irregular moon only about 27 km long. It orbits so close to Mars that it goes around three times each Martian day.",
+    "fact": "Phobos is so close to Mars that from some places on the planet's surface it cannot always be seen.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: requires knowing Mars's two moons and telling them apart; Deimos is the direct competitor.",
+      "sources": [
+        {
+          "title": "Phobos from 5,800 Kilometers - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA10367",
+          "accessedOn": "2026-12-22",
+          "section": "PIA10367: Phobos from 5,800 Kilometers",
+          "supportedClaims": [
+            "This HiRISE image shows Phobos from 5,800 km."
+          ]
+        },
+        {
+          "title": "Phobos - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mars/moons/phobos/",
+          "accessedOn": "2026-12-22",
+          "section": "Phobos: Overview",
+          "supportedClaims": [
+            "Phobos is the larger of Mars's two moons, 27 x 22 x 18 km, orbits three times a day and is so close that it cannot always be seen from some places on Mars."
+          ]
+        }
+      ],
+      "notes": "Image record PIA10367 (HiRISE, Phobos from 5,800 km). Size, orbit rate and visibility from NASA Phobos page. Deimos period (~30 hours) is general knowledge, used only as a distinction. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "A camera orbiting Mars took this close-up of a small, lumpy, grooved moon that circles the planet three times a day. Which moon is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phobos"
+      },
+      {
+        "id": "b",
+        "text": "Deimos"
+      },
+      {
+        "id": "c",
+        "text": "Hyperion"
+      },
+      {
+        "id": "d",
+        "text": "Callisto"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: Phobos is the larger of Mars's two moons, with a huge crater and long grooves.",
+      "b": "Deimos is Mars's other moon, but it is smaller, smoother and orbits much farther out, about once every 30 hours.",
+      "c": "Hyperion is a spongy-looking lumpy moon, but it orbits Saturn.",
+      "d": "Callisto is a large round moon of Jupiter."
+    },
+    "image": {
+      "path": "/astro/nts-0032-93f63cb1.webp",
+      "alt": "A gray, potato-shaped moon covered in craters, with a large crater on one side and long parallel grooves across its surface.",
+      "revealedAlt": "Mars's moon Phobos photographed from about 5,800 km by the HiRISE camera on Mars Reconnaissance Orbiter, with the large crater Stickney at lower right.",
+      "width": 1200,
+      "height": 1017,
+      "credit": "NASA/JPL-Caltech/University of Arizona",
+      "sourcePage": "https://images.nasa.gov/details/PIA10367",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "93f63cb18453ca54cb917aa0091f190f0c89bf8830520c1f3b3edf741dd466a9",
+      "bytes": 127600,
+      "modifications": "Resized from 1920x1627 to 1200x1017 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0033",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "Solar prominence",
+    "explanation": "Prominences are huge, bright structures of plasma anchored to the Sun's visible surface and extending out into its hot outer atmosphere, the corona. Magnetic fields hold and twist them.",
+    "fact": "Prominences, flares and coronal mass ejections all occur in the Sun's outer layers, and the last two can send energy and particles all the way to Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: requires knowing solar features by name; sunspot is the close competitor.",
+      "sources": [
+        {
+          "title": "Twisting Prominences - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA22661",
+          "accessedOn": "2026-12-22",
+          "section": "PIA22661: Twisting Prominences",
+          "supportedClaims": [
+            "SDO watched prominences above the Sun's surface in extreme ultraviolet; prominences are bright features anchored to the photosphere and extending into the corona."
+          ]
+        },
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Sun: Facts, Structure",
+          "supportedClaims": [
+            "The chromosphere and corona host prominences, flares and coronal mass ejections; the last two can reach Earth."
+          ]
+        }
+      ],
+      "notes": "Image record PIA22661 (SDO extreme ultraviolet; image carries only a date stamp, which does not reveal the answer). Definition from the image description; outer-layer features from NASA Sun facts. Credit names the observatory, not the feature."
+    },
+    "gameId": "name_that_space",
+    "prompt": "The Solar Dynamics Observatory, viewing in extreme ultraviolet light, saw this bright loop of material rising from the edge of the Sun. What is it called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sunspot"
+      },
+      {
+        "id": "b",
+        "text": "Solar prominence"
+      },
+      {
+        "id": "c",
+        "text": "Solar wind"
+      },
+      {
+        "id": "d",
+        "text": "Aurora"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Sunspots are dark, cooler patches on the Sun's face, not bright features rising above its edge.",
+      "b": "Correct: a prominence is a large, bright structure of plasma anchored to the Sun and reaching up into the corona.",
+      "c": "The solar wind is a constant, invisible stream of particles flowing outward, not a single bright loop.",
+      "d": "Auroras glow in planets' atmospheres, not on the Sun."
+    },
+    "image": {
+      "path": "/astro/nts-0033-d89ad28f.webp",
+      "alt": "The textured orange-red edge of the Sun, with a bright wisp of glowing material rising from its rim into dark space; a small date stamp is in one corner.",
+      "revealedAlt": "Twisting solar prominences above the Sun's edge, seen in extreme ultraviolet by NASA's Solar Dynamics Observatory on July 30-31, 2018.",
+      "width": 1200,
+      "height": 1198,
+      "credit": "NASA/GSFC/Solar Dynamics Observatory",
+      "sourcePage": "https://images.nasa.gov/details/PIA22661",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "d89ad28fa6481bb7997a7b146e24b8127fdc1f1dbfb6ea49304f90ecec1456a8",
+      "bytes": 183036,
+      "modifications": "Resized from 1687x1684 to 1200x1198 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0034",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Stephan's Quintet",
+    "explanation": "Stephan's Quintet is a visual grouping of five galaxies, four of which really interact. Webb's MIRI camera showed huge shock waves as one galaxy, NGC 7318B, plows through the group.",
+    "fact": "This Webb mosaic was built from almost 1,000 separate image files and was the telescope's largest image when it was released.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a famous Webb image; the prompt gives the \"five galaxies\" clue, and the distractors are other well-known galaxy groupings.",
+      "sources": [
+        {
+          "title": "Stephan's Quintet (NIRCam and MIRI Composite Image) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/asset/webb/stephans-quintet-nircam-and-miri-composite-image/",
+          "accessedOn": "2026-12-22",
+          "section": "Stephan's Quintet (NIRCam and MIRI Composite Image)",
+          "supportedClaims": [
+            "Webb's MIRI captured huge shock waves as NGC 7318B smashes through the group; the composite is Webb's largest image, made from almost 1,000 files."
+          ]
+        },
+        {
+          "title": "Webb's First Images - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/webb/webbs-first-images/",
+          "accessedOn": "2026-12-22",
+          "section": "NASA's Webb Sheds Light on Galaxy Evolution, Black Holes",
+          "supportedClaims": [
+            "Stephan's Quintet is a visual grouping of five galaxies, and this mosaic is Webb's largest image to date."
+          ]
+        }
+      ],
+      "notes": "Image from the official Webb asset page (credit NASA, ESA, CSA, STScI; ESA/CSA partners, so CC BY 4.0 applies). Facts from the asset page and the Webb First Images page. Only one galaxy (NGC 7320) is a foreground object, hence \"four of them\"."
+    },
+    "gameId": "name_that_space",
+    "prompt": "One of Webb's first images in 2022 shows this famous visual grouping of five galaxies, four of them locked in a gravitational dance. What is the group called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Local Group"
+      },
+      {
+        "id": "b",
+        "text": "Magellanic Clouds"
+      },
+      {
+        "id": "c",
+        "text": "Stephan's Quintet"
+      },
+      {
+        "id": "d",
+        "text": "Virgo Cluster"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "The Local Group is our own galaxy's group, spread across millions of light-years around us, so it cannot appear as one compact clump.",
+      "b": "The Magellanic Clouds are two small galaxies near the Milky Way, not a group of five.",
+      "c": "Correct: Stephan's Quintet is the five-galaxy group from Webb's first images.",
+      "d": "The Virgo Cluster contains well over a thousand galaxies."
+    },
+    "image": {
+      "path": "/astro/nts-0034-269bef0f.webp",
+      "alt": "Five galaxies close together on a dark background: several swirling, dusty galaxies in the middle and top, a glowing round one below, plus many tiny distant galaxies and spiky foreground stars.",
+      "revealedAlt": "Stephan's Quintet in a near- and mid-infrared composite from the James Webb Space Telescope (NIRCam and MIRI).",
+      "width": 1200,
+      "height": 1150,
+      "credit": "NASA, ESA, CSA, STScI",
+      "sourcePage": "https://science.nasa.gov/asset/webb/stephans-quintet-nircam-and-miri-composite-image/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "269bef0fa4eb232491c78e7ceb7b757b1d0aaa8cc2ccd86462f4d38ad03818ec",
+      "bytes": 221336,
+      "modifications": "Resized from 2000x1917 to 1200x1150 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0035",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Edge-on spiral galaxy",
+    "explanation": "Spiral galaxies are flat disks of stars, gas and dust. Seen from the side, a disk like NGC 4565 looks like a thin needle, and its dust can show as a dark lane along the middle.",
+    "fact": "NGC 4565 is one of the nearest and brightest galaxies that Charles Messier did not include in his famous catalog.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the player must reason that a thin streak can be a flat disk seen from the side; elliptical and jet are the tempting alternatives.",
+      "sources": [
+        {
+          "title": "Galaxy Pencil-Thin Profile - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA17246",
+          "accessedOn": "2026-12-22",
+          "section": "PIA17246: Galaxy Pencil-Thin Profile",
+          "supportedClaims": [
+            "GALEX imaged NGC 4565, one of the nearest and brightest galaxies not in Messier's list."
+          ]
+        },
+        {
+          "title": "26.2 Types of Galaxies - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/26-2-types-of-galaxies",
+          "accessedOn": "2026-12-21",
+          "section": "26.2 Types of Galaxies: Spiral Galaxies",
+          "supportedClaims": [
+            "Spiral galaxies have disks; NGC 4565 is viewed almost exactly edge on, showing dust in the plane."
+          ]
+        }
+      ],
+      "notes": "Image record PIA17246 (GALEX, NGC 4565). Edge-on view of NGC 4565 and disk/dust structure from OpenStax 26.2. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This galaxy looks like a thin streak of light, but that is only because of the angle we see it from. What is it really?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Comet tail"
+      },
+      {
+        "id": "b",
+        "text": "Elliptical galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Black hole jet"
+      },
+      {
+        "id": "d",
+        "text": "Edge-on spiral galaxy"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "A comet's tail spreads out from a bright head close to the Sun, not among distant background galaxies.",
+      "b": "An elliptical galaxy is a smooth, round or oval ball of stars that looks puffy from any angle, not razor-thin.",
+      "c": "A black hole jet is a narrow beam fired out of a galaxy's core, not a whole galaxy of stars.",
+      "d": "Correct: this is NGC 4565, a spiral galaxy's flat disk seen almost exactly edge-on."
+    },
+    "image": {
+      "path": "/astro/nts-0035-95517581.webp",
+      "alt": "A long, very thin bright streak crossing a dark field dotted with stars and a few small fuzzy galaxies.",
+      "revealedAlt": "The spiral galaxy NGC 4565, seen nearly edge-on, in an image from NASA's Galaxy Evolution Explorer.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/JPL-Caltech",
+      "sourcePage": "https://images.nasa.gov/details/PIA17246",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "95517581ad186411c581afeb21c63e4180b85408ae9e55e4f53f2c4a351a3dd8",
+      "bytes": 264366,
+      "modifications": "Resized from 1500x1500 to 1200x1200 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0036",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Kuiper Belt object",
+    "explanation": "Arrokoth is a small, icy Kuiper Belt object made of two lobes that gently merged long ago. It has barely changed since the solar system formed, so it preserves clues to how planets were built.",
+    "fact": "Arrokoth's name means \"sky\" in the Powhatan/Algonquian language.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: few players know Arrokoth by name, so the question asks for its class; the prompt's \"beyond everything else visited\" clue points to the Kuiper Belt.",
+      "sources": [
+        {
+          "title": "Enhanced-Color Composite Image of Kuiper Belt Object Arrokoth (2014 MU69) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/resource/enhanced-color-composite-image-of-kuiper-belt-object-arrokoth-2014-mu69/",
+          "accessedOn": "2026-12-22",
+          "section": "Enhanced-Color Composite Image of Kuiper Belt Object Arrokoth",
+          "supportedClaims": [
+            "The composite shows the primordial contact binary Kuiper Belt Object 2014 MU69 (Arrokoth) from New Horizons data."
+          ]
+        },
+        {
+          "title": "Arrokoth (2014 MU69) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/",
+          "accessedOn": "2026-12-22",
+          "section": "Arrokoth: Overview",
+          "supportedClaims": [
+            "Arrokoth is a small Kuiper Belt object and the most distant object explored by a spacecraft; its name is Powhatan/Algonquian for \"sky\"."
+          ]
+        }
+      ],
+      "notes": "Image from the NASA Science resource page (enhanced-color composite; credit NASA/JHUAPL/SwRI/Roman Tkachenko; NASA mission image). Class, nickname, name meaning and \"most distant object explored\" from the NASA Arrokoth page; contact binary from the image page."
+    },
+    "gameId": "name_that_space",
+    "prompt": "New Horizons flew past this reddish \"snowman\" in 2019, the most distant object any spacecraft has explored up close. What kind of object is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kuiper Belt object"
+      },
+      {
+        "id": "b",
+        "text": "Near-Earth asteroid"
+      },
+      {
+        "id": "c",
+        "text": "Moon of Neptune"
+      },
+      {
+        "id": "d",
+        "text": "Comet near the Sun"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: Arrokoth is a small, primitive Kuiper Belt object, two lobes gently joined, far beyond Pluto.",
+      "b": "Near-Earth asteroids orbit close to the Sun, not in the cold, distant region New Horizons reached after Pluto.",
+      "c": "Neptune's moons orbit the planet; this body orbits the Sun far beyond Neptune.",
+      "d": "A comet near the Sun would show a glowing coma and tail, not a bare, sharp-edged surface."
+    },
+    "image": {
+      "path": "/astro/nts-0036-e697821c.webp",
+      "alt": "A reddish-brown body made of two rounded lobes stuck together like a snowman, with a few shallow pits.",
+      "revealedAlt": "Arrokoth (2014 MU69), a two-lobed contact binary in the Kuiper Belt, in an enhanced-color composite from the New Horizons flyby on Jan. 1, 2019.",
+      "width": 1200,
+      "height": 840,
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Roman Tkachenko",
+      "sourcePage": "https://science.nasa.gov/resource/enhanced-color-composite-image-of-kuiper-belt-object-arrokoth-2014-mu69/",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "e697821ce8c0f8217d0ee92208fdf00179105ca2771c38e0d09750c5df76bff7",
+      "bytes": 154882,
+      "modifications": "Resized from 1860x1302 to 1200x840 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0037",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Supernova shock wave",
+    "explanation": "The ring is gas the star shed about 20,000 years before it exploded. Now the supernova's shock wave is slamming into it, heating dozens of clumps so they glow as \"hot spots.\"",
+    "fact": "Supernova 1987A went off in the Large Magellanic Cloud, a small neighboring galaxy, giving astronomers their first chance to study a fairly nearby exploding star with modern instruments.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: the player must reason about what lights up a ring around an exploded star; the answer is guessable from the word \"exploded\".",
+      "sources": [
+        {
+          "title": "New Hubble Observations of Supernova 1987A Trace Shock Wave - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001986",
+          "accessedOn": "2026-12-22",
+          "section": "New Hubble Observations of Supernova 1987A Trace Shock Wave",
+          "supportedClaims": [
+            "A shock wave from the blast is hitting the ring, heating dozens of bright spots; the ring, about a light-year across, was shed about 20,000 years before the explosion."
+          ]
+        },
+        {
+          "title": "23.3 Supernova Observations - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-3-supernova-observations",
+          "accessedOn": "2026-12-21",
+          "section": "23.3 Supernova Observations: Supernova 1987A",
+          "supportedClaims": [
+            "SN 1987A was discovered on a survey plate of the Large Magellanic Cloud, a small neighboring galaxy, and was the first chance to study a relatively nearby star's death with modern instruments."
+          ]
+        }
+      ],
+      "notes": "Image record GSFC_20171208_Archive_e001986 (NASA/ESA Hubble; credit from the release text, CC BY 4.0). Ring origin and shock-heated hot spots from the release; Large Magellanic Cloud location from OpenStax 23.3. The second source gives the LMC host and the first modern close-range study."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Hubble watched dozens of bright spots light up along this glowing ring around the site of a star that exploded in 1987. What is making the spots shine?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Planet-forming disk"
+      },
+      {
+        "id": "b",
+        "text": "Supernova shock wave"
+      },
+      {
+        "id": "c",
+        "text": "Hidden companion star"
+      },
+      {
+        "id": "d",
+        "text": "Comets striking the ring"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Planets form in disks around young stars, not around the wreckage of an exploded star.",
+      "b": "Correct: debris from Supernova 1987A is slamming into the ring, heating it so the hot spots glow.",
+      "c": "A companion star would light the ring evenly rather than switching on separate bright knots over the years.",
+      "d": "Comets are tiny and could never make features visible across a ring about a light-year wide."
+    },
+    "image": {
+      "path": "/astro/nts-0037-76f3a947.webp",
+      "alt": "A small glowing pinkish-red ring dotted with bright knots, with a fainter larger loop around it, two bright stars nearby and a field of stars.",
+      "revealedAlt": "The ring around Supernova 1987A in the Large Magellanic Cloud, its \"hot spots\" heated by the blast wave, imaged by Hubble.",
+      "width": 655,
+      "height": 528,
+      "credit": "NASA, ESA, K. France (University of Colorado, Boulder), and P. Challis and R. Kirshner (Harvard-Smithsonian Center for Astrophysics)",
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001986",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "76f3a947d3af44d813c7cc8bbff75506a31fdaf6499dc8ed56ea9cbddc8d28ca",
+      "bytes": 60208,
+      "modifications": "Resized from 655x528 to 655x528 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0038",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "Supermassive black hole",
+    "explanation": "Matter falling toward the giant black hole at Centaurus A's center powers two jets. They carve out and inflate the lobes that glow in X-rays and microwaves, far beyond the visible galaxy.",
+    "fact": "The jets of Centaurus A hurl material out of the galaxy's core at speeds close to the speed of light.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: the player must link galaxy-sized jets and lobes to an active galactic nucleus rather than to other energetic events.",
+      "sources": [
+        {
+          "title": "Best-Ever Snapshot of a Black Hole's Jets - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001876",
+          "accessedOn": "2026-12-22",
+          "section": "Best-Ever Snapshot of a Black Hole's Jets",
+          "supportedClaims": [
+            "The composite of visible, microwave and X-ray data shows jets and radio-emitting lobes from Centaurus A's central black hole."
+          ]
+        },
+        {
+          "title": "28.2 Galaxy Mergers and Active Galactic Nuclei - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/28-2-galaxy-mergers-and-active-galactic-nuclei",
+          "accessedOn": "2026-12-21",
+          "section": "28.2 Galaxy Mergers and Active Galactic Nuclei",
+          "supportedClaims": [
+            "Centaurus A (NGC 5128) has jets of material shooting out from its nucleus at nearly the speed of light."
+          ]
+        },
+        {
+          "title": "Copyright Notice | ESO",
+          "publisher": "European Southern Observatory",
+          "url": "https://www.eso.org/public/outreach/copyright/",
+          "accessedOn": "2026-12-22",
+          "section": "Copyright Notice",
+          "supportedClaims": [
+            "ESO images are released under a Creative Commons Attribution 4.0 International License, provided the credit is clear and visible."
+          ]
+        }
+      ],
+      "notes": "Image record GSFC_20171208_Archive_e001876 (composite; credit line from the release text). Visible and microwave layers are ESO (CC BY 4.0 per ESO copyright notice), X-ray layer NASA/CXC; credit does not name the galaxy. Jets from the central black hole: release text and OpenStax 28.2."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This composite shows a galaxy with a dark dust lane and two huge lobes blasting out of its center, seen in X-rays and microwaves. What powers the lobes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Burst of star formation"
+      },
+      {
+        "id": "b",
+        "text": "Galaxy collision"
+      },
+      {
+        "id": "c",
+        "text": "Supermassive black hole"
+      },
+      {
+        "id": "d",
+        "text": "Nearby supernova"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Star formation lights up a galaxy's disk, but it cannot fire narrow jets far out of the core.",
+      "b": "Collisions distort galaxies and trigger star formation, but they do not make focused jets by themselves.",
+      "c": "Correct: Centaurus A's central supermassive black hole drives the jets that inflate these lobes.",
+      "d": "A supernova affects a small region for a short time, not lobes larger than the galaxy."
+    },
+    "image": {
+      "path": "/astro/nts-0038-a0017a95.webp",
+      "alt": "A bright round galaxy crossed by a dark band of dust, with an orange lobe above and a blue-orange lobe below extending far from its center, on a starry background.",
+      "revealedAlt": "The active galaxy Centaurus A, combining visible light with microwave (orange) and X-ray (blue) data that reveal jets and lobes from its central black hole.",
+      "width": 1200,
+      "height": 793,
+      "credit": "ESO/WFI (visible); MPIfR/ESO/APEX/A.Weiss et al. (microwave); NASA/CXC/CfA/R.Kraft et al. (X-ray)",
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001876",
+      "license": "CC BY 4.0 (ESO partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "a0017a956755b9d27774970744bc4f5cc94b494f4413390f09333735e52ff1db",
+      "bytes": 163048,
+      "modifications": "Resized from 1268x838 to 1200x793 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0039",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Iapetus",
+    "explanation": "Iapetus has a striking two-tone surface: its leading hemisphere is coal-dark and its trailing hemisphere is bright ice. The dark region is called Cassini Regio.",
+    "fact": "Iapetus is Saturn's third-largest moon and has been called the \"yin and yang\" of Saturn's moons.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: Iapetus is less famous than Titan or Enceladus; the two-tone clue is the key.",
+      "sources": [
+        {
+          "title": "A Moon with Two Dark Sides - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA07660",
+          "accessedOn": "2026-12-22",
+          "section": "PIA07660: A Moon with Two Dark Sides",
+          "supportedClaims": [
+            "Cassini's view shows the dark territory of Cassini Regio on the leading hemisphere of Iapetus."
+          ]
+        },
+        {
+          "title": "Iapetus - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/moons/iapetus/",
+          "accessedOn": "2026-12-22",
+          "section": "Iapetus: Overview",
+          "supportedClaims": [
+            "Iapetus's leading hemisphere is as dark as coal and its trailing hemisphere much brighter; it is Saturn's third-largest moon."
+          ]
+        }
+      ],
+      "notes": "Image record PIA07660 (Cassini, dark Cassini Regio terrain). Two-tone description, reflectivity and rank from NASA Iapetus page. A crescent view that hid the contrast was rejected. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Cassini found that one side of this Saturn moon is as dark as coal while the other is bright as snow. Which moon is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mimas"
+      },
+      {
+        "id": "b",
+        "text": "Titan"
+      },
+      {
+        "id": "c",
+        "text": "Enceladus"
+      },
+      {
+        "id": "d",
+        "text": "Iapetus"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Mimas is known for one giant crater, and its surface is evenly bright.",
+      "b": "Titan is hidden under a thick orange haze.",
+      "c": "Enceladus is one of the brightest objects in the solar system, icy all over.",
+      "d": "Correct: Iapetus's leading side is dark as coal and its trailing side is bright, a \"yin and yang\" moon."
+    },
+    "image": {
+      "path": "/astro/nts-0039-72579165.webp",
+      "alt": "A half-lit gray moon whose surface is split into a very dark region and a bright, heavily cratered region.",
+      "revealedAlt": "Saturn's moon Iapetus seen by Cassini, showing the dark terrain of Cassini Regio beside bright, icy ground.",
+      "width": 743,
+      "height": 748,
+      "credit": "NASA/JPL/Space Science Institute",
+      "sourcePage": "https://images.nasa.gov/details/PIA07660",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "725791654c9170ee525008762b3f037020105836204d42901fc927502d2cd523",
+      "bytes": 37736,
+      "modifications": "Resized from 743x748 to 743x748 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0040",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Jets from a newborn star",
+    "explanation": "Newborn stars fire jets of gas from their poles. Where the jets slam into the surrounding cloud, they make bright, short-lived knots called Herbig-Haro objects.",
+    "fact": "Herbig-Haro objects are fleeting: they fade away within a few tens of thousands of years.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: Herbig-Haro objects are unfamiliar by name, so the question asks about their cause; the \"very young star\" clue makes it attainable.",
+      "sources": [
+        {
+          "title": "Hubble Captures Smoking Gun of a Newborn Star - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/potw1853a",
+          "accessedOn": "2026-12-22",
+          "section": "Hubble Captures Smoking Gun of a Newborn Star",
+          "supportedClaims": [
+            "HH 7-11 are Herbig-Haro objects formed when jets from the young star SVS 13 collide with nearby gas and dust; they travel at up to about 150,000 mph and vanish within tens of thousands of years."
+          ]
+        },
+        {
+          "title": "21.1 Star Formation - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/21-1-star-formation",
+          "accessedOn": "2026-12-21",
+          "section": "21.1 Star Formation: Winds and Jets",
+          "supportedClaims": [
+            "Infrared images reveal jets of material coming from some young T Tauri stars."
+          ]
+        }
+      ],
+      "notes": "Image record potw1853a (ESA/Hubble & NASA, K. Stapelfeldt; metadata usage terms CC BY 4.0). Mechanism, speed and lifetime from the release text; young-star jets also in OpenStax 21.1. Credit does not reveal the answer."
+    },
+    "gameId": "name_that_space",
+    "prompt": "The glowing blue knots near the top of this Hubble image are moving away from a very young star at up to 150,000 mph. What creates them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jets from a newborn star"
+      },
+      {
+        "id": "b",
+        "text": "Debris from an exploding star"
+      },
+      {
+        "id": "c",
+        "text": "Gas blown off a dying star"
+      },
+      {
+        "id": "d",
+        "text": "Light echoing off old dust"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: jets of gas from the young star crash into the surrounding cloud and glow as Herbig-Haro objects.",
+      "b": "A supernova would create a large expanding shell, not a short chain of knots from a young star.",
+      "c": "Dying Sun-like stars shed round shells (planetary nebulae), not narrow jets from a newborn star.",
+      "d": "A light echo is reflected light spreading through dust, not knots of gas moving away from one star."
+    },
+    "image": {
+      "path": "/astro/nts-0040-7940c430.webp",
+      "alt": "A cloudy brown and orange nebula with a chain of bright blue knots near the top and scattered bright stars, one with long diffraction spikes.",
+      "revealedAlt": "Herbig-Haro objects HH 7-11 in the reflection nebula NGC 1333, knots of gas energized by jets from the young star SVS 13, imaged by Hubble.",
+      "width": 1165,
+      "height": 1200,
+      "credit": "ESA/Hubble & NASA, K. Stapelfeldt",
+      "sourcePage": "https://images.nasa.gov/details/potw1853a",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "7940c4308efdd2dfdadebe33ba9149ddebe0048a4aa6e192d3a7dc2f1dcaeb8f",
+      "bytes": 175346,
+      "modifications": "Resized from 1864x1920 to 1165x1200 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  }
+]

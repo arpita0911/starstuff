@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "nts-0041",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Uranus",
+    "explanation": "Uranus looks blue-green because methane in its atmosphere absorbs red light. Its axis is tipped by nearly 90 degrees, so it rolls around the Sun on its side.",
+    "fact": "Uranus was the first planet discovered with a telescope, found by William Herschel in 1781.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the prompt's \"ice giant on its side\" clue plus the blue-green color point to Uranus; Neptune is the close competitor.",
+      "sources": [
+        {
+          "title": "Uranus as seen by NASA Voyager 2 - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA18182",
+          "accessedOn": "2026-12-22",
+          "section": "PIA18182: Uranus as seen by NASA Voyager 2",
+          "supportedClaims": [
+            "The image shows Uranus taken by Voyager 2 in 1986."
+          ]
+        },
+        {
+          "title": "Uranus: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/uranus/facts/",
+          "accessedOn": "2026-12-22",
+          "section": "Uranus: Facts, Introduction",
+          "supportedClaims": [
+            "Uranus rotates at nearly 90 degrees to its orbit, spinning sideways; it was the first planet found with a telescope, by William Herschel in 1781."
+          ]
+        }
+      ],
+      "notes": "Image record PIA18182 (Voyager 2, 1986). Sideways spin and telescope discovery from NASA Uranus facts. Neptune (nts-0022) uses a different Voyager image of a different planet. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Voyager 2 took this picture in 1986 of a pale blue-green ice giant that spins tipped over on its side. Which planet is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Neptune"
+      },
+      {
+        "id": "b",
+        "text": "Uranus"
+      },
+      {
+        "id": "c",
+        "text": "Saturn"
+      },
+      {
+        "id": "d",
+        "text": "Venus"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Neptune is a deeper blue and showed dark storms and bright clouds to Voyager 2.",
+      "b": "Correct: Uranus looked like a smooth, almost featureless blue-green ball to Voyager 2.",
+      "c": "Saturn is pale gold with broad, bright rings.",
+      "d": "Venus is covered in yellowish-white clouds and is a rocky planet near the Sun."
+    },
+    "image": {
+      "path": "/astro/nts-0041-c660a724.webp",
+      "alt": "A smooth, pale blue-green ball with almost no visible markings against black space.",
+      "revealedAlt": "Uranus photographed by Voyager 2 in 1986, appearing as a nearly featureless blue-green disk.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/JPL-Caltech",
+      "sourcePage": "https://images.nasa.gov/details/PIA18182",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "c660a7245af942903a9a9b96adcf0b97e42c135b96eda8d3e2348d469518c5b8",
+      "bytes": 27206,
+      "modifications": "Resized from 1720x1720 to 1200x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0042",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "galaxies",
+    "answerLabel": "Milky Way",
+    "explanation": "The Milky Way is our home galaxy. Because we live inside its flat disk, we see its billions of stars as a band of light wrapping around the sky.",
+    "fact": "The Milky Way's disk of stars spans more than 100,000 light-years, and our solar system takes about 240 million years to orbit it once.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the band of stars across the night sky is the Milky Way; airglow and aurora are the tempting look-alikes.",
+      "sources": [
+        {
+          "title": "The Milky Way spans the night sky above a yellow-green airglow - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/iss073e0982261",
+          "accessedOn": "2026-12-22",
+          "section": "iss073e0982261: The Milky Way spans the night sky above a yellow-green airglow",
+          "supportedClaims": [
+            "The Milky Way spans the night sky above an airglow over the Atlantic in a long-exposure photo from the ISS."
+          ]
+        },
+        {
+          "title": "Galaxies - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxies: Our Milky Way",
+          "supportedClaims": [
+            "The Milky Way is a spiral galaxy with a disk over 100,000 light-years across; the solar system takes about 240 million years to orbit it."
+          ]
+        }
+      ],
+      "notes": "Image record iss073e0982261 (ISS crew photograph; NASA). Identity from the description. Disk size and orbit period from NASA Galaxies. Station hardware in frame does not reveal the answer."
+    },
+    "gameId": "name_that_space",
+    "prompt": "An astronaut on the space station photographed this faint band of countless stars stretching across the sky above Earth's glowing horizon. What is the band?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zodiacal light"
+      },
+      {
+        "id": "b",
+        "text": "Andromeda Galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Aurora"
+      },
+      {
+        "id": "d",
+        "text": "Milky Way"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Zodiacal light is a faint cone of sunlight scattered by dust near the Sun's path, not a band made of stars.",
+      "b": "The Andromeda Galaxy appears as a small fuzzy oval, not a band across the sky.",
+      "c": "The glow along Earth's edge here is airglow; an aurora would be bright curtains of color, not a starry band.",
+      "d": "Correct: the band of stars is our own galaxy, the Milky Way, seen edge-on from inside its disk."
+    },
+    "image": {
+      "path": "/astro/nts-0042-6e63ab1b.webp",
+      "alt": "A starry purple sky with a faint broad band of stars, above Earth's night-time horizon edged with a thin yellow-green glow; parts of a space station frame the view.",
+      "revealedAlt": "The Milky Way above a yellow-green airglow over the Atlantic Ocean, photographed from the International Space Station on Oct. 24, 2025.",
+      "width": 1200,
+      "height": 800,
+      "credit": "NASA",
+      "sourcePage": "https://images.nasa.gov/details/iss073e0982261",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "6e63ab1b2abef9bbd04259e039c77cd6225fb71fd6c2d671e7075274bffe2a4b",
+      "bytes": 179824,
+      "modifications": "Resized from 1920x1280 to 1200x800 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0043",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "galaxies",
+    "answerLabel": "Andromeda Galaxy",
+    "explanation": "Andromeda is the closest large galaxy to the Milky Way. In infrared, its dust lanes glow red, while ultraviolet light shows blue regions of young, hot stars.",
+    "fact": "Hubble's largest mosaic, released in 2025, shows over 100 million stars in part of Andromeda's disk, from 7,398 exposures.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: Andromeda is the best-known neighboring galaxy, and the prompt calls it the nearest major one.",
+      "sources": [
+        {
+          "title": "Amazing Andromeda Galaxy - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA08787",
+          "accessedOn": "2026-12-22",
+          "section": "PIA08787: Amazing Andromeda Galaxy",
+          "supportedClaims": [
+            "The Andromeda galaxy is shown in a composite from GALEX and Spitzer."
+          ]
+        },
+        {
+          "title": "Messier 31 (The Andromeda Galaxy) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 31 (Andromeda Galaxy)",
+          "supportedClaims": [
+            "M31 is the nearest major galaxy to the Milky Way at 2.5 million light-years; Hubble's largest mosaic of it shows over 100 million stars from 7,398 exposures."
+          ]
+        }
+      ],
+      "notes": "Image record PIA08787 (GALEX + Spitzer composite). Distance, \"nearest major galaxy\" and 2025 mosaic facts from the Hubble Messier 31 page. Triangulum (nts-0029) is a different subject used here as a distractor. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Space telescopes combined infrared and ultraviolet views of the nearest major galaxy to our own, a big spiral about 2.5 million light-years away. Which galaxy is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Andromeda Galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Triangulum Galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Whirlpool Galaxy"
+      },
+      {
+        "id": "d",
+        "text": "Large Magellanic Cloud"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: Andromeda (M31) is the nearest major galaxy to the Milky Way, a large spiral 2.5 million light-years away.",
+      "b": "Triangulum is a smaller Local Group spiral, about 3 million light-years away.",
+      "c": "The Whirlpool is a face-on spiral much farther away, with a companion on one arm.",
+      "d": "The Large Magellanic Cloud is closer, but it is a small, irregular satellite galaxy, not a major spiral."
+    },
+    "image": {
+      "path": "/astro/nts-0043-5640caee.webp",
+      "alt": "A long, tilted spiral galaxy with a bright center and rings of red and blue dust and star formation, set among many points of light.",
+      "revealedAlt": "The Andromeda Galaxy in a composite from NASA's Galaxy Evolution Explorer (ultraviolet) and Spitzer Space Telescope (infrared).",
+      "width": 1200,
+      "height": 389,
+      "credit": "NASA/JPL-Caltech",
+      "sourcePage": "https://images.nasa.gov/details/PIA08787",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "5640caee2786e0af28df6e4f461bcc708ad0bdc2a87c58212882d2a17896e048",
+      "bytes": 204724,
+      "modifications": "Resized from 1920x622 to 1200x389 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0044",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Meteor",
+    "explanation": "A meteor is the flash of light made when a small piece of space rock or dust burns up in Earth's atmosphere. In August, Earth passes through debris left by a comet, producing the Perseid shower.",
+    "fact": "The same object has three names: a meteoroid in space, a meteor while it glows in the air, and a meteorite if any of it reaches the ground.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: \"shooting stars\" are familiar; the distractors are other moving lights in the night sky.",
+      "sources": [
+        {
+          "title": "Perseid Meteor Shower - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/NHQ202108110003",
+          "accessedOn": "2026-12-22",
+          "section": "NHQ202108110003: Perseid Meteor Shower",
+          "supportedClaims": [
+            "In a 30-second exposure, a meteor streaks across the sky during the Perseid shower on Aug. 11, 2021 in Spruce Knob, West Virginia."
+          ]
+        },
+        {
+          "title": "Meteors and Meteorites - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth's Meteoroids, Meteors, and Meteorites",
+          "supportedClaims": [
+            "Shooting stars are called by different names depending on where they are: meteoroid, meteor or meteorite."
+          ]
+        }
+      ],
+      "notes": "Image record NHQ202108110003 (NASA/Bill Ingalls, Perseid shower, Aug. 11, 2021). Naming from NASA Meteors & Meteorites. The Perseids' comet origin is general knowledge explained in the shower context. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This 30-second exposure, taken in West Virginia during an August shower, caught a bright streak flashing across the stars. What made the streak?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Comet"
+      },
+      {
+        "id": "b",
+        "text": "Satellite"
+      },
+      {
+        "id": "c",
+        "text": "Meteor"
+      },
+      {
+        "id": "d",
+        "text": "Airplane"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "A comet hangs in the sky for days or weeks with a fuzzy head and tail; it does not flash past in a moment.",
+      "b": "A satellite drifts steadily across the sky and would trace a long, even line through a whole exposure.",
+      "c": "Correct: a meteor is a speck of space debris burning up in our atmosphere, here during the Perseid shower.",
+      "d": "An airplane leaves a dotted trail from blinking lights, not a single brief streak."
+    },
+    "image": {
+      "path": "/astro/nts-0044-c6d832d5.webp",
+      "alt": "A starry night sky over dark silhouetted evergreen trees, with a short thin bright streak cutting across the stars.",
+      "revealedAlt": "A Perseid meteor streaking across the sky above Spruce Knob, West Virginia, on Aug. 11, 2021.",
+      "width": 1200,
+      "height": 638,
+      "credit": "NASA/Bill Ingalls",
+      "sourcePage": "https://images.nasa.gov/details/NHQ202108110003",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "c6d832d58abbe62d84406ba8731530242bef497c4020626227cc7d186b876453",
+      "bytes": 203798,
+      "modifications": "Resized from 1919x1020 to 1200x638 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0045",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "solar",
+    "answerLabel": "Sunspots",
+    "explanation": "Sunspots are areas where concentrated magnetic fields block some of the heat flowing up from inside the Sun. They are cooler than their surroundings, so they look dark.",
+    "fact": "The big sunspot group in this image was almost 80,000 miles across, wide enough to line up ten Earths.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: sunspots are a familiar feature of the Sun; the distractors are common misconceptions.",
+      "sources": [
+        {
+          "title": "NASA's SDO Observes Largest Sunspot of the Solar Cycle - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000923",
+          "accessedOn": "2026-12-22",
+          "section": "NASA's SDO Observes Largest Sunspot of the Solar Cycle",
+          "supportedClaims": [
+            "An Oct. 2014 sunspot grew to the largest of the solar cycle, almost 80,000 miles across, about ten Earths; sunspots are cooler areas with intense magnetic fields."
+          ]
+        },
+        {
+          "title": "Sunspots - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/sunspots/",
+          "accessedOn": "2026-12-22",
+          "section": "Sunspots",
+          "supportedClaims": [
+            "Sunspots are cooler regions on the Sun caused by a concentration of magnetic field lines."
+          ]
+        }
+      ],
+      "notes": "Image record GSFC_20171208_Archive_e000923 (SDO, credit \"NASA/SDO\" in the release text). A tiny instrument caption at the bottom does not name the feature. Cause from NASA Sunspots page; size from the release."
+    },
+    "gameId": "name_that_space",
+    "prompt": "NASA's Solar Dynamics Observatory took this view of the Sun in October 2014. What are the dark blotches on its face?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sunspots"
+      },
+      {
+        "id": "b",
+        "text": "Craters"
+      },
+      {
+        "id": "c",
+        "text": "Shadows of planets"
+      },
+      {
+        "id": "d",
+        "text": "Holes in the Sun"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: sunspots are cooler, darker regions where strong magnetic fields poke through the Sun's surface.",
+      "b": "The Sun is a ball of hot gas with no solid surface, so it cannot hold craters.",
+      "c": "Mercury or Venus can cross the Sun as small round dots, but not as a cluster of irregular blotches like these.",
+      "d": "The spots are not holes; they are glowing gas that is slightly cooler and so looks darker by contrast."
+    },
+    "image": {
+      "path": "/astro/nts-0045-8ead1c6f.webp",
+      "alt": "A bright orange disk with a few small dark specks and one large cluster of dark, irregular blotches below the center.",
+      "revealedAlt": "The Sun in visible light from SDO in October 2014, showing the largest sunspot group of that solar cycle.",
+      "width": 1024,
+      "height": 1024,
+      "credit": "NASA/SDO",
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000923",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "8ead1c6f1f74dfcb6af6533e84fad0e9c1aa376fea800a364363d87a331a89c8",
+      "bytes": 139708,
+      "modifications": "Resized from 1024x1024 to 1024x1024 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0046",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Asteroid",
+    "explanation": "Bennu is a small near-Earth asteroid, a loose pile of rubble left over from a larger body that was shattered long ago. OSIRIS-REx delivered a sample of it to Earth in 2023.",
+    "fact": "Bennu is only about one-third of a mile wide at its equator.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a bare, rocky, boulder-covered body is recognizably an asteroid; comet is the close competitor.",
+      "sources": [
+        {
+          "title": "Bennu Mosaic - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/resource/bennu-mosaic/",
+          "accessedOn": "2026-12-22",
+          "section": "Bennu Mosaic",
+          "supportedClaims": [
+            "The mosaic of asteroid Bennu is made of 12 PolyCam images taken by OSIRIS-REx on Dec. 2 from 24 km."
+          ]
+        },
+        {
+          "title": "Bennu - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/",
+          "accessedOn": "2026-12-22",
+          "section": "Bennu: About Bennu",
+          "supportedClaims": [
+            "OSIRIS-REx returned a sample of Bennu on Sept. 24, 2023; Bennu formed from rubble of a shattered body and is about one-third of a mile wide."
+          ]
+        }
+      ],
+      "notes": "Image from the NASA Science \"Bennu Mosaic\" resource page (credit NASA/Goddard/University of Arizona). Sample return, rubble origin and size from the NASA Bennu page. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "The OSIRIS-REx spacecraft built this mosaic of a small, boulder-strewn world that it later collected a sample from. What kind of object is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Comet"
+      },
+      {
+        "id": "b",
+        "text": "Dwarf planet"
+      },
+      {
+        "id": "c",
+        "text": "Moon of Mars"
+      },
+      {
+        "id": "d",
+        "text": "Asteroid"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "A comet releases gas and dust when warmed by the Sun; this rocky body shows no coma or tail.",
+      "b": "A dwarf planet is big enough to be pulled round by its own gravity; this world is only about a third of a mile wide.",
+      "c": "Mars's moons are Phobos and Deimos; this body orbits the Sun on its own.",
+      "d": "Correct: this is Bennu, a small near-Earth asteroid that OSIRIS-REx sampled and returned to Earth."
+    },
+    "image": {
+      "path": "/astro/nts-0046-b95e25a3.webp",
+      "alt": "A gray, roughly diamond-shaped rocky body covered with boulders and rough terrain, against black space.",
+      "revealedAlt": "Asteroid Bennu in a mosaic of 12 PolyCam images taken by OSIRIS-REx on Dec. 2, 2018, from about 24 km away.",
+      "width": 1024,
+      "height": 968,
+      "credit": "NASA/Goddard/University of Arizona",
+      "sourcePage": "https://science.nasa.gov/resource/bennu-mosaic/",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "b95e25a3b7894cf56c93f18a75c334de045ef109a029406dd66b202735bb54cc",
+      "bytes": 209286,
+      "modifications": "Resized from 1024x968 to 1024x968 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0047",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Mimas",
+    "explanation": "Mimas is a small icy moon of Saturn. Its crater Herschel is about 130 km across, a third of the moon's own diameter, with walls about 5 km high.",
+    "fact": "Mimas was discovered in 1789 by William Herschel, the same astronomer who found Uranus, and its giant crater is named after him.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the Death Star nickname is popular, but players must still pick it out from other Saturn moons.",
+      "sources": [
+        {
+          "title": "Flying by the Death - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA12570",
+          "accessedOn": "2026-12-22",
+          "section": "PIA12570: Flying by the Death...",
+          "supportedClaims": [
+            "Cassini image of Saturn's moon Mimas."
+          ]
+        },
+        {
+          "title": "Mimas - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/moons/mimas/",
+          "accessedOn": "2026-12-22",
+          "section": "Mimas: Overview, Discovery",
+          "supportedClaims": [
+            "Herschel crater is 130 km across, a third of Mimas's diameter, making it look like the Death Star; William Herschel discovered Mimas in 1789."
+          ]
+        }
+      ],
+      "notes": "Image record PIA12570 (Cassini). Crater size, Death Star comparison and discovery from NASA Mimas page. Iapetus (nts-0039) appears only as a distractor. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Cassini photographed this small, icy Saturn moon with one giant crater that makes it look like the Death Star from Star Wars. Which moon is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Titan"
+      },
+      {
+        "id": "b",
+        "text": "Mimas"
+      },
+      {
+        "id": "c",
+        "text": "Iapetus"
+      },
+      {
+        "id": "d",
+        "text": "Rhea"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Titan is Saturn's largest moon and is hidden under thick orange haze.",
+      "b": "Correct: Mimas's huge Herschel crater gives it the famous Death Star look.",
+      "c": "Iapetus is known for its two-tone surface and a ridge around its equator.",
+      "d": "Rhea is a larger, heavily cratered moon without one dominating crater."
+    },
+    "image": {
+      "path": "/astro/nts-0047-06e2b3ce.webp",
+      "alt": "A gray, heavily cratered round moon with one enormous crater with a central peak on its right side.",
+      "revealedAlt": "Saturn's moon Mimas with its giant Herschel crater, seen by Cassini during a 2010 flyby.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/JPL-Caltech/Space Science Institute",
+      "sourcePage": "https://images.nasa.gov/details/PIA12570",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "06e2b3ce320a39efd26c428d03ba207987b5abc2a0c3fbfcb3957373a0bdbf18",
+      "bytes": 164142,
+      "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0048",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Vesta",
+    "explanation": "Vesta holds almost 9% of the mass of all asteroids, second only to Ceres. Dawn orbited it from July 2011 to September 2012, then flew on to Ceres.",
+    "fact": "A giant impact on Vesta carved the Rheasilvia crater, about 500 km wide, and some meteorites found on Earth appear to come from Vesta.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: requires knowing Dawn's two targets and which is the asteroid; Ceres is the direct competitor.",
+      "sources": [
+        {
+          "title": "Full View of Vesta - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA15678",
+          "accessedOn": "2026-12-22",
+          "section": "PIA15678: Full View of Vesta",
+          "supportedClaims": [
+            "Dawn's full view of Vesta."
+          ]
+        },
+        {
+          "title": "4 Vesta - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/asteroids/4-vesta/",
+          "accessedOn": "2026-12-22",
+          "section": "Vesta: Overview",
+          "supportedClaims": [
+            "Vesta is the second most massive body in the asteroid belt (about 9% of all asteroid mass); Dawn orbited it from July 2011 to Sept. 2012; the Rheasilvia crater is about 500 km wide; Vesta seems to be the source of HED meteorites."
+          ]
+        }
+      ],
+      "notes": "Image record PIA15678 (Dawn framing camera; credit includes German partner institutes as published on the NASA photojournal record). Mass rank, dates, Rheasilvia and meteorite link from NASA Vesta page. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "NASA's Dawn spacecraft orbited this lumpy body, the second most massive object in the main asteroid belt, in 2011 and 2012. Which world is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ceres"
+      },
+      {
+        "id": "b",
+        "text": "Pallas"
+      },
+      {
+        "id": "c",
+        "text": "Vesta"
+      },
+      {
+        "id": "d",
+        "text": "Eros"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Ceres is the most massive object in the belt, a round dwarf planet that Dawn visited after leaving this world.",
+      "b": "Pallas is another large asteroid, but no spacecraft has visited it.",
+      "c": "Correct: Vesta is the second most massive body in the asteroid belt, studied by Dawn before Ceres.",
+      "d": "Eros is a much smaller near-Earth asteroid visited by the NEAR Shoemaker spacecraft."
+    },
+    "image": {
+      "path": "/astro/nts-0048-78062162.webp",
+      "alt": "A gray, slightly flattened rocky body covered in craters, with a few large overlapping craters near its top edge.",
+      "revealedAlt": "The giant asteroid Vesta, imaged in full by NASA's Dawn spacecraft.",
+      "width": 715,
+      "height": 694,
+      "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+      "sourcePage": "https://images.nasa.gov/details/PIA15678",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "78062162796bcbb471f38870777511022d63b508b90950bc63915f167163c8bc",
+      "bytes": 56234,
+      "modifications": "Resized from 715x694 to 715x694 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0049",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Cat's Eye Nebula",
+    "explanation": "The Cat's Eye is a planetary nebula: gas puffed off by a dying Sun-like star. Its rings record layers shed in pulses, while jets and shock-heated knots sculpt the inner shells.",
+    "fact": "The faint rings around the Cat's Eye look like the growth rings of a tree, a record of repeated puffs of gas from the dying star.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the animal-eye clue and dying-star context point to the Cat's Eye; the distractors are other famous named nebulae.",
+      "sources": [
+        {
+          "title": "Dying Star Creates Fantasy-like Sculpture of Gas and Dust - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA16009",
+          "accessedOn": "2026-12-22",
+          "section": "PIA16009: Dying Star Creates Fantasy-like Sculpture of Gas and Dust",
+          "supportedClaims": [
+            "Hubble's view of NGC 6543, the Cat's Eye Nebula, shows concentric gas shells, jets of high-speed gas and shock-induced knots."
+          ]
+        },
+        {
+          "title": "White Dwarfs - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html",
+          "accessedOn": "2026-12-21",
+          "section": "White Dwarf Stars",
+          "supportedClaims": [
+            "A dying star leaves a white dwarf surrounded by an expanding shell of gas called a planetary nebula."
+          ]
+        }
+      ],
+      "notes": "Image record PIA16009 (Hubble; NASA/ESA/STScI, so CC BY 4.0 credit). Structures from the description. The tree-ring comparison is a plain-language reading of the described concentric shells. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Hubble revealed concentric shells, jets and knots of gas around a dying star in this nebula, whose shape suggests the eye of an animal. Which nebula is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Horsehead Nebula"
+      },
+      {
+        "id": "b",
+        "text": "Eagle Nebula"
+      },
+      {
+        "id": "c",
+        "text": "Crab Nebula"
+      },
+      {
+        "id": "d",
+        "text": "Cat's Eye Nebula"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "The Horsehead is a dark cloud of dust silhouetted against glowing gas, not a shell around a dying star.",
+      "b": "The Eagle Nebula is a star-forming region known for its pillars.",
+      "c": "The Crab Nebula is the debris of a supernova, a violently exploded massive star.",
+      "d": "Correct: the Cat's Eye Nebula (NGC 6543) is a planetary nebula with intricate shells and jets."
+    },
+    "image": {
+      "path": "/astro/nts-0049-867dce93.webp",
+      "alt": "A glowing, eye-shaped nebula with a bright central star, overlapping bubbles of blue and orange gas, and faint concentric rings around it.",
+      "revealedAlt": "The Cat's Eye Nebula (NGC 6543) imaged by Hubble, showing concentric gas shells, jets and knots around a dying star.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/ESA/STScI",
+      "sourcePage": "https://images.nasa.gov/details/PIA16009",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "867dce93ca7202de40e01862700fc7b29726df85a6585d1acdd5b5a40ef47dcf",
+      "bytes": 116172,
+      "modifications": "Resized from 1417x1417 to 1200x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0050",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Wind from a massive star",
+    "explanation": "This is the Bubble Nebula. A star about 15 times the Sun's mass blows a fast stellar wind and pours out radiation that push the surrounding gas into a growing shell.",
+    "fact": "The star's wind races outward at about 4 million miles per hour, driving the bubble's shock wave.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the player must link a round bubble around a single bright star to a stellar wind rather than an explosion.",
+      "sources": [
+        {
+          "title": "Caldwell 11 - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-11/",
+          "accessedOn": "2026-12-22",
+          "section": "Caldwell 11 (Bubble Nebula)",
+          "supportedClaims": [
+            "Caldwell 11, the Bubble Nebula (NGC 7635), is an emission nebula 6 light-years across and about 7,000 light-years away in Cassiopeia; a 15-solar-mass star blew it through radiation pressure, and its stellar wind reaches 4 million mph."
+          ]
+        }
+      ],
+      "notes": "Image from the Hubble Caldwell 11 page (credit NASA, ESA, Hubble Heritage Team; CC BY 4.0). Size, the 15-solar-mass star, radiation pressure and wind speed from that page. A GSFC wide-field video still was rejected because the bubble was tiny."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This nearly round bubble of gas in Cassiopeia, about 6 light-years across, was shaped by one bright star near its edge. What blew the bubble?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wind from a massive star"
+      },
+      {
+        "id": "b",
+        "text": "A supernova explosion"
+      },
+      {
+        "id": "c",
+        "text": "Jets from a black hole"
+      },
+      {
+        "id": "d",
+        "text": "A passing comet"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: a hot, massive star's fierce stellar wind has swept up the surrounding gas into the Bubble Nebula.",
+      "b": "A supernova leaves tangled, fast-moving debris, and the star here is still shining.",
+      "c": "Black hole jets are narrow beams, not a round shell around a single bright star.",
+      "d": "A comet is far too small to shape a cloud light-years across."
+    },
+    "image": {
+      "path": "/astro/nts-0050-59bffc38.webp",
+      "alt": "A large translucent blue bubble with a bright star near its upper left edge, set within murky orange and brown clouds of gas.",
+      "revealedAlt": "The Bubble Nebula (NGC 7635, Caldwell 11), blown by the stellar wind of a massive star, imaged by Hubble.",
+      "width": 1200,
+      "height": 1140,
+      "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+      "sourcePage": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-11/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "59bffc383e540e519c3c76370fc90f67fa8ee406e3dbe4705ca23d00cced87d3",
+      "bytes": 146104,
+      "modifications": "Resized from 1200x1140 to 1200x1140 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0051",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Tarantula Nebula",
+    "explanation": "The Tarantula Nebula is one of the largest star-forming regions near the Milky Way. X-rays show gas heated by winds and explosions of massive stars; infrared shows cooler dust.",
+    "fact": "The Tarantula Nebula is not in our galaxy at all: it lies in the Large Magellanic Cloud, a small neighboring galaxy.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the spider clue and galaxy location point to the Tarantula; Orion is the tempting star-forming alternative.",
+      "sources": [
+        {
+          "title": "A New View of the Tarantula Nebula - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA14415",
+          "accessedOn": "2026-12-22",
+          "section": "PIA14415: A New View of the Tarantula Nebula",
+          "supportedClaims": [
+            "The composite of 30 Doradus, the Tarantula Nebula, uses Chandra, Hubble and Spitzer data; it lies in the Large Magellanic Cloud and is one of the largest star-forming regions near the Milky Way."
+          ]
+        }
+      ],
+      "notes": "Image record PIA14415 (Chandra/Hubble/Spitzer composite; all NASA credit lines). Location and scale from the description. Credit neutral. Large Magellanic Cloud in the prompt is context, not the answer."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Chandra, Hubble and Spitzer combined their data on this vast star-forming region in the Large Magellanic Cloud, named after a spider. Which nebula is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Orion Nebula"
+      },
+      {
+        "id": "b",
+        "text": "Tarantula Nebula"
+      },
+      {
+        "id": "c",
+        "text": "Crab Nebula"
+      },
+      {
+        "id": "d",
+        "text": "Helix Nebula"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "The Orion Nebula is a star-forming region inside our own galaxy, much smaller and closer.",
+      "b": "Correct: the Tarantula Nebula (30 Doradus) is a huge star-forming region in the Large Magellanic Cloud.",
+      "c": "The Crab Nebula is a supernova remnant in our galaxy, named for a crab, not a spider.",
+      "d": "The Helix is a planetary nebula around a single dying star."
+    },
+    "image": {
+      "path": "/astro/nts-0051-632a2dcb.webp",
+      "alt": "A sprawling tangle of glowing gas in blue, red and yellow-white, with bright knots and filaments filling the frame.",
+      "revealedAlt": "The Tarantula Nebula (30 Doradus) in the Large Magellanic Cloud, combining Chandra X-ray (blue), Hubble optical (green) and Spitzer infrared (red) data.",
+      "width": 1200,
+      "height": 960,
+      "credit": "X-ray: NASA/CXC/PSU/L.Townsley et al.; Optical: NASA/STScI; Infrared: NASA/JPL/PSU/L.Townsley et al.",
+      "sourcePage": "https://images.nasa.gov/details/PIA14415",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "632a2dcb0fcbc097cee7b873c07849ac5369f0a2793f0d1cb3b4008bbd7d79ed",
+      "bytes": 280264,
+      "modifications": "Resized from 1920x1536 to 1200x960 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0052",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Cartwheel Galaxy",
+    "explanation": "The Cartwheel formed when a smaller galaxy smashed through a larger spiral about 400 million years ago. Two rings now expand outward from the impact point like ripples.",
+    "fact": "Like ripples from a stone tossed into a pond, both of the Cartwheel's rings are expanding outward from the center of the collision.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the wagon-wheel description points to the Cartwheel; the distractors are other famous named galaxies.",
+      "sources": [
+        {
+          "title": "Cartwheel Galaxy (NIRCam and MIRI Composite Image) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/asset/webb/cartwheel-galaxy-nircam-and-miri-composite-image/",
+          "accessedOn": "2026-12-22",
+          "section": "Cartwheel Galaxy (NIRCam and MIRI Composite Image)",
+          "supportedClaims": [
+            "The Cartwheel formed from a high-speed collision about 400 million years ago and has a bright inner ring and a colorful outer ring expanding from the collision center like shockwaves."
+          ]
+        }
+      ],
+      "notes": "Image from the official Webb asset page (credit NASA, ESA, CSA, STScI, Webb ERO Production Team; CC BY 4.0). Collision, age and rings from the same page. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Webb imaged this galaxy with a bright inner ring and a colorful outer ring, shaped like a wagon wheel after a high-speed collision. Which galaxy is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sombrero Galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Whirlpool Galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Cartwheel Galaxy"
+      },
+      {
+        "id": "d",
+        "text": "Pinwheel Galaxy"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "The Sombrero is seen nearly edge-on, with a bright bulge and a dark dust band, not rings.",
+      "b": "The Whirlpool is a face-on spiral with a small companion at the tip of one arm.",
+      "c": "Correct: the Cartwheel Galaxy's two rings formed when a smaller galaxy plunged through it.",
+      "d": "The Pinwheel is a large face-on spiral without the ring structure."
+    },
+    "image": {
+      "path": "/astro/nts-0052-6bebac7b.webp",
+      "alt": "A large ring-shaped galaxy with a bright inner ring, spoke-like streaks and a pink and blue speckled outer ring, beside two smaller galaxies.",
+      "revealedAlt": "The Cartwheel Galaxy and two companion galaxies in a near- and mid-infrared composite from the James Webb Space Telescope.",
+      "width": 1200,
+      "height": 1105,
+      "credit": "NASA, ESA, CSA, STScI, Webb ERO Production Team",
+      "sourcePage": "https://science.nasa.gov/asset/webb/cartwheel-galaxy-nircam-and-miri-composite-image/",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "6bebac7b624dddcf49d407dbb71ca9a7a8e20f9c276308a8cf778faa7353e2c6",
+      "bytes": 276296,
+      "modifications": "Resized from 2000x1841 to 1200x1105 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0053",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Dying star",
+    "explanation": "NGC 6302 is a planetary nebula: walls of gas thrown off by a dying star. The star is hidden behind a dense belt of dust and icy grains that pinches the nebula into its wing shape.",
+    "fact": "The dying star at the heart of this nebula is wrapped in a blanket of icy \"hailstones,\" grains of dust coated with ice.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the player must connect \"planetary nebula\" with the death of a Sun-like star; neutron star is the close competitor.",
+      "sources": [
+        {
+          "title": "Dying Star Shrouded by a Blanket of Hailstones Forms the Bug Nebula - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002086",
+          "accessedOn": "2026-12-22",
+          "section": "Dying Star Shrouded by a Blanket of Hailstones Forms the Bug Nebula",
+          "supportedClaims": [
+            "NGC 6302, the Bug Nebula, is one of the brightest and most extreme planetary nebulae known; its dying central star is shrouded by a blanket of icy hailstones."
+          ]
+        }
+      ],
+      "notes": "Image record GSFC_20171208_Archive_e002086 (Hubble WFPC2; credit NASA, ESA and A. Zijlstra in the release; CC BY 4.0). Planetary nebula, dying star and icy hailstones from the release text. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "These wing-like walls of glowing gas, spreading out from a bright center, form one of the most extreme planetary nebulae known. What kind of star lies at its heart?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Newborn star"
+      },
+      {
+        "id": "b",
+        "text": "Neutron star"
+      },
+      {
+        "id": "c",
+        "text": "Red dwarf"
+      },
+      {
+        "id": "d",
+        "text": "Dying star"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Newborn stars are wrapped in collapsing clouds and drive narrow jets, not planetary nebulae.",
+      "b": "A neutron star is left behind by a supernova, not at the center of a planetary nebula.",
+      "c": "Red dwarfs live for so long that none has yet reached the end of its life.",
+      "d": "Correct: planetary nebulae are gas shed by a dying star; here its hot core is hidden by an icy, dusty belt."
+    },
+    "image": {
+      "path": "/astro/nts-0053-bb872212.webp",
+      "alt": "Huge wing-like clouds of rust-orange gas with streaks and ripples, spreading out from a brilliant white region at the upper right.",
+      "revealedAlt": "The Bug (Butterfly) Nebula, NGC 6302, a planetary nebula around a dying star, imaged by Hubble's WFPC2.",
+      "width": 960,
+      "height": 1200,
+      "credit": "NASA, ESA and A.Zijlstra (UMIST, Manchester, UK)",
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002086",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "bb8722127af0d3a35b9dc17f84e507875661df18a0c7dd6ff79ad0c9c68bb33c",
+      "bytes": 219446,
+      "modifications": "Resized from 1181x1476 to 960x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0054",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "Lenticular galaxy",
+    "explanation": "Lenticular galaxies have a disk like a spiral but no visible spiral arms, giving them a lens-like look. They share many properties with elliptical galaxies.",
+    "fact": "NGC 4526 has hosted two known supernova explosions, despite looking calm and quiet in this image.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: lenticular galaxies are a less familiar class; the prompt's \"between spirals and ellipticals\" clue makes it attainable.",
+      "sources": [
+        {
+          "title": "Hubble Views the Whirling Disk of NGC 4526 - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000926",
+          "accessedOn": "2026-12-22",
+          "section": "Hubble Views the Whirling Disk of NGC 4526",
+          "supportedClaims": [
+            "NGC 4526 is one of the brightest lenticular galaxies known, a category between spirals and ellipticals, and has hosted two known supernovae."
+          ]
+        },
+        {
+          "title": "26.2 Types of Galaxies - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/26-2-types-of-galaxies",
+          "accessedOn": "2026-12-21",
+          "section": "26.2 Types of Galaxies: Spiral Galaxies",
+          "supportedClaims": [
+            "Galaxies with no clear spiral arm structure have a lens-like appearance and are called lenticular; they share properties with ellipticals."
+          ]
+        }
+      ],
+      "notes": "Image record GSFC_20171208_Archive_e000926 (ESA/Hubble & NASA, acknowledgement Judy Schmidt; CC BY 4.0). Class and supernovae from the release; lens-like definition from OpenStax 26.2. Originally sought as a supernova image, but the supernova is not visible, so the record asks about galaxy type instead."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This galaxy has a flat disk with a thin dust lane but no visible spiral arms. Which type of galaxy, often described as between spirals and ellipticals, is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Irregular galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Barred spiral galaxy"
+      },
+      {
+        "id": "c",
+        "text": "Lenticular galaxy"
+      },
+      {
+        "id": "d",
+        "text": "Dwarf galaxy"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Irregular galaxies have no orderly shape at all, unlike this smooth, symmetric disk.",
+      "b": "A barred spiral would show a bar of stars across its center with arms curling off the ends.",
+      "c": "Correct: NGC 4526 is a lenticular galaxy, a lens-shaped disk without spiral arms.",
+      "d": "This is one of the brightest galaxies of its kind, not a small, faint dwarf galaxy."
+    },
+    "image": {
+      "path": "/astro/nts-0054-16f81edf.webp",
+      "alt": "A smooth, softly glowing oval galaxy with a bright core crossed by a thin, dark line of dust, against black space.",
+      "revealedAlt": "The lenticular galaxy NGC 4526 with its dark dust lanes, imaged by the NASA/ESA Hubble Space Telescope.",
+      "width": 1200,
+      "height": 1044,
+      "credit": "ESA/Hubble & NASA, Acknowledgement: Judy Schmidt",
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000926",
+      "license": "CC BY 4.0 (ESA partner credit) with NASA media usage guidelines",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sha256": "16f81edfd3a2bb2479b249344aed8e76878febed2d3743cd91528e6f7ab7b100",
+      "bytes": 165588,
+      "modifications": "Resized from 1280x1114 to 1200x1044 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0055",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Impact crater",
+    "explanation": "Manicouagan is one of Earth's largest known impact structures. Erosion has worn the crater down, but water now fills a ring-shaped trough around its center.",
+    "fact": "Earth has far fewer visible craters than the Moon because erosion, plate movements and new rock wear its old craters away.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: craters are familiar on the Moon, but players must recognize a worn-down impact structure on Earth.",
+      "sources": [
+        {
+          "title": "Lake Manicouagan - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/iss071e001159",
+          "accessedOn": "2026-12-22",
+          "section": "iss071e001159: Lake Manicouagan",
+          "supportedClaims": [
+            "Lake Manicouagan, carved out by the impact of an ancient meteorite, was photographed from the ISS."
+          ]
+        },
+        {
+          "title": "8.5 Cosmic Influences on the Evolution of Earth - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/8-5-cosmic-influences-on-the-evolution-of-earth",
+          "accessedOn": "2026-12-21",
+          "section": "8.5 Cosmic Influences on the Evolution of Earth",
+          "supportedClaims": [
+            "Earth shows fewer impact craters than other planets and moons even though it was struck too."
+          ]
+        }
+      ],
+      "notes": "Image record iss071e001159 (ISS crew photograph, April 7, 2024; NASA). Impact origin from the description; scarcity of craters on Earth from OpenStax 8.5. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Astronauts photographed this huge ring-shaped lake in snowy Quebec, Canada, from the space station. What originally formed the ring?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Impact crater"
+      },
+      {
+        "id": "b",
+        "text": "Extinct volcano"
+      },
+      {
+        "id": "c",
+        "text": "Glacier carving"
+      },
+      {
+        "id": "d",
+        "text": "River meanders"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: Lake Manicouagan fills the eroded ring of an ancient impact crater.",
+      "b": "Volcanic calderas are round too, but this ring was carved by the impact of a space rock, not volcanic collapse.",
+      "c": "Glaciers scoured the region later, but they do not carve neat circular rings.",
+      "d": "Rivers wander in loops, but they do not make one closed ring around a central plateau."
+    },
+    "image": {
+      "path": "/astro/nts-0055-100e8f32.webp",
+      "alt": "A large ring-shaped frozen lake around a central island, in snowy, rugged terrain seen from high above.",
+      "revealedAlt": "Lake Manicouagan in Quebec, a ring lake carved by an ancient meteorite impact, photographed from the International Space Station on April 7, 2024.",
+      "width": 1200,
+      "height": 800,
+      "credit": "NASA",
+      "sourcePage": "https://images.nasa.gov/details/iss071e001159",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "100e8f32bad3fa2942b3e09b8236010e0748971d4f9145ebc7943dd20cd4a453",
+      "bytes": 245528,
+      "modifications": "Resized from 1920x1280 to 1200x800 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0056",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Hyperion",
+    "explanation": "Hyperion is porous and has a very low density, so impacts compress its surface instead of blasting material away. The result is a sponge-like look.",
+    "fact": "Hyperion rotates chaotically, tumbling unpredictably as it orbits Saturn.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: Hyperion is lesser known; the sponge clue is distinctive but requires some familiarity.",
+      "sources": [
+        {
+          "title": "Flight to Hyperion - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA07742",
+          "accessedOn": "2026-12-22",
+          "section": "PIA07742: Flight to Hyperion",
+          "supportedClaims": [
+            "Cassini image taken on approach to Hyperion."
+          ]
+        },
+        {
+          "title": "Hyperion - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/moons/hyperion/",
+          "accessedOn": "2026-12-22",
+          "section": "Hyperion: Overview",
+          "supportedClaims": [
+            "Hyperion's surface looks like a sponge, thought to result from high porosity and low density, and it rotates chaotically."
+          ]
+        }
+      ],
+      "notes": "Image record PIA07742 (Cassini approach). Sponge look, porosity and chaotic rotation from NASA Hyperion page. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "Cassini flew past this odd, tumbling Saturn moon whose deep, sharp-edged pits make its surface look like a sponge. Which moon is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mimas"
+      },
+      {
+        "id": "b",
+        "text": "Phoebe"
+      },
+      {
+        "id": "c",
+        "text": "Enceladus"
+      },
+      {
+        "id": "d",
+        "text": "Hyperion"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Mimas is round and known for one giant crater.",
+      "b": "Phoebe is a dark, cratered outer moon, but it lacks the spongy look.",
+      "c": "Enceladus is bright, smooth in places and sprays icy plumes.",
+      "d": "Correct: Hyperion's porous, sponge-like surface and chaotic tumbling make it unique."
+    },
+    "image": {
+      "path": "/astro/nts-0056-5a3d8190.webp",
+      "alt": "An irregular, potato-shaped gray moon covered with deep, sharp-rimmed pits that give it a spongy look.",
+      "revealedAlt": "Saturn's moon Hyperion during Cassini's 2005 approach, showing its sponge-like, deeply pitted surface.",
+      "width": 647,
+      "height": 648,
+      "credit": "NASA/JPL/Space Science Institute",
+      "sourcePage": "https://images.nasa.gov/details/PIA07742",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "5a3d8190c5aaf11f414588578c5c4d8c2c3e8597a5740c68ca0cc64d12720585",
+      "bytes": 21222,
+      "modifications": "Resized from 647x648 to 647x648 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0057",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Dark dust clouds",
+    "explanation": "Dense clumps of cold dust and gas absorb visible light, so they appear black against a glowing nebula. Stars can form inside such dense globules.",
+    "fact": "In star-forming regions, new stars keep forming inside the densest globules and pillars of dust.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: the player must reason that dark shapes are obscuring dust rather than empty space; \"gaps\" is the tempting wrong answer.",
+      "sources": [
+        {
+          "title": "Thackeray Globules - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA04223",
+          "accessedOn": "2026-12-22",
+          "section": "PIA04223: Thackeray Globules",
+          "supportedClaims": [
+            "Hubble image of floating dark clouds silhouetted against bright stars in a star-forming region."
+          ]
+        },
+        {
+          "title": "21.1 Star Formation - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/21-1-star-formation",
+          "accessedOn": "2026-12-21",
+          "section": "21.1 Star Formation",
+          "supportedClaims": [
+            "Stars continue to form within the denser globules and pillars of a nebula."
+          ]
+        }
+      ],
+      "notes": "Image record PIA04223 (Hubble Heritage, Thackeray globules; NASA-only credit). The blank staircase corner is part of the original WFPC2 mosaic, not an edit. Dark clouds from description; star formation in globules from OpenStax 21.1."
+    },
+    "gameId": "name_that_space",
+    "prompt": "In this Hubble view of a busy star-forming region, several black blobs block the glowing gas behind them. What are the blobs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dark dust clouds"
+      },
+      {
+        "id": "b",
+        "text": "Small black holes"
+      },
+      {
+        "id": "c",
+        "text": "Gaps in the nebula"
+      },
+      {
+        "id": "d",
+        "text": "Distant dark galaxies"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: these are dense globules of dust and gas that block light from behind, silhouetted against the glowing nebula.",
+      "b": "Black holes are tiny and would not appear as large, clumpy shapes against a nebula.",
+      "c": "Gaps would let us see the darker background, but these blobs block light from the bright nebula behind them, with bright rims where starlight hits their edges.",
+      "d": "Distant galaxies appear as faint smudges of light, not dark shapes in front of a nebula."
+    },
+    "image": {
+      "path": "/astro/nts-0057-ac08c036.webp",
+      "alt": "A pinkish glowing nebula with stars, in front of which float several irregular black blobs of various sizes; one corner of the frame is blank because of the camera layout.",
+      "revealedAlt": "The Thackeray globules, dense dark clouds silhouetted against a bright star-forming region, imaged by Hubble.",
+      "width": 1186,
+      "height": 1200,
+      "credit": "NASA and The Hubble Heritage Team (STScI/AURA); Acknowledgment: Bo Reipurth (University of Hawaii)",
+      "sourcePage": "https://images.nasa.gov/details/PIA04223",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "ac08c03660abee99f09fc8ca07d865a11620dfe91a1a865e003ef5fbf680e59b",
+      "bytes": 174078,
+      "modifications": "Resized from 1480x1498 to 1186x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0058",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "observation",
+    "answerLabel": "Light echo",
+    "explanation": "When V838 Monocerotis flared, its flash of light spread out and lit up dust farther and farther from the star. The dust isn't rushing outward; light is sweeping through it, like a flashbulb in a dark room.",
+    "fact": "At its peak in 2002, the star became about 600,000 times more luminous than the Sun.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: light echoes are unfamiliar, but the prompt's \"appear to expand\" and short timescale make reasoning possible.",
+      "sources": [
+        {
+          "title": "Light Echo - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002156",
+          "accessedOn": "2026-12-22",
+          "section": "Light Echo",
+          "supportedClaims": [
+            "A light echo illuminates dust around the supergiant star V838 Monocerotis."
+          ]
+        },
+        {
+          "title": "Flash From Star V838 Monocerotis Echoes Through Space - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/asset/hubble/flash-from-star-v838-monocerotis-echoes-through-space/",
+          "accessedOn": "2026-12-22",
+          "section": "Flash From Star V838 Monocerotis Echoes Through Space",
+          "supportedClaims": [
+            "The light echo reveals dust patterns as the 2002 flash illuminates them, like a flashbulb in a darkened room; at its peak the star was 600,000 times more luminous than the Sun."
+          ]
+        }
+      ],
+      "notes": "Image record GSFC_20171208_Archive_e002156 (credit NASA and The Hubble Heritage Team in the description; NASA-only credit). Echo mechanism and peak brightness from NASA's V838 Mon release page."
+    },
+    "gameId": "name_that_space",
+    "prompt": "A star suddenly brightened in 2002. Over the next years, Hubble watched these rings of dust around it appear to expand. What made them seem to spread?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Supernova blast"
+      },
+      {
+        "id": "b",
+        "text": "Light echo"
+      },
+      {
+        "id": "c",
+        "text": "Planetary nebula"
+      },
+      {
+        "id": "d",
+        "text": "Stellar wind"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "The star did not explode as a supernova; the dust itself is not moving outward fast.",
+      "b": "Correct: the flash of light travels outward and lights up ever more distant dust, a light echo.",
+      "c": "A planetary nebula is gas thrown off by a dying star; here existing dust is only being lit up.",
+      "d": "A stellar wind would take thousands of years to push dust this far, not just a few years."
+    },
+    "image": {
+      "path": "/astro/nts-0058-e5978e98.webp",
+      "alt": "Swirls of brown and reddish dust forming a broad ring around a bright red star, with blue stars scattered around it.",
+      "revealedAlt": "The light echo around the red supergiant V838 Monocerotis, imaged by Hubble after the star's 2002 outburst.",
+      "width": 1097,
+      "height": 1200,
+      "credit": "NASA and The Hubble Heritage Team (AURA/STScI)",
+      "sourcePage": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002156",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "e5978e98e1ad26a28d497af6806b4233107f303d787194a69f88b3f3cf2a0d3e",
+      "bytes": 279070,
+      "modifications": "Resized from 1755x1920 to 1097x1200 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0059",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Comet nucleus",
+    "explanation": "A comet's nucleus is its solid core of ice, rock and dust, usually just a few kilometers across. Deep Impact fired an impactor into Tempel 1 to see what lies beneath the surface.",
+    "fact": "Deep Impact's flyby craft photographed comet Tempel 1 just 67 seconds after the impactor struck it on July 4, 2005.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the mission context points to a comet; players must know that a comet's solid core is called its nucleus.",
+      "sources": [
+        {
+          "title": "Tempel 1 Composite Map - NASA Image and Video Library",
+          "publisher": "NASA",
+          "url": "https://images.nasa.gov/details/PIA02142",
+          "accessedOn": "2026-12-22",
+          "section": "PIA02142: Tempel 1 Composite Map",
+          "supportedClaims": [
+            "The Tempel 1 image was built from Deep Impact images."
+          ]
+        },
+        {
+          "title": "Deep Impact (EPOXI) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/deep-impact-epoxi/",
+          "accessedOn": "2026-12-22",
+          "section": "Deep Impact (EPOXI)",
+          "supportedClaims": [
+            "Deep Impact delivered an impactor into comet Tempel 1 to probe beneath its surface; an image was taken 67 seconds after impact on July 4, 2005."
+          ]
+        }
+      ],
+      "notes": "Image record PIA02142 (Tempel 1 composite from Deep Impact images). Mission purpose and impact timing from NASA Deep Impact (EPOXI) page. Comet NEOWISE (nts-0023) shows the whole comet from Earth; this shows the nucleus up close. Credit neutral."
+    },
+    "gameId": "name_that_space",
+    "prompt": "NASA's Deep Impact mission built this close-up of a small, dark, icy body before deliberately smashing a probe into it in 2005. What is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Moon of Mars"
+      },
+      {
+        "id": "b",
+        "text": "Comet nucleus"
+      },
+      {
+        "id": "c",
+        "text": "Dwarf planet"
+      },
+      {
+        "id": "d",
+        "text": "Volcanic island"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Mars's moons are Phobos and Deimos, which Deep Impact did not visit.",
+      "b": "Correct: this is the solid nucleus of comet Tempel 1, the target of Deep Impact's impactor.",
+      "c": "A dwarf planet is large enough to be pulled round; this body is small and irregular.",
+      "d": "This is in space, not on Earth: there is no ocean, and the body is set against black space."
+    },
+    "image": {
+      "path": "/astro/nts-0059-50652dd6.webp",
+      "alt": "A gray, irregular body with smooth patches, some craters and ridges, lit from one side against black space.",
+      "revealedAlt": "The nucleus of comet Tempel 1, a composite built from NASA Deep Impact images in 2005.",
+      "width": 1200,
+      "height": 1200,
+      "credit": "NASA/JPL/UMD",
+      "sourcePage": "https://images.nasa.gov/details/PIA02142",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "50652dd6f16bbecee8e48d427559a977bb0983d6dd13c1d33ec0eb3e579457a8",
+      "bytes": 44588,
+      "modifications": "Resized from 1920x1920 to 1200x1200 and converted to WebP (quality 92); metadata stripped; no cropping or content edits."
+    }
+  },
+  {
+    "id": "nts-0060",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "cosmology",
+    "answerLabel": "Cosmic microwave background",
+    "explanation": "The cosmic microwave background is the oldest light we can see, released about 375,000 years after the Big Bang. Its tiny temperature differences were the seeds of later galaxies.",
+    "fact": "The afterglow WMAP measured has traveled through the universe largely unimpeded since it was released.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: players must link an all-sky microwave map to the Big Bang's afterglow; the prompt names the mission and the microwave clue.",
+      "sources": [
+        {
+          "title": "WMAP Overview - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/wmap/wmap-overview/",
+          "accessedOn": "2026-12-22",
+          "section": "WMAP Overview",
+          "supportedClaims": [
+            "WMAP mapped the cosmic microwave background over the full sky, measuring tiny temperature differences; the radiation was released about 375,000 years after the universe began and has traveled largely unimpeded since."
+          ]
+        },
+        {
+          "title": "29.4 The Cosmic Microwave Background - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background",
+          "accessedOn": "2026-12-21",
+          "section": "29.4 The Cosmic Microwave Background",
+          "supportedClaims": [
+            "Penzias and Wilson's microwave antenna picked up a persistent background noise, the cosmic microwave background."
+          ]
+        }
+      ],
+      "notes": "Image from the NASA WMAP overview page (credit NASA / WMAP Science Team; the image is ilc_9yr_moll4096.png linked there). Release time and \"largely unimpeded\" from that page. Map colors are scaled temperature differences. Credit names the mission, which the prompt already gives."
+    },
+    "gameId": "name_that_space",
+    "prompt": "This oval map of the whole sky, made by the WMAP spacecraft, shows tiny temperature differences in faint microwave light. What does the map show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Milky Way dust clouds"
+      },
+      {
+        "id": "b",
+        "text": "Distant galaxy clusters"
+      },
+      {
+        "id": "c",
+        "text": "Cosmic microwave background"
+      },
+      {
+        "id": "d",
+        "text": "Earth's magnetic field"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Dust in our galaxy glows in infrared and mostly lies along a band; it was removed from this map.",
+      "b": "Galaxy clusters are individual objects, not a smooth all-sky pattern of tiny temperature ripples.",
+      "c": "Correct: WMAP mapped the cosmic microwave background, the leftover glow from the early universe.",
+      "d": "Earth's magnetic field surrounds our planet; this is a map of light arriving from every direction in deep space."
+    },
+    "image": {
+      "path": "/astro/nts-0060-ee1bbaa8.webp",
+      "alt": "An oval map speckled with tiny blotches of blue, green, yellow and red, on a white background.",
+      "revealedAlt": "The WMAP nine-year map of the cosmic microwave background, showing tiny temperature fluctuations across the whole sky.",
+      "width": 1200,
+      "height": 600,
+      "credit": "NASA / WMAP Science Team",
+      "sourcePage": "https://science.nasa.gov/mission/wmap/wmap-overview/",
+      "license": "NASA media usage guidelines (generally not subject to U.S. copyright)",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "sha256": "ee1bbaa8a6e957d1a1e2acfb74c745a93e06c447580ae8539b9159b5a53a1be4",
+      "bytes": 197792,
+      "modifications": "Resized from 4096x2048 to 1200x600 and converted to WebP (quality 84); metadata stripped; no cropping or content edits."
+    }
+  }
+]

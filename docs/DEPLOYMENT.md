@@ -143,7 +143,9 @@ The app is a static build (`dist/`) with no server of its own. Cloudflare Pages 
    - `VITE_SUPABASE_URL`: `https://<project-ref>.supabase.co`
    - `VITE_SUPABASE_PUBLISHABLE_KEY`: the publishable (or legacy anon) key
    - `VITE_VAPID_PUBLIC_KEY`: optional; without it the Settings screen says reminders aren't configured
-2. **Pages project.** Framework preset: none. Build command: `npm ci && npm run build`. Output directory: `dist`. Node version: `22`, matching `.nvmrc`.
+2. **Project.**
+   - **Workers (current Cloudflare dashboard, which no longer offers a separate Pages option):** Workers & Pages → Create application → From Git repository → Continue with GitHub, then pick the repo. Name the Worker `starstuff`, matching `name` in `wrangler.jsonc`. Build command: `npm ci && npm run build`. Deploy command: `npx wrangler deploy` (the default). Add the `VITE_*` values and `NODE_VERSION=22` as **build** variables (Settings → Build → Variables and secrets). `wrangler.jsonc` serves `dist/` with single-page-app fallback; `_headers` applies as below. The address is `https://starstuff.<your-subdomain>.workers.dev`.
+   - **Pages (older dashboards):** Framework preset: none. Build command: `npm ci && npm run build`. Output directory: `dist`. Node version: `22`, matching `.nvmrc`.
 3. **What the build emits.**
    - `dist/_headers`: CSP with `connect-src 'self' <exact Supabase origin>`, `nosniff`, `Referrer-Policy: no-referrer`, `X-Frame-Options: DENY` and a restrictive `Permissions-Policy`. `index.html`, `sw.js` and the manifest are `no-cache`; hashed `/assets/*` and `/astro/*` are immutable.
    - `dist/_redirects`: SPA fallback (`/* /index.html 200`).

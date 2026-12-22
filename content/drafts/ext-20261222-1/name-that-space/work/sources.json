@@ -1,0 +1,1037 @@
+{
+  "esa-hh30": {
+    "url": "https://esa.int/Science_Exploration/Space_Science/Webb/Webb_investigates_a_dusty_and_dynamic_disc",
+    "finalUrl": "https://www.esa.int/articles/about-us/directorates/science/webb/webb-investigates-a-dusty-and-dynamic-disc",
+    "title": "Webb investigates a dusty and dynamic disc",
+    "publisher": "European Space Agency",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 4522
+  },
+  "eso-copyright": {
+    "url": "https://www.eso.org/public/outreach/copyright/",
+    "finalUrl": "https://www.eso.org/public/outreach/copyright/",
+    "title": "Copyright Notice | ESO",
+    "publisher": "European Southern Observatory",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 15699
+  },
+  "hubble-c11": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-11/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-11/",
+    "title": "Caldwell 11 - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 6072
+  },
+  "hubble-c34": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-34/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-34/",
+    "title": "Caldwell 34 - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 5622
+  },
+  "hubble-c4": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-4/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-4/",
+    "title": "Caldwell 4 - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 4813
+  },
+  "hubble-c80": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-80/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-80/",
+    "title": "Caldwell 80 - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 6047
+  },
+  "hubble-hoag": {
+    "url": "https://science.nasa.gov/asset/hubble/ring-of-hot-blue-stars-pinwheels-around-yellow-nucleus-of-hoags-object-galaxy/",
+    "finalUrl": "https://science.nasa.gov/asset/hubble/ring-of-hot-blue-stars-pinwheels-around-yellow-nucleus-of-hoags-object-galaxy/",
+    "title": "Ring of Hot Blue Stars Pinwheels Around Yellow Nucleus of Hoag's Object Galaxy - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 5436
+  },
+  "hubble-hoag2": {
+    "url": "https://science.nasa.gov/missions/hubble/a-wheel-within-a-wheel/",
+    "finalUrl": "https://science.nasa.gov/missions/hubble/a-wheel-within-a-wheel/",
+    "title": "A Wheel within a Wheel - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2704
+  },
+  "hubble-m101": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-101/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-101/",
+    "title": "Messier 101 (The Pinwheel Galaxy) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 5235
+  },
+  "hubble-m20": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-20/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-20/",
+    "title": "Messier 20 (The Trifid Nebula) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 5961
+  },
+  "hubble-m64": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-64/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-64/",
+    "title": "Messier 64 (The Black Eye Galaxy) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 4580
+  },
+  "hubble-m74": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-74/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-74/",
+    "title": "Messier 74 - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 3694
+  },
+  "hubble-m82b": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+    "title": "Messier 82 (The Cigar Galaxy) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 4971
+  },
+  "hubble-v838": {
+    "url": "https://science.nasa.gov/asset/hubble/light-echo-from-star-v838-monocerotis/",
+    "finalUrl": "https://science.nasa.gov/asset/hubble/light-echo-from-star-v838-monocerotis/",
+    "title": "Light Echo from Star V838 Monocerotis - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 6457
+  },
+  "hubble-v838-flash": {
+    "url": "https://science.nasa.gov/asset/hubble/flash-from-star-v838-monocerotis-echoes-through-space/",
+    "finalUrl": "https://science.nasa.gov/asset/hubble/flash-from-star-v838-monocerotis-echoes-through-space/",
+    "title": "Flash From Star V838 Monocerotis Echoes Through Space - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 6665
+  },
+  "img-nts-0021": {
+    "url": "https://images.nasa.gov/details/PIA00405",
+    "finalUrl": "https://images.nasa.gov/details/PIA00405",
+    "title": "Earth Moon - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 400
+  },
+  "img-nts-0022": {
+    "url": "https://images.nasa.gov/details/PIA01492",
+    "finalUrl": "https://images.nasa.gov/details/PIA01492",
+    "title": "PIA01492 - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 799
+  },
+  "img-nts-0023": {
+    "url": "https://images.nasa.gov/details/NHQ202007120001",
+    "finalUrl": "https://images.nasa.gov/details/NHQ202007120001",
+    "title": "Comet NEOWISE Over Washington - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 700
+  },
+  "img-nts-0024": {
+    "url": "https://images.nasa.gov/details/PIA09262",
+    "finalUrl": "https://images.nasa.gov/details/PIA09262",
+    "title": "Pink Pleiades - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 372
+  },
+  "img-nts-0025": {
+    "url": "https://images.nasa.gov/details/201012210001HQ",
+    "finalUrl": "https://images.nasa.gov/details/201012210001HQ",
+    "title": "Total Lunar Eclipse - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 425
+  },
+  "img-nts-0026": {
+    "url": "https://images.nasa.gov/details/PIA01322",
+    "finalUrl": "https://images.nasa.gov/details/PIA01322",
+    "title": "Chaos at the Heart of Orion - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 335
+  },
+  "img-nts-0027": {
+    "url": "https://images.nasa.gov/details/PIA11688",
+    "finalUrl": "https://images.nasa.gov/details/PIA11688",
+    "title": "Bursting at the Seams: the Geyser Basin of Enceladus - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 387
+  },
+  "img-nts-0028": {
+    "url": "https://images.nasa.gov/details/PIA15658",
+    "finalUrl": "https://images.nasa.gov/details/PIA15658",
+    "title": "NGC 7293, the Helix Nebula - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 405
+  },
+  "img-nts-0030": {
+    "url": "https://images.nasa.gov/details/PIA03519",
+    "finalUrl": "https://images.nasa.gov/details/PIA03519",
+    "title": "Cassiopeia A: Death Becomes Her - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 476
+  },
+  "img-nts-0031": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001955",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001955",
+    "title": "Hubble reveals heart of Lagoon Nebula - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 3414
+  },
+  "img-nts-0032": {
+    "url": "https://images.nasa.gov/details/PIA10367",
+    "finalUrl": "https://images.nasa.gov/details/PIA10367",
+    "title": "Phobos from 5,800 Kilometers - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 210
+  },
+  "img-nts-0033": {
+    "url": "https://images.nasa.gov/details/PIA22661",
+    "finalUrl": "https://images.nasa.gov/details/PIA22661",
+    "title": "Twisting Prominences - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 699
+  },
+  "img-nts-0035": {
+    "url": "https://images.nasa.gov/details/PIA17246",
+    "finalUrl": "https://images.nasa.gov/details/PIA17246",
+    "title": "Galaxy Pencil-Thin Profile - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 340
+  },
+  "img-nts-0037": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001986",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001986",
+    "title": "New Hubble Observations of Supernova 1987A Trace Shock Wave - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2604
+  },
+  "img-nts-0038": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001876",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001876",
+    "title": "Best-Ever Snapshot of a Black Hole's Jets - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 998
+  },
+  "img-nts-0039": {
+    "url": "https://images.nasa.gov/details/PIA07660",
+    "finalUrl": "https://images.nasa.gov/details/PIA07660",
+    "title": "A Moon with Two Dark Sides - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 403
+  },
+  "img-nts-0040": {
+    "url": "https://images.nasa.gov/details/potw1853a",
+    "finalUrl": "https://images.nasa.gov/details/potw1853a",
+    "title": "Hubble Captures Smoking Gun of a Newborn Star - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1435
+  },
+  "img-nts-0041": {
+    "url": "https://images.nasa.gov/details/PIA18182",
+    "finalUrl": "https://images.nasa.gov/details/PIA18182",
+    "title": "Uranus as seen by NASA Voyager 2 - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 244
+  },
+  "img-nts-0042": {
+    "url": "https://images.nasa.gov/details/iss073e0982261",
+    "finalUrl": "https://images.nasa.gov/details/iss073e0982261",
+    "title": "The Milky Way spans the night sky above a yellow-green airglow - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 510
+  },
+  "img-nts-0043": {
+    "url": "https://images.nasa.gov/details/PIA08787",
+    "finalUrl": "https://images.nasa.gov/details/PIA08787",
+    "title": "Amazing Andromeda Galaxy - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 337
+  },
+  "img-nts-0044": {
+    "url": "https://images.nasa.gov/details/NHQ202108110003",
+    "finalUrl": "https://images.nasa.gov/details/NHQ202108110003",
+    "title": "Perseid Meteor Shower - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 342
+  },
+  "img-nts-0045": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000923",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000923",
+    "title": "NASA's SDO Observes Largest Sunspot of the Solar Cycle - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1539
+  },
+  "img-nts-0047": {
+    "url": "https://images.nasa.gov/details/PIA12570",
+    "finalUrl": "https://images.nasa.gov/details/PIA12570",
+    "title": "Flying by the Death - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 375
+  },
+  "img-nts-0048": {
+    "url": "https://images.nasa.gov/details/PIA15678",
+    "finalUrl": "https://images.nasa.gov/details/PIA15678",
+    "title": "Full View of Vesta - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 395
+  },
+  "img-nts-0049": {
+    "url": "https://images.nasa.gov/details/PIA16009",
+    "finalUrl": "https://images.nasa.gov/details/PIA16009",
+    "title": "Dying Star Creates Fantasy-like Sculpture of Gas and Dust - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 399
+  },
+  "img-nts-0051": {
+    "url": "https://images.nasa.gov/details/PIA14415",
+    "finalUrl": "https://images.nasa.gov/details/PIA14415",
+    "title": "A New View of the Tarantula Nebula - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 492
+  },
+  "img-nts-0053": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002086",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002086",
+    "title": "Dying Star Shrouded by a Blanket of Hailstones Forms the Bug Nebula - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1206
+  },
+  "img-nts-0054": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000926",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000926",
+    "title": "Hubble Views the Whirling Disk of NGC 4526 - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1642
+  },
+  "img-nts-0055": {
+    "url": "https://images.nasa.gov/details/iss071e001159",
+    "finalUrl": "https://images.nasa.gov/details/iss071e001159",
+    "title": "Lake Manicouagan - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 323
+  },
+  "img-nts-0056": {
+    "url": "https://images.nasa.gov/details/PIA07742",
+    "finalUrl": "https://images.nasa.gov/details/PIA07742",
+    "title": "Flight to Hyperion - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 184
+  },
+  "img-nts-0057": {
+    "url": "https://images.nasa.gov/details/PIA04223",
+    "finalUrl": "https://images.nasa.gov/details/PIA04223",
+    "title": "Thackeray Globules - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 422
+  },
+  "img-nts-0058": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002156",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002156",
+    "title": "Light Echo - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1080
+  },
+  "img-nts-0059": {
+    "url": "https://images.nasa.gov/details/PIA02142",
+    "finalUrl": "https://images.nasa.gov/details/PIA02142",
+    "title": "Tempel 1 Composite Map - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 360
+  },
+  "img-nts-0061": {
+    "url": "https://images.nasa.gov/details/PIA00104",
+    "finalUrl": "https://images.nasa.gov/details/PIA00104",
+    "title": "Venus - Computer Simulated Global View Centered at 180 Degrees East Longitude - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 369
+  },
+  "img-nts-0062": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001545",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001545",
+    "title": "False Color View of Mercury - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2168
+  },
+  "img-nts-0063": {
+    "url": "https://images.nasa.gov/details/PIA14909",
+    "finalUrl": "https://images.nasa.gov/details/PIA14909",
+    "title": "Titan Up Front - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 321
+  },
+  "img-nts-0064": {
+    "url": "https://images.nasa.gov/details/PIA19048",
+    "finalUrl": "https://images.nasa.gov/details/PIA19048",
+    "title": "Europa Stunning Surface - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2216
+  },
+  "img-nts-0065": {
+    "url": "https://images.nasa.gov/details/PIA19400",
+    "finalUrl": "https://images.nasa.gov/details/PIA19400",
+    "title": "Sunset in Mars Gale Crater - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1538
+  },
+  "img-nts-0067": {
+    "url": "https://images.nasa.gov/details/PIA19968",
+    "finalUrl": "https://images.nasa.gov/details/PIA19968",
+    "title": "Charon in Enhanced Color - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 875
+  },
+  "img-nts-0068": {
+    "url": "https://images.nasa.gov/details/PIA24681",
+    "finalUrl": "https://images.nasa.gov/details/PIA24681",
+    "title": "Juno's Ganymede Close-up - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1556
+  },
+  "img-nts-0069": {
+    "url": "https://images.nasa.gov/details/PIA00317",
+    "finalUrl": "https://images.nasa.gov/details/PIA00317",
+    "title": "Global Color Mosaic of Triton - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1805
+  },
+  "img-nts-0073": {
+    "url": "https://images.nasa.gov/details/PIA07136",
+    "finalUrl": "https://images.nasa.gov/details/PIA07136",
+    "title": "Our Chaotic Neighbor - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1755
+  },
+  "img-nts-0076": {
+    "url": "https://images.nasa.gov/details/PIA12348",
+    "finalUrl": "https://images.nasa.gov/details/PIA12348",
+    "title": "Great Observatories Unique Views of the Milky Way - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2904
+  },
+  "img-nts-0077": {
+    "url": "https://images.nasa.gov/details/PIA17835",
+    "finalUrl": "https://images.nasa.gov/details/PIA17835",
+    "title": "Dark Disks Around Young Stars - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 296
+  },
+  "img-nts-0079": {
+    "url": "https://images.nasa.gov/details/PIA18185",
+    "finalUrl": "https://images.nasa.gov/details/PIA18185",
+    "title": "Miranda Icy Face - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 280
+  },
+  "img-nts-0080": {
+    "url": "https://images.nasa.gov/details/PIA19889",
+    "finalUrl": "https://images.nasa.gov/details/PIA19889",
+    "title": "Dawn Takes a Closer Look at Occator - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 864
+  },
+  "img-nts-0081": {
+    "url": "https://images.nasa.gov/details/PIA21775",
+    "finalUrl": "https://images.nasa.gov/details/PIA21775",
+    "title": "Jupiter's Great Red Spot in True Color - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1017
+  },
+  "img-nts-0082": {
+    "url": "https://images.nasa.gov/details/PIA03456",
+    "finalUrl": "https://images.nasa.gov/details/PIA03456",
+    "title": "Global Callisto in Color - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 302
+  },
+  "img-nts-0083": {
+    "url": "https://images.nasa.gov/details/PIA02982",
+    "finalUrl": "https://images.nasa.gov/details/PIA02982",
+    "title": "Color Mosaic of Olympus Mons - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 397
+  },
+  "img-nts-0084": {
+    "url": "https://images.nasa.gov/details/PIA21949",
+    "finalUrl": "https://images.nasa.gov/details/PIA21949",
+    "title": "Major Solar Flare - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 859
+  },
+  "img-nts-0085": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001742",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001742",
+    "title": "NASA's SDO Satellite Captures 2012 Venus Transit - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1114
+  },
+  "img-nts-0086": {
+    "url": "https://images.nasa.gov/details/PIA14646",
+    "finalUrl": "https://images.nasa.gov/details/PIA14646",
+    "title": "Hexagon and Rings - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 389
+  },
+  "img-nts-0087": {
+    "url": "https://images.nasa.gov/details/PIA11826",
+    "finalUrl": "https://images.nasa.gov/details/PIA11826",
+    "title": "Martian Moon Deimos in High Resolution - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 230
+  },
+  "img-nts-0088": {
+    "url": "https://images.nasa.gov/details/PIA15116",
+    "finalUrl": "https://images.nasa.gov/details/PIA15116",
+    "title": "The Serpent Dust Devil of Mars - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 391
+  },
+  "img-nts-0089": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000670",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000670",
+    "title": "From a Million Miles Away, NASA Camera Shows Moon Crossing Face of Earth - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1553
+  },
+  "img-nts-0090": {
+    "url": "https://images.nasa.gov/details/PIA18365",
+    "finalUrl": "https://images.nasa.gov/details/PIA18365",
+    "title": "The Great Divide - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 390
+  },
+  "img-nts-0093": {
+    "url": "https://images.nasa.gov/details/PIA00069",
+    "finalUrl": "https://images.nasa.gov/details/PIA00069",
+    "title": "Ida and Dactyl in Enhanced Color - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 384
+  },
+  "img-nts-0094": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000276",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000276",
+    "title": "Hubble Captures Vivid Auroras in Jupiter’s Atmosphere - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1886
+  },
+  "img-nts-0095": {
+    "url": "https://images.nasa.gov/details/PIA08291",
+    "finalUrl": "https://images.nasa.gov/details/PIA08291",
+    "title": "Target: Tethys - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 176
+  },
+  "img-nts-0096": {
+    "url": "https://images.nasa.gov/details/PIA21436",
+    "finalUrl": "https://images.nasa.gov/details/PIA21436",
+    "title": "Pan Revealed - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2230
+  },
+  "img-nts-0097": {
+    "url": "https://images.nasa.gov/details/PIA20294",
+    "finalUrl": "https://images.nasa.gov/details/PIA20294",
+    "title": "WFPC2 Image of the Variable Star Eta Carinae - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 698
+  },
+  "img-nts-0099": {
+    "url": "https://images.nasa.gov/details/PIA05273",
+    "finalUrl": "https://images.nasa.gov/details/PIA05273",
+    "title": "\"Berries\" on the Ground - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 681
+  },
+  "img-nts-0100": {
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000759",
+    "finalUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000759",
+    "title": "Two Coronal Holes on the Sun Viewed by SDO - NASA Image and Video Library",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1728
+  },
+  "nasa-arrokoth": {
+    "url": "https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/",
+    "finalUrl": "https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/",
+    "title": "Arrokoth (2014 MU69) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1811
+  },
+  "nasa-arrokoth-image": {
+    "url": "https://science.nasa.gov/resource/enhanced-color-composite-image-of-kuiper-belt-object-arrokoth-2014-mu69/",
+    "finalUrl": "https://science.nasa.gov/resource/enhanced-color-composite-image-of-kuiper-belt-object-arrokoth-2014-mu69/",
+    "title": "Enhanced-Color Composite Image of Kuiper Belt Object Arrokoth (2014 MU69) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 806
+  },
+  "nasa-bennu": {
+    "url": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/",
+    "finalUrl": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/",
+    "title": "Bennu - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 3132
+  },
+  "nasa-bennu-mosaic": {
+    "url": "https://science.nasa.gov/resource/bennu-mosaic/",
+    "finalUrl": "https://science.nasa.gov/resource/bennu-mosaic/",
+    "title": "Bennu Mosaic - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 528
+  },
+  "nasa-callisto": {
+    "url": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/",
+    "finalUrl": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/",
+    "title": "Callisto",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1639
+  },
+  "nasa-ceres": {
+    "url": "https://science.nasa.gov/dwarf-planets/ceres/",
+    "finalUrl": "https://science.nasa.gov/dwarf-planets/ceres/",
+    "title": "Ceres",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2271
+  },
+  "nasa-ceres-facts": {
+    "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
+    "finalUrl": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
+    "title": "Ceres: Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 5636
+  },
+  "nasa-charon": {
+    "url": "https://science.nasa.gov/dwarf-planets/pluto/moons/charon/",
+    "finalUrl": "https://science.nasa.gov/dwarf-planets/pluto/moons/charon/",
+    "title": "Charon - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2820
+  },
+  "nasa-comets-facts": {
+    "url": "https://science.nasa.gov/solar-system/comets/facts/",
+    "finalUrl": "https://science.nasa.gov/solar-system/comets/facts/",
+    "title": "Comet Facts",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 6105
+  },
+  "nasa-deep-impact": {
+    "url": "https://science.nasa.gov/mission/deep-impact-epoxi/",
+    "finalUrl": "https://science.nasa.gov/mission/deep-impact-epoxi/",
+    "title": "Deep Impact (EPOXI) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 9309
+  },
+  "nasa-deimos": {
+    "url": "https://science.nasa.gov/mars/moons/deimos/",
+    "finalUrl": "https://science.nasa.gov/mars/moons/deimos/",
+    "title": "Deimos - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2759
+  },
+  "nasa-eclipse-types": {
+    "url": "https://science.nasa.gov/eclipses/types/",
+    "finalUrl": "https://science.nasa.gov/eclipses/types/",
+    "title": "Types of Solar Eclipses - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 3958
+  },
+  "nasa-hyperion": {
+    "url": "https://science.nasa.gov/saturn/moons/hyperion/",
+    "finalUrl": "https://science.nasa.gov/saturn/moons/hyperion/",
+    "title": "Hyperion - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 4400
+  },
+  "nasa-iapetus": {
+    "url": "https://science.nasa.gov/saturn/moons/iapetus/",
+    "finalUrl": "https://science.nasa.gov/saturn/moons/iapetus/",
+    "title": "Iapetus - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 5860
+  },
+  "nasa-lunar-eclipse-what": {
+    "url": "https://science.nasa.gov/moon/eclipses/",
+    "finalUrl": "https://science.nasa.gov/moon/eclipses/",
+    "title": "Eclipses and the Moon - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 9946
+  },
+  "nasa-milky-way": {
+    "url": "https://science.nasa.gov/resource/the-milky-way-galaxy/",
+    "finalUrl": "https://science.nasa.gov/resource/the-milky-way-galaxy/",
+    "title": "The Milky Way Galaxy - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 1461
+  },
+  "nasa-mimas": {
+    "url": "https://science.nasa.gov/saturn/moons/mimas/",
+    "finalUrl": "https://science.nasa.gov/saturn/moons/mimas/",
+    "title": "Mimas - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 3930
+  },
+  "nasa-miranda": {
+    "url": "https://science.nasa.gov/uranus/moons/miranda/",
+    "finalUrl": "https://science.nasa.gov/uranus/moons/miranda/",
+    "title": "Miranda - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2965
+  },
+  "nasa-neptune-facts2": {
+    "url": "https://science.nasa.gov/neptune/facts/",
+    "finalUrl": "https://science.nasa.gov/neptune/neptune-facts/",
+    "title": "Neptune: Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 9069
+  },
+  "nasa-pan": {
+    "url": "https://science.nasa.gov/saturn/moons/pan/",
+    "finalUrl": "https://science.nasa.gov/saturn/moons/pan/",
+    "title": "Pan - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2083
+  },
+  "nasa-phobos": {
+    "url": "https://science.nasa.gov/mars/moons/phobos/",
+    "finalUrl": "https://science.nasa.gov/mars/moons/phobos/",
+    "title": "Phobos - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 3859
+  },
+  "nasa-pleiades": {
+    "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/",
+    "finalUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/",
+    "title": "Messier 45 (The Pleiades) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 4219
+  },
+  "nasa-sunspots": {
+    "url": "https://science.nasa.gov/sun/sunspots/",
+    "finalUrl": "https://science.nasa.gov/sun/sunspots/",
+    "title": "Sunspots - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 6611
+  },
+  "nasa-tethys": {
+    "url": "https://science.nasa.gov/saturn/moons/tethys/",
+    "finalUrl": "https://science.nasa.gov/saturn/moons/tethys/",
+    "title": "Tethys - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 6242
+  },
+  "nasa-titan": {
+    "url": "https://science.nasa.gov/saturn/moons/titan/",
+    "finalUrl": "https://science.nasa.gov/saturn/moons/titan/",
+    "title": "Titan",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2577
+  },
+  "nasa-triton": {
+    "url": "https://science.nasa.gov/neptune/moons/triton/",
+    "finalUrl": "https://science.nasa.gov/neptune/moons/triton/",
+    "title": "Triton - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 2817
+  },
+  "nasa-uranus-facts": {
+    "url": "https://science.nasa.gov/uranus/facts/",
+    "finalUrl": "https://science.nasa.gov/uranus/facts/",
+    "title": "Uranus: Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 6714
+  },
+  "nasa-vesta": {
+    "url": "https://science.nasa.gov/solar-system/asteroids/4-vesta/",
+    "finalUrl": "https://science.nasa.gov/solar-system/asteroids/4-vesta/",
+    "title": "4 Vesta - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 3415
+  },
+  "webb-cartwheel": {
+    "url": "https://science.nasa.gov/asset/webb/cartwheel-galaxy-nircam-and-miri-composite-image/",
+    "finalUrl": "https://science.nasa.gov/asset/webb/cartwheel-galaxy-nircam-and-miri-composite-image/",
+    "title": "Cartwheel Galaxy (NIRCam and MIRI Composite Image) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 7636
+  },
+  "webb-deep-field": {
+    "url": "https://science.nasa.gov/asset/webb/webbs-first-deep-field-nircam-image/",
+    "finalUrl": "https://science.nasa.gov/asset/webb/webbs-first-deep-field-nircam-image/",
+    "title": "Webb's First Deep Field (NIRCam Image) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 10444
+  },
+  "webb-first-images": {
+    "url": "https://science.nasa.gov/mission/webb/webbs-first-images/",
+    "finalUrl": "https://science.nasa.gov/mission/webb/webbs-first-images/",
+    "title": "Webb's First Images - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 9103
+  },
+  "webb-rho-oph": {
+    "url": "https://science.nasa.gov/asset/webb/rho-ophiuchi-nircam-image/",
+    "finalUrl": "https://science.nasa.gov/asset/webb/rho-ophiuchi-nircam-image/",
+    "title": "Rho Ophiuchi (NIRCam Image) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 8114
+  },
+  "webb-southern-ring": {
+    "url": "https://science.nasa.gov/asset/webb/southern-ring-nebula-nircam-image/",
+    "finalUrl": "https://science.nasa.gov/asset/webb/southern-ring-nebula-nircam-image/",
+    "title": "Southern Ring Nebula (NIRCam Image) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 7793
+  },
+  "webb-sq-asset": {
+    "url": "https://science.nasa.gov/asset/webb/stephans-quintet-nircam-and-miri-composite-image/",
+    "finalUrl": "https://science.nasa.gov/asset/webb/stephans-quintet-nircam-and-miri-composite-image/",
+    "title": "Stephan's Quintet (NIRCam and MIRI Composite Image) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 12991
+  },
+  "webb-wr124": {
+    "url": "https://science.nasa.gov/asset/webb/wr-124-nircam-and-miri-composite-image/",
+    "finalUrl": "https://science.nasa.gov/asset/webb/wr-124-nircam-and-miri-composite-image/",
+    "title": "WR 124 (NIRCam and MIRI Composite Image) - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 6402
+  },
+  "webb-wr124-news": {
+    "url": "https://science.nasa.gov/missions/webb/nasas-webb-telescope-captures-rarely-seen-prelude-to-supernova/",
+    "finalUrl": "https://science.nasa.gov/missions/webb/nasas-webb-telescope-captures-rarely-seen-prelude-to-supernova/",
+    "title": "NASA’s Webb Telescope Captures Rarely Seen Prelude to Supernova - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 6329
+  },
+  "wmap-ilc": {
+    "url": "https://map.gsfc.nasa.gov/media/121238/index.html",
+    "finalUrl": "https://science.nasa.gov/mission/wmap/wmap-overview/",
+    "title": "WMAP Overview - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 14085
+  }
+}

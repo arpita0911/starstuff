@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-21T15:44:18.101Z",
+  "lastChecked": "2026-12-22T17:00:19.531Z",
   "targetsFile": "content/content-targets.json",
   "readiness": {
     "engineering": {
@@ -145,7 +145,7 @@
         "medium": 45,
         "hard": 25
       },
-      "passedRecords": 20,
+      "passedRecords": 80,
       "batches": [
         {
           "batch": 1,
@@ -164,10 +164,64 @@
             "errors": 0,
             "warnings": 0
           }
+        },
+        {
+          "batch": 2,
+          "pack": "ext-20261222-1",
+          "range": "nts-0021..nts-0040",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "a17b26c159f5a5b678ee52f38e02a338f836bf983e9964fef033775f7837ea07",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T16:34:47.073Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 3,
+          "pack": "ext-20261222-1",
+          "range": "nts-0041..nts-0060",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "40349d5c74dba7921a4e3d9ecab1cbcb96cc14b8dd2138378b11d220e51c6884",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T16:45:19.096Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 4,
+          "pack": "ext-20261222-1",
+          "range": "nts-0061..nts-0080",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "0cef1b0d20135d1b3d11c4d6305f06c649a95682ae7383ed36e5d5a7b3bbe81a",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T17:00:19.531Z",
+            "errors": 0,
+            "warnings": 0
+          }
         }
       ],
       "remainingIds": [
-        "nts-0021..nts-0100"
+        "nts-0081..nts-0100"
       ],
       "packFiles": {
         "initial-v1": {
