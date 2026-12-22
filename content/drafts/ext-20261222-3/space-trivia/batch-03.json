@@ -1,0 +1,1182 @@
+[
+  {
+    "id": "et-0041",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "gravity",
+    "answerLabel": "They are falling freely around Earth",
+    "explanation": "The station moves sideways so fast that as it falls toward Earth, the ground curves away beneath it. Astronauts fall at the same rate as the station, so they float. The Moon stays in orbit for the same reason.",
+    "fact": "The Moon, too, is constantly falling around Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: tackles the common \"no gravity in space\" belief.",
+      "sources": [
+        {
+          "title": "What Is Microgravity? - NASA",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/",
+          "accessedOn": "2026-12-21",
+          "section": "What Is Microgravity?",
+          "supportedClaims": [
+            "Orbiting objects fall toward the ground but never hit it, so they fall around the planet; the Moon also is falling around Earth."
+          ]
+        },
+        {
+          "title": "24.1 Introducing General Relativity - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-1-introducing-general-relativity",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 24.1: Introducing General Relativity",
+          "supportedClaims": [
+            "The orbiting ISS is falling freely around Earth, and astronauts in free fall seem to feel no gravitational force."
+          ]
+        }
+      ],
+      "notes": "Falling around the planet and the Moon's orbit from NASA \"What Is Microgravity?\"; ISS in free fall from OpenStax 24.1."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why do astronauts float inside the International Space Station?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They are falling freely around Earth"
+      },
+      {
+        "id": "b",
+        "text": "There is no gravity that high above Earth"
+      },
+      {
+        "id": "c",
+        "text": "The station is pushed away from Earth by its engines"
+      },
+      {
+        "id": "d",
+        "text": "The air inside the station holds them up"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: the station and everyone in it are falling around Earth together, so nothing presses them against the floor.",
+      "b": "A popular belief, but Earth's gravity at the station's height is still strong; it is what keeps the station in orbit.",
+      "c": "The station mostly coasts in orbit; its engines do not cancel gravity.",
+      "d": "The air inside is ordinary air and does not hold anyone up."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0042",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Mostly pieces of water ice",
+    "explanation": "Saturn's rings are made of a huge number of separate particles, mostly water ice, each orbiting Saturn like a tiny moon. Ice reflects sunlight well, which is why the rings look so bright.",
+    "fact": "Toward the end of its mission, the Cassini spacecraft flew closer to Saturn's rings than ever before.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a basic fact about a famous sight.",
+      "sources": [
+        {
+          "title": "12.5 Planetary Rings (and Enceladus) - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/12-5-planetary-rings-and-enceladus",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 12.5: Planetary Rings (and Enceladus)",
+          "supportedClaims": [
+            "Saturn's rings are mostly made of pieces of water ice of different sizes; near the end of its mission Cassini got nearer to the rings."
+          ]
+        }
+      ],
+      "notes": "Composition and Cassini's close approach from OpenStax 12.5. Reflection of sunlight by ice is general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "What are Saturn's bright rings mainly made of?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One solid, flat sheet of rock"
+      },
+      {
+        "id": "b",
+        "text": "Mostly pieces of water ice"
+      },
+      {
+        "id": "c",
+        "text": "Glowing clouds of gas"
+      },
+      {
+        "id": "d",
+        "text": "Mostly iron dust"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "The rings are not solid; they are countless separate pieces, each in its own orbit.",
+      "b": "Correct: the rings are mostly chunks of water ice, from tiny grains to boulder-sized pieces.",
+      "c": "The rings shine by reflecting sunlight, not by glowing gas.",
+      "d": "The rings are icy, which is why they are so bright."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0043",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "A bit of space rock burning up in our air",
+    "explanation": "A shooting star, or meteor, is a small chunk of rock or dust from space that plunges into Earth's atmosphere and burns up in a quick streak of light. It has nothing to do with real stars.",
+    "fact": "A meteor burns up and vanishes in a few seconds, while a comet may stay visible for weeks in nearly the same part of the sky.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the name itself is misleading.",
+      "sources": [
+        {
+          "title": "13.3 The “Long-Haired” Comets - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.3: The \"Long-Haired\" Comets",
+          "supportedClaims": [
+            "A meteor burns up in our atmosphere and is gone in a few seconds, whereas a comet may be visible for weeks."
+          ]
+        },
+        {
+          "title": "Meteors and Meteorites - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+          "accessedOn": "2026-12-21",
+          "section": "Meteors and Meteorites",
+          "supportedClaims": [
+            "Meteors are often called shooting stars, bright lights streaking across the sky."
+          ]
+        }
+      ],
+      "notes": "Meteor versus comet visibility from OpenStax 13.3; \"shooting stars\" as meteors from NASA Meteors and Meteorites."
+    },
+    "gameId": "space_trivia",
+    "prompt": "What is a \"shooting star\" really?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A star falling out of the sky"
+      },
+      {
+        "id": "b",
+        "text": "A comet passing close to Earth"
+      },
+      {
+        "id": "c",
+        "text": "A bit of space rock burning up in our air"
+      },
+      {
+        "id": "d",
+        "text": "A satellite reflecting sunlight"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Stars are huge and far away; none fall into Earth's sky.",
+      "b": "A comet can stay visible for weeks, while a shooting star is gone in seconds.",
+      "c": "Correct: a meteor is a small piece of rock or dust that heats up and glows as it rushes through the atmosphere.",
+      "d": "Satellites drift slowly across the sky instead of streaking and vanishing."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0044",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "It works above Earth's blurring air",
+    "explanation": "Earth's atmosphere constantly bends and smears incoming light. Hubble orbits above it, so its views are clear and detailed.",
+    "fact": "Hubble launched in 1990.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the closer-to-the-stars idea is a tempting misconception.",
+      "sources": [
+        {
+          "title": "Hubble Observatory - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/observatory/",
+          "accessedOn": "2026-12-21",
+          "section": "Hubble Space Telescope: Observatory",
+          "supportedClaims": [
+            "Since its 1990 launch, Hubble, from its vantage point above Earth's light-distorting atmosphere, has offered clear, detailed views."
+          ]
+        }
+      ],
+      "notes": "Vantage point above the atmosphere and 1990 launch from NASA Hubble Observatory page. Mirror size comparison is general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why can the Hubble Space Telescope take sharper pictures than a similar telescope on the ground?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is closer to the stars it observes"
+      },
+      {
+        "id": "b",
+        "text": "Its mirror is the largest ever built"
+      },
+      {
+        "id": "c",
+        "text": "It only looks at nearby objects"
+      },
+      {
+        "id": "d",
+        "text": "It works above Earth's blurring air"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Hubble is only a few hundred miles up; that is no closer to stars in any useful sense.",
+      "b": "Hubble's mirror is modest by modern standards; many ground telescopes are larger.",
+      "c": "Hubble observes very distant galaxies as well as nearby objects.",
+      "d": "Correct: from orbit, Hubble avoids the atmosphere that distorts and blurs starlight."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0045",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "solar",
+    "answerLabel": "Particles from space striking our upper air",
+    "explanation": "Energetic particles linked to the Sun's activity stream toward Earth. When they hit atoms and molecules high in the atmosphere, those atoms give off colorful light: the aurora.",
+    "fact": "\"Aurora\" is the Latin word for \"dawn\" and the name of the Roman goddess of the dawn.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a familiar spectacle with a simple cause.",
+      "sources": [
+        {
+          "title": "Auroras - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/auroras/",
+          "accessedOn": "2026-12-21",
+          "section": "Auroras",
+          "supportedClaims": [
+            "When energetic particles from space collide with atoms and molecules in the atmosphere, they cause the glow called auroras; \"aurora\" is Latin for dawn."
+          ]
+        }
+      ],
+      "notes": "Cause and word origin from NASA Auroras. fof-0091 covers auroras on other planets with a different fact."
+    },
+    "gameId": "space_trivia",
+    "prompt": "What makes the northern and southern lights glow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Particles from space striking our upper air"
+      },
+      {
+        "id": "b",
+        "text": "Sunlight reflecting off polar ice"
+      },
+      {
+        "id": "c",
+        "text": "Moonlight scattered by high clouds"
+      },
+      {
+        "id": "d",
+        "text": "Lightning storms near the poles"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: energetic particles from space collide with atoms and molecules in the atmosphere and make them glow.",
+      "b": "Auroras appear at night, when no sunlight is shining on the ice.",
+      "c": "Moonlight is far too faint and the wrong colors to make auroras.",
+      "d": "Auroras are a smooth, steady glow, not lightning."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0046",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "gravity",
+    "answerLabel": "Their own gravity pulls them into spheres",
+    "explanation": "Gravity pulls equally toward the center from every direction. In a big body, it is strong enough to squeeze the material into a ball. Small asteroids have too little gravity, so they keep irregular, potato-like shapes.",
+    "fact": "Even small asteroids and comets rarely vary in width by more than a factor of two.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: connects shape to gravity.",
+      "sources": [
+        {
+          "title": "13.1 Asteroids - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-1-asteroids",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.1: Asteroids",
+          "supportedClaims": [
+            "Large objects like planets and moons are pulled by their own gravity into roughly spherical shapes; small asteroids and comets rarely have irregularities of more than a factor of two."
+          ]
+        }
+      ],
+      "notes": "Gravity making large bodies spherical and the potato-shaped asteroids from OpenStax 13.1."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why are planets and large moons round, while small asteroids are often lumpy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They were shaped by spinning"
+      },
+      {
+        "id": "b",
+        "text": "Their own gravity pulls them into spheres"
+      },
+      {
+        "id": "c",
+        "text": "Their surfaces are worn smooth by wind"
+      },
+      {
+        "id": "d",
+        "text": "They formed inside round bubbles of gas"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Spin can flatten a planet a little, but it does not make it round.",
+      "b": "Correct: a large body's gravity pulls its material toward the center from all sides, making a sphere.",
+      "c": "Many round moons have no air at all, so wind cannot be the reason.",
+      "d": "Planets did not form inside gas bubbles."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0047",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Tugs from Jupiter and neighboring moons",
+    "explanation": "Io is caught between Jupiter's strong gravity and regular pulls from Europa and Ganymede. The constant squeezing and flexing heats its interior and drives hundreds of volcanoes.",
+    "fact": "Io's volcanoes can be so powerful that large telescopes on Earth can see them.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the heat source is not the obvious one.",
+      "sources": [
+        {
+          "title": "Io - Io",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
+          "accessedOn": "2026-12-21",
+          "section": "Io: Facts",
+          "supportedClaims": [
+            "Io is the most volcanically active world, caught in a tug-of-war between Jupiter's gravity and timed pulls from Europa and Ganymede; its volcanoes are sometimes visible with large telescopes on Earth."
+          ]
+        }
+      ],
+      "notes": "Tug-of-war and visible volcanoes from NASA Io. That the flexing heats the interior follows from the tug-of-war described there. Io's distance from the Sun is general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Jupiter's moon Io is the most volcanically active world in the solar system. What keeps its interior so hot?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Heat from the nearby Sun"
+      },
+      {
+        "id": "b",
+        "text": "Radiation from Jupiter's glowing clouds"
+      },
+      {
+        "id": "c",
+        "text": "Tugs from Jupiter and neighboring moons"
+      },
+      {
+        "id": "d",
+        "text": "Frequent impacts from comets"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Io is about five times farther from the Sun than Earth; sunlight is weak there.",
+      "b": "Jupiter does not glow hot enough to melt a moon.",
+      "c": "Correct: Jupiter's gravity and timed pulls from Europa and Ganymede keep flexing Io, heating its interior.",
+      "d": "Impacts are rare and brief; they cannot power constant volcanism."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0048",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "A Mars-sized body crashed into the young Earth",
+    "explanation": "Billions of years ago, a body about the size of Mars probably struck the young Earth. Material from both was thrown into orbit and gathered together to form the Moon.",
+    "fact": "Earth's Moon has no moons of its own.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: several historical ideas compete as distractors.",
+      "sources": [
+        {
+          "title": "Moon Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth's Moon: Formation",
+          "supportedClaims": [
+            "The Moon likely formed after a Mars-sized body collided with Earth; debris from both accumulated to form it. The Moon has no moons."
+          ]
+        }
+      ],
+      "notes": "Giant impact origin and \"no moons\" from NASA Moon facts. The status of older capture/fission ideas is covered in OpenStax 9.5 and is general background here."
+    },
+    "gameId": "space_trivia",
+    "prompt": "What is the leading explanation for how Earth's Moon formed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It was a wandering planet captured by Earth"
+      },
+      {
+        "id": "b",
+        "text": "It formed separately from a different cloud"
+      },
+      {
+        "id": "c",
+        "text": "It split off from a fast-spinning Earth"
+      },
+      {
+        "id": "d",
+        "text": "A Mars-sized body crashed into the young Earth"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Capturing a body as large as the Moon is very unlikely.",
+      "b": "The Moon's makeup is too closely linked to Earth's for a completely separate origin.",
+      "c": "An old idea, but Earth could not have spun fast enough to fling off the Moon.",
+      "d": "Correct: debris from Earth and the impactor gathered into the Moon."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0049",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Fast spin drives strong jet streams",
+    "explanation": "Jupiter spins very fast for its size. This rapid rotation creates powerful jet streams that stretch its clouds into long dark belts and bright zones around the planet.",
+    "fact": "Some of Jupiter's winds reach about 335 miles per hour at the equator.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: links appearance to rotation, a step beyond memorizing.",
+      "sources": [
+        {
+          "title": "Jupiter Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Jupiter Facts: Atmosphere",
+          "supportedClaims": [
+            "Jupiter's fast rotation creates strong jet streams that separate clouds into dark belts and bright zones; winds reach up to 335 mph at the equator."
+          ]
+        }
+      ],
+      "notes": "Rotation, jet streams, belts and zones, and wind speeds from NASA Jupiter facts."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Jupiter's clouds are arranged in dark and light stripes. What shapes them into bands?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fast spin drives strong jet streams"
+      },
+      {
+        "id": "b",
+        "text": "Its rings cast striped shadows"
+      },
+      {
+        "id": "c",
+        "text": "Its moons pull the clouds into lines"
+      },
+      {
+        "id": "d",
+        "text": "Volcanoes on its surface release colored gas"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: Jupiter spins once about every 10 hours, driving jet streams that separate its clouds into belts and zones.",
+      "b": "Jupiter's faint rings do not cast the stripes we see.",
+      "c": "The moons' pull is far too weak to organize the clouds.",
+      "d": "Jupiter has no solid surface and no volcanoes on it."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0050",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Mars lost much of its early atmosphere",
+    "explanation": "As Mars lost much of its early atmosphere, the planet grew colder and the air too thin to keep liquid water stable. Its lakes and streams shrank, grew saltier and finally dried up.",
+    "fact": "As Mars dried out, its remaining pools of water became saltier and more acidic.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: connects atmosphere to climate.",
+      "sources": [
+        {
+          "title": "30.3 Searching for Life beyond Earth - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/30-3-searching-for-life-beyond-earth",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 30.3: Searching for Life beyond Earth",
+          "supportedClaims": [
+            "Early Mars had warmer, wetter epochs; Mars eventually lost much of its early atmosphere and its water dried up, becoming saltier and more acidic."
+          ]
+        }
+      ],
+      "notes": "Warmer, wetter early Mars, atmospheric loss and saltier water from OpenStax 30.3. Underground ice and the brightening Sun are general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Early Mars was warmer and wetter than today. What is a main reason its surface water dried up?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Sun grew dimmer over time"
+      },
+      {
+        "id": "b",
+        "text": "Mars lost much of its early atmosphere"
+      },
+      {
+        "id": "c",
+        "text": "Comet impacts boiled the oceans away"
+      },
+      {
+        "id": "d",
+        "text": "The water sank into the planet's core"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "The Sun has actually grown slightly brighter over time, not dimmer.",
+      "b": "Correct: as Mars lost most of its atmosphere, liquid water could no longer last at the surface.",
+      "c": "Impacts happened, but they are not the main reason Mars dried out.",
+      "d": "Some water is frozen underground, but it did not sink into the core."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0051",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "exploration",
+    "answerLabel": "It came from outside the solar system",
+    "explanation": "ʻOumuamua was moving so fast that the Sun's gravity could not hold it. Its path was an open curve, so it came from interstellar space and was already leaving when found.",
+    "fact": "ʻOumuamua is a Hawaiian word meaning \"scout\" or \"first to reach out.\"",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: recent discovery with tempting distractors.",
+      "sources": [
+        {
+          "title": "13.1 Asteroids - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-1-asteroids",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.1: Asteroids",
+          "supportedClaims": [
+            "In late 2017 an interstellar asteroid was found, travelling too fast to be part of the Sun's family on a hyperbolic orbit; it is named for a Hawaiian word meaning scout."
+          ]
+        }
+      ],
+      "notes": "Interstellar origin, speed, hyperbolic orbit, size and name meaning from OpenStax 13.1."
+    },
+    "gameId": "space_trivia",
+    "prompt": "In 2017, astronomers spotted a small, cigar-shaped object named ʻOumuamua. What made it special?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It was the first moon found around an asteroid"
+      },
+      {
+        "id": "b",
+        "text": "It was a lost spacecraft returning home"
+      },
+      {
+        "id": "c",
+        "text": "It came from outside the solar system"
+      },
+      {
+        "id": "d",
+        "text": "It was a new planet beyond Neptune"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Moons of asteroids had been found long before.",
+      "b": "It was a natural object, not a spacecraft.",
+      "c": "Correct: it moved far too fast to belong to the Sun's family, so it was a visitor from interstellar space.",
+      "d": "It was only a few hundred meters long and was passing through, not orbiting."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0052",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Its icy surface reflects most sunlight",
+    "explanation": "Enceladus's fresh, bright white ice bounces back almost all the sunlight that hits it. With so little absorbed, its surface stays bitterly cold.",
+    "fact": "Enceladus is the most reflective body in the solar system.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: introduces reflectivity as a cause of temperature.",
+      "sources": [
+        {
+          "title": "Enceladus - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+          "accessedOn": "2026-12-21",
+          "section": "Enceladus",
+          "supportedClaims": [
+            "Enceladus is the most reflective body in the solar system; because it reflects so much sunlight, its surface is about -330°F."
+          ]
+        }
+      ],
+      "notes": "Reflectivity, cause of cold and temperature from NASA Enceladus. The ocean is described on the same page."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Saturn's moon Enceladus is extremely cold at its surface, around -330°F. What is a big reason?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It has no sunlight at all"
+      },
+      {
+        "id": "b",
+        "text": "Saturn's shadow always covers it"
+      },
+      {
+        "id": "c",
+        "text": "Its interior is completely frozen solid"
+      },
+      {
+        "id": "d",
+        "text": "Its icy surface reflects most sunlight"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Enceladus does get sunlight, though it is weak that far from the Sun.",
+      "b": "Enceladus passes through Saturn's shadow only briefly in each orbit.",
+      "c": "Enceladus actually has a liquid water ocean beneath its ice.",
+      "d": "Correct: Enceladus is the most reflective body in the solar system, so it absorbs very little of the sunlight it gets."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0053",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "cosmology",
+    "answerLabel": "The afterglow of the young universe",
+    "explanation": "Arno Penzias and Robert Wilson had found the cosmic microwave background: light released when the universe was only about 380,000 years old. It fills the whole sky and is the oldest light we can detect.",
+    "fact": "Before the cosmic microwave background was released, the universe was a hot, dense plasma.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a landmark discovery that sounds like noise.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: cosmic microwave background",
+          "supportedClaims": [
+            "A faint signal everywhere in the sky and the oldest light detectable, discovered in 1965 by Penzias and Wilson; the afterglow of the young universe at about 380,000 years old; before that, a hot dense plasma."
+          ]
+        }
+      ],
+      "notes": "Discovery, nature and age from the NASA glossary (cosmic microwave background). Leftover microwave radiation also noted in OpenStax 28.4."
+    },
+    "gameId": "space_trivia",
+    "prompt": "In 1965, two radio astronomers found a faint microwave signal coming from every direction in the sky. What was it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The afterglow of the young universe"
+      },
+      {
+        "id": "b",
+        "text": "Radio noise from Earth's cities"
+      },
+      {
+        "id": "c",
+        "text": "Signals from distant pulsars"
+      },
+      {
+        "id": "d",
+        "text": "Heat from the Milky Way's center"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: it is the cosmic microwave background, the oldest light we can detect.",
+      "b": "City noise would come from particular directions on Earth, not evenly from all over the sky.",
+      "c": "Pulsars are individual points that blink; this signal was smooth and everywhere.",
+      "d": "Galactic heat would come mostly from one direction, not evenly from all over."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0054",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "About 234 Earth days",
+    "explanation": "From sunrise to the next sunrise you need a full day and a full night: 117 + 117 = 234 Earth days. Venus spins so slowly that its days are longer than months on Earth.",
+    "fact": "A Venus year, one trip around the Sun, takes only 225 Earth days.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: one simple doubling with all inputs given; the trap is forgetting the night.",
+      "sources": [
+        {
+          "title": "Venus: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/venus/venus-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Venus Facts",
+          "supportedClaims": [
+            "Because of Venus's slow rotation, sunrise to sunset would take 117 Earth days; a Venus year takes only 225 Earth days."
+          ]
+        }
+      ],
+      "notes": "Arithmetic: 117 × 2 = 234 (checked). Sunrise-to-sunset time and year length from NASA Venus facts; \"night lasts as long\" is supplied in the prompt as a simplifying input."
+    },
+    "gameId": "space_trivia",
+    "prompt": "On Venus, sunrise to sunset takes about 117 Earth days, and the night that follows lasts just as long. About how long is it from one Venus sunrise to the next?",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 58 Earth days"
+      },
+      {
+        "id": "b",
+        "text": "About 234 Earth days"
+      },
+      {
+        "id": "c",
+        "text": "About 117 Earth days"
+      },
+      {
+        "id": "d",
+        "text": "About 1 Earth day"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "This halves the daytime instead of adding the night.",
+      "b": "Correct: 117 days of daylight plus 117 days of night is 117 × 2 = 234 Earth days.",
+      "c": "This counts only the daylight and forgets the night.",
+      "d": "This assumes Venus spins like Earth; it turns extremely slowly."
+    },
+    "calculation": true
+  },
+  {
+    "id": "et-0055",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Careful measurements of Mars by Tycho Brahe",
+    "explanation": "Tycho Brahe spent years measuring planet positions with great care. Mars's orbit is noticeably stretched, so Kepler could see in Brahe's data that only an ellipse fitted.",
+    "fact": "A circle is a special kind of ellipse with both focus points in the same place.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: historical reasoning with tempting modern-sounding distractors.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: ellipse",
+          "supportedClaims": [
+            "Planet orbits are non-circular ellipses, first recognized by Kepler through careful observations of Mars by Tycho Brahe; a circle is an ellipse with both foci in the same spot."
+          ]
+        },
+        {
+          "title": "3.4 Orbits in the Solar System - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/3-4-orbits-in-the-solar-system",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 3.4: Orbits in the Solar System",
+          "supportedClaims": [
+            "Mars's eccentric orbit let Brahe's pre-telescopic observations reveal an ellipse to Kepler."
+          ]
+        }
+      ],
+      "notes": "Kepler, Brahe and Mars from the NASA glossary (ellipse) and OpenStax 3.4 (Mars eccentricity needed for Kepler's deduction)."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Johannes Kepler discovered that planets move in ellipses, not perfect circles. What made this discovery possible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Photographs taken through early telescopes"
+      },
+      {
+        "id": "b",
+        "text": "Radar signals bounced off the planets"
+      },
+      {
+        "id": "c",
+        "text": "Careful measurements of Mars by Tycho Brahe"
+      },
+      {
+        "id": "d",
+        "text": "Reports from sailors navigating by the stars"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Kepler worked before photography existed.",
+      "b": "Radar was invented centuries later.",
+      "c": "Correct: Brahe's precise naked-eye records of Mars let Kepler see that its orbit was not a circle.",
+      "d": "Sailors' navigation notes were not precise enough for this."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0056",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "solar",
+    "answerLabel": "They escape straight out of the Sun's core",
+    "explanation": "Light from the core takes a very long time to work its way out. Neutrinos made by fusion in the core pass through the Sun almost as if it were not there, so detecting them gives a direct look at the core today.",
+    "fact": "Neutrinos have also been detected from a supernova, SN 1987A.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: requires understanding why an almost undetectable particle is useful.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: neutrino",
+          "supportedClaims": [
+            "Neutrinos can escape dense, opaque environments like a stellar core that light cannot; they have been detected from the Sun and from SN 1987A."
+          ]
+        },
+        {
+          "title": "16.2 Mass, Energy, and the Theory of Relativity - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/16-2-mass-energy-and-the-theory-of-relativity",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 16.2: Mass, Energy, and the Theory of Relativity",
+          "supportedClaims": [
+            "Most neutrinos pass completely through a star or planet without being absorbed, making them an important tool for studying the Sun."
+          ]
+        }
+      ],
+      "notes": "Neutrinos escaping dense cores and SN 1987A from the NASA glossary; passing through stars and use as a tool from OpenStax 16.2."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why are neutrinos so valuable for studying what happens at the center of the Sun?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They make the Sun shine brightly"
+      },
+      {
+        "id": "b",
+        "text": "They carry most of the Sun's heat to Earth"
+      },
+      {
+        "id": "c",
+        "text": "They only form near the Sun's surface"
+      },
+      {
+        "id": "d",
+        "text": "They escape straight out of the Sun's core"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Sunlight, not neutrinos, is what we see; neutrinos are almost impossible to notice.",
+      "b": "Neutrinos carry only a small share of the energy and pass through Earth almost untouched.",
+      "c": "Solar neutrinos come from fusion in the core, not the surface.",
+      "d": "Correct: neutrinos barely interact with matter, so they fly out of the core directly, bringing news from there."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0057",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "A spinning beam sweeps past Earth",
+    "explanation": "A pulsar is a spinning neutron star that sends out beams along its magnetic axis. Like a lighthouse, the beam sweeps around, and each time it crosses Earth we see a pulse.",
+    "fact": "Neutron stars are found scattered through the galaxy in the same places as ordinary stars.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: a geometric model that people rarely picture correctly.",
+      "sources": [
+        {
+          "title": "23.4 Pulsars and the Discovery of Neutron Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-4-pulsars-and-the-discovery-of-neutron-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.4: Pulsars and the Discovery of Neutron Stars",
+          "supportedClaims": [
+            "Pulsars are spinning neutron stars; like a lighthouse, radiation sweeps across space, giving a pulse each time the beam points toward Earth."
+          ]
+        },
+        {
+          "title": "Neutron Stars - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+          "accessedOn": "2026-12-21",
+          "section": "Neutron Stars",
+          "supportedClaims": [
+            "A beam along the magnetic axis sweeps through space as the neutron star spins; neutron stars are found where stars are."
+          ]
+        }
+      ],
+      "notes": "Lighthouse model from OpenStax 23.4; beam along the magnetic axis and location of neutron stars from NASA Imagine the Universe (Neutron Stars). fof-0076 covers pulsar spin rates with a different fact."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Pulsars appear to blink on and off with clockwork regularity. What causes the blinking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A spinning beam sweeps past Earth"
+      },
+      {
+        "id": "b",
+        "text": "The star swells and shrinks each second"
+      },
+      {
+        "id": "c",
+        "text": "A planet passes in front of it"
+      },
+      {
+        "id": "d",
+        "text": "Its surface flares up at random"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: a spinning neutron star sweeps a beam of radiation through space, and we see a pulse each time it points at us.",
+      "b": "A neutron star is far too dense to swell and shrink that fast.",
+      "c": "Planets could not pass in front so often or so regularly.",
+      "d": "Random flares would not give a steady, clock-like rhythm."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0058",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "solar",
+    "answerLabel": "By tracking how its surface vibrates",
+    "explanation": "Much as earthquake waves reveal Earth's interior, the Sun's surface gently moves in and out in repeating patterns. Measuring these vibrations, called helioseismology, shows how deep layers like the convection zone are arranged.",
+    "fact": "Helioseismology shows that convection reaches about 30% of the way from the Sun's surface toward its center.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: an unfamiliar technique, with plausible but wrong methods as distractors.",
+      "sources": [
+        {
+          "title": "16.4 The Solar Interior: Observations - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/16-4-the-solar-interior-observations",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 16.4: The Solar Interior: Observations",
+          "supportedClaims": [
+            "The Sun pulsates, detected by measuring surface radial velocity; studies of solar oscillations are called helioseismology, which shows convection extends 30% of the way toward the center."
+          ]
+        },
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Sun Facts: Namesake",
+          "supportedClaims": [
+            "Sun-related terms such as heliosphere and helioseismology take their name from Helios."
+          ]
+        }
+      ],
+      "notes": "Pulsations, helioseismology and convection depth from OpenStax 16.4; the word helioseismology from NASA Sun facts. The earthquake comparison is general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "No one can see inside the Sun. How have astronomers mapped its hidden interior?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By drilling probes into its surface"
+      },
+      {
+        "id": "b",
+        "text": "By tracking how its surface vibrates"
+      },
+      {
+        "id": "c",
+        "text": "By photographing it during eclipses"
+      },
+      {
+        "id": "d",
+        "text": "By measuring how hot its surface looks"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "No probe could survive entering the Sun.",
+      "b": "Correct: helioseismology studies the Sun's gentle in-and-out motions, which depend on conditions deep inside.",
+      "c": "Eclipses reveal the Sun's outer atmosphere, not its interior.",
+      "d": "Surface temperature tells little about the deep interior."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0059",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "They have no solid surface to hide their makeup",
+    "explanation": "Earth's thin air sits on a rocky planet of very different makeup. Jupiter and Saturn have no solid surfaces, and their atmospheres blend into their deep interiors, so the gases we see are a good sample of the whole planet.",
+    "fact": "Because Jupiter has no solid surface to slow them, its storms can last for many years.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: needs the contrast between a rocky planet and a giant gas world.",
+      "sources": [
+        {
+          "title": "11.3 Atmospheres of the Giant Planets - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/11-3-atmospheres-of-the-giant-planets",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 11.3: Atmospheres of the Giant Planets",
+          "supportedClaims": [
+            "Since the jovian planets have no solid surfaces, their atmospheres are more representative of their general compositions than for terrestrial planets."
+          ]
+        },
+        {
+          "title": "Jupiter Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Jupiter Facts: Atmosphere",
+          "supportedClaims": [
+            "With no solid surface to slow them, Jupiter's spots can persist for many years."
+          ]
+        }
+      ],
+      "notes": "Atmospheres representative of composition from OpenStax 11.3; long-lived storms from NASA Jupiter facts."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why do the atmospheres of Jupiter and Saturn reveal what the whole planets are made of better than Earth's air reveals Earth's makeup?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Their atmospheres are far colder"
+      },
+      {
+        "id": "b",
+        "text": "Their atmospheres are thinner"
+      },
+      {
+        "id": "c",
+        "text": "They have no solid surface to hide their makeup"
+      },
+      {
+        "id": "d",
+        "text": "Their moons stir up the gas"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Temperature is not the reason the atmospheres represent the whole planet.",
+      "b": "Their atmospheres are actually enormously deep.",
+      "c": "Correct: with no solid surfaces, these planets are mostly the same gases all the way down, so their atmospheres reflect their overall composition.",
+      "d": "Moons do not mix the planets' gas."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0060",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "Its gravity bends light from objects behind it",
+    "explanation": "A black hole's gravity warps space, so light from a background star passing nearby is bent and brightened. Astronomers can spot this gravitational lensing even when the black hole is otherwise invisible.",
+    "fact": "Lensing near a black hole makes the far side of its glowing disk appear as humps above and below it.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: uses general relativity to detect something invisible, with the vacuum-cleaner myth as a distractor.",
+      "sources": [
+        {
+          "title": "Black Holes - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Holes",
+          "supportedClaims": [
+            "Massive objects like black holes can bend and distort light from more distant objects; gravitational lensing can find isolated black holes; black holes are not cosmic vacuum cleaners."
+          ]
+        },
+        {
+          "title": "Anatomy - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/anatomy/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Hole Anatomy",
+          "supportedClaims": [
+            "Warped space-time makes light from the disk behind the black hole appear as humps above and below it."
+          ]
+        }
+      ],
+      "notes": "Lensing to find isolated black holes and the vacuum-cleaner myth from NASA Black Holes; humps from lensing from NASA Black Hole Anatomy."
+    },
+    "gameId": "space_trivia",
+    "prompt": "A lone black hole gives off no light. How can astronomers still find one?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It looks like a black spot against the stars"
+      },
+      {
+        "id": "b",
+        "text": "It sucks in nearby stars like a vacuum cleaner"
+      },
+      {
+        "id": "c",
+        "text": "It glows faintly with its own heat"
+      },
+      {
+        "id": "d",
+        "text": "Its gravity bends light from objects behind it"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "A lone black hole is far too small to see as a dark spot.",
+      "b": "Black holes are not cosmic vacuum cleaners; objects at a safe distance simply orbit them.",
+      "c": "A black hole has no glowing surface to see.",
+      "d": "Correct: its gravity distorts and brightens light from more distant objects, an effect called gravitational lensing."
+    },
+    "calculation": false
+  }
+]

@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "et-0061",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "They moved against the fixed stars",
+    "explanation": "Most stars keep the same patterns for generations. The planets, though, slowly change position against those patterns, so ancient observers called them wandering stars.",
+    "fact": "The ancients counted the Sun and Moon among the seven \"wanderers\" in the sky.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a word origin tied to a simple observation.",
+      "sources": [
+        {
+          "title": "2.1 The Sky Above - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 2.1: The Sky Above",
+          "supportedClaims": [
+            "Fixed stars keep patterns, while wandering stars, or planets, move; \"planet\" means wanderer in ancient Greek; the ancients applied the term to all seven moving objects including the Sun and Moon."
+          ]
+        }
+      ],
+      "notes": "Wanderer meaning and the seven moving objects from OpenStax 2.1. Lower twinkling of planets from OpenStax 2.4 (general background here)."
+    },
+    "gameId": "space_trivia",
+    "prompt": "The word \"planet\" comes from the ancient Greek for \"wanderer.\" Why did ancient sky-watchers call them that?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They moved against the fixed stars"
+      },
+      {
+        "id": "b",
+        "text": "They appeared only on some nights each year"
+      },
+      {
+        "id": "c",
+        "text": "They flickered more than other stars"
+      },
+      {
+        "id": "d",
+        "text": "They traveled from one horizon to the other in minutes"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: while the stars kept fixed patterns, the planets slowly shifted position among them from night to night.",
+      "b": "Planets can be seen for months at a time; their visibility was not the point.",
+      "c": "Planets actually twinkle less than stars.",
+      "d": "Nothing in the night sky crosses from horizon to horizon in minutes except meteors and satellites."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0062",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Liquid hydrogen inside Jupiter",
+    "explanation": "Deep in Jupiter's atmosphere, pressure and temperature rise until hydrogen gas is squeezed into a liquid. This gives Jupiter the largest ocean in the solar system, made of hydrogen instead of water.",
+    "fact": "Jupiter is made mostly of hydrogen and helium, much like the Sun.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a surprising fact with only one fitting option.",
+      "sources": [
+        {
+          "title": "Jupiter Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Jupiter Facts: Structure",
+          "supportedClaims": [
+            "Jupiter's composition is similar to the Sun's, mostly hydrogen and helium; deep inside, pressure compresses hydrogen into a liquid, giving Jupiter the largest ocean in the solar system."
+          ]
+        }
+      ],
+      "notes": "Liquid hydrogen ocean and composition from NASA Jupiter facts. Titan, Io and Pluto details are general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "The largest \"ocean\" in the solar system is not made of water. What is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Liquid methane on Titan"
+      },
+      {
+        "id": "b",
+        "text": "Liquid hydrogen inside Jupiter"
+      },
+      {
+        "id": "c",
+        "text": "Molten lava on Io"
+      },
+      {
+        "id": "d",
+        "text": "Liquid nitrogen on Pluto"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Titan has methane lakes and seas, but they are tiny compared with Jupiter's hidden ocean.",
+      "b": "Correct: deep inside Jupiter, crushing pressure turns hydrogen gas into a liquid, making a planet-sized ocean.",
+      "c": "Io has lava lakes, but not an ocean anywhere near this size.",
+      "d": "Pluto has nitrogen ice, not a vast liquid nitrogen ocean."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0063",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "astrobiology",
+    "answerLabel": "It dims slightly as a planet passes in front",
+    "explanation": "If a planet's orbit is lined up just right, the planet crosses in front of its star once each orbit. The star dims very slightly each time, and those regular dips reveal the planet.",
+    "fact": "How much the star dims during a transit tells astronomers how big the planet is compared with its star.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the core idea is simple, with one method-swap distractor.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: transit",
+          "supportedClaims": [
+            "Thousands of exoplanets have been discovered through transits, which measurably and regularly dim the star's light."
+          ]
+        },
+        {
+          "title": "21.4 Planets beyond the Solar System: Search and Discovery - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/21-4-planets-beyond-the-solar-system-search-and-discovery",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 21.4: Planets beyond the Solar System: Search and Discovery",
+          "supportedClaims": [
+            "As the planet transits, it blocks some starlight; the transit tells the planet's size compared with the star."
+          ]
+        }
+      ],
+      "notes": "Transit dimming and thousands of discoveries from the NASA glossary; planet size from dimming from OpenStax 21.4. et-0017 covers the wobble method."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Thousands of planets around other stars were found with the transit method. What do astronomers watch for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The planet's own light flashing on and off"
+      },
+      {
+        "id": "b",
+        "text": "The star wobbling across the sky"
+      },
+      {
+        "id": "c",
+        "text": "It dims slightly as a planet passes in front"
+      },
+      {
+        "id": "d",
+        "text": "Radio signals from the planet"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Planets are far too faint next to their stars for this; transits look at the star's light.",
+      "b": "Star wobble is a different method; transits measure brightness.",
+      "c": "Correct: when a planet crosses the face of its star, it blocks a little light, causing a regular, temporary dip.",
+      "d": "Planets are not found by listening for radio signals."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0064",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "As it was about 8 minutes earlier",
+    "explanation": "Light is fast but not instant. Because sunlight needs about 8 minutes to cross the space between the Sun and Earth, we always see the Sun as it looked a few minutes in the past.",
+    "fact": "Sunlight takes about six minutes to reach Venus.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a simple but mind-bending consequence of light's speed.",
+      "sources": [
+        {
+          "title": "Venus: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/venus/venus-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Venus Facts: Size and Distance",
+          "supportedClaims": [
+            "Sunlight takes about six minutes to reach Venus, compared with about eight minutes to reach Earth."
+          ]
+        }
+      ],
+      "notes": "Eight minutes to Earth and six to Venus from NASA Venus facts; light travel time setting what we see from OpenStax 1.5."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Sunlight takes about 8 minutes to reach Earth. What does that mean about the Sun we see in the sky?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is 8 minutes away from setting"
+      },
+      {
+        "id": "b",
+        "text": "It moves 8 times faster than it appears"
+      },
+      {
+        "id": "c",
+        "text": "It is really 8 times bigger than it looks"
+      },
+      {
+        "id": "d",
+        "text": "As it was about 8 minutes earlier"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Light travel time has nothing to do with sunset.",
+      "b": "The travel time of light says nothing about the Sun's speed.",
+      "c": "Travel time does not change how big the Sun looks.",
+      "d": "Correct: the light reaching your eyes left the Sun about 8 minutes ago, so you see the Sun as it was then."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0065",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "astrobiology",
+    "answerLabel": "A saltwater ocean",
+    "explanation": "Evidence from spacecraft points to a vast saltwater ocean beneath Europa's ice. Liquid water makes Europa one of the most promising places to look for environments where life could exist.",
+    "fact": "Europa is the fourth-largest of Jupiter's moons.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a headline discovery with one obvious fit.",
+      "sources": [
+        {
+          "title": "Europa - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
+          "accessedOn": "2026-12-21",
+          "section": "Europa",
+          "supportedClaims": [
+            "There is strong evidence Europa has a saltwater ocean that may be one of the best places to look for environments where life could exist; Europa is Jupiter's fourth largest moon."
+          ]
+        }
+      ],
+      "notes": "Saltwater ocean and moon ranking from NASA Europa; life potential also in NASA Jupiter facts."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Scientists have strong evidence that something lies beneath the icy crust of Jupiter's moon Europa. What is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A saltwater ocean"
+      },
+      {
+        "id": "b",
+        "text": "A hollow cave system"
+      },
+      {
+        "id": "c",
+        "text": "A layer of molten iron"
+      },
+      {
+        "id": "d",
+        "text": "A thick forest of plants"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: Europa very likely hides a salty ocean under its ice, one of the best places to look for life beyond Earth.",
+      "b": "There is no evidence of a giant hollow space inside Europa.",
+      "c": "Europa may have a metal core deep down, but the layer under its crust is thought to be liquid water.",
+      "d": "No plants are known anywhere beyond Earth."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0066",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Its ice turns to gas, forming a glowing cloud",
+    "explanation": "A comet is a small, icy body. As it nears the Sun, its ices turn to gas and release dust, building a large, temporary atmosphere that scatters sunlight and makes the comet shine.",
+    "fact": "In some early cultures, comets were called \"hairy stars\" and seen as omens of disaster.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the burning misconception is a common distractor.",
+      "sources": [
+        {
+          "title": "13.3 The “Long-Haired” Comets - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.3: The \"Long-Haired\" Comets",
+          "supportedClaims": [
+            "Comets' icy composition causes them to brighten dramatically as they approach the Sun, forming a temporary atmosphere; early cultures saw these \"hairy stars\" as omens."
+          ]
+        }
+      ],
+      "notes": "Icy composition, temporary atmosphere and \"hairy stars\" from OpenStax 13.3."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why does a comet brighten dramatically as it approaches the Sun?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It catches fire from the Sun's heat"
+      },
+      {
+        "id": "b",
+        "text": "Its ice turns to gas, forming a glowing cloud"
+      },
+      {
+        "id": "c",
+        "text": "It reflects light from the planets"
+      },
+      {
+        "id": "d",
+        "text": "It speeds up so much that it glows"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "There is no fire in space; comets do not burn.",
+      "b": "Correct: sunlight warms the icy comet, releasing gas and dust that form a temporary atmosphere around it.",
+      "c": "Planets reflect far too little light to brighten a comet.",
+      "d": "Speed alone does not make a comet glow."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0067",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Earth overtakes it on a faster inside orbit",
+    "explanation": "Earth orbits closer to the Sun and moves faster than Mars. When Earth passes Mars, Mars appears to slide westward against the stars for a while before resuming its usual eastward motion.",
+    "fact": "This apparent backward drift of a planet is called retrograde motion.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: requires changing viewpoint from Earth to the whole solar system.",
+      "sources": [
+        {
+          "title": "2.2 Ancient Astronomy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/2-2-ancient-astronomy",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 2.2: Ancient Astronomy",
+          "supportedClaims": [
+            "Earth orbits faster than an outer planet and overtakes it periodically, like a faster race car on the inside track; the apparent westward motion is called retrograde motion."
+          ]
+        }
+      ],
+      "notes": "Race-car analogy, faster Earth overtaking, and retrograde motion definition from OpenStax 2.2."
+    },
+    "gameId": "space_trivia",
+    "prompt": "For a few weeks at a time, Mars seems to drift backward against the stars. What causes this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mars actually reverses its orbit"
+      },
+      {
+        "id": "b",
+        "text": "The Sun's gravity pulls Mars back"
+      },
+      {
+        "id": "c",
+        "text": "Earth overtakes it on a faster inside orbit"
+      },
+      {
+        "id": "d",
+        "text": "Mars's moons tug it backward"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Mars always orbits in the same direction; the backward motion is only apparent.",
+      "b": "The Sun's pull keeps Mars in orbit but never reverses its direction.",
+      "c": "Correct: like a faster car on the inside track passing a slower one, Earth overtakes Mars and makes it seem to slip backward.",
+      "d": "Mars's tiny moons have almost no effect on its motion."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0068",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "They have little gas and dust left",
+    "explanation": "Stars are born from clouds of gas and dust. Elliptical galaxies contain very little of either, so they form few new stars and are dominated by older, redder ones.",
+    "fact": "Elliptical galaxies are less common than spiral galaxies.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: links star formation to raw materials.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxy Types: Elliptical",
+          "supportedClaims": [
+            "Elliptical galaxies are less common than spirals, usually contain little gas and dust, and have older stars because little gas is left to form new ones."
+          ]
+        }
+      ],
+      "notes": "Little gas and dust, older stars and relative rarity from NASA Galaxy Types; older, redder stars also in the NASA glossary."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Elliptical galaxies are full of old stars and make very few new ones. Why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Their stars are too close together"
+      },
+      {
+        "id": "b",
+        "text": "Their black holes swallow all new stars"
+      },
+      {
+        "id": "c",
+        "text": "They are too far away to see young stars"
+      },
+      {
+        "id": "d",
+        "text": "They have little gas and dust left"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Crowding is not what stops star birth.",
+      "b": "Central black holes do not swallow whole populations of newborn stars.",
+      "c": "Distance does not change what kind of stars a galaxy contains.",
+      "d": "Correct: new stars form from gas and dust, and elliptical galaxies have used up or lost most of theirs."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0069",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "cosmology",
+    "answerLabel": "Around September",
+    "explanation": "The universe is about 13.8 billion years old, while the solar system is about 4.6 billion. On a one-year calendar, that places the solar system's birth around September 10, long after most of cosmic history had passed.",
+    "fact": "On this cosmic calendar, humans do not appear until the evening of December 31.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a proportional-thinking question without arithmetic.",
+      "sources": [
+        {
+          "title": "1.9 A Conclusion and a Beginning - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/1-9-a-conclusion-and-a-beginning",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 1.9: A Conclusion and a Beginning",
+          "supportedClaims": [
+            "On a cosmic calendar compressing time since the Big Bang into one year, the solar system formed around September 10 and humans emerge on the evening of December 31."
+          ]
+        }
+      ],
+      "notes": "Cosmic calendar placements from OpenStax 1.9. Ages are general background matching OpenStax."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Imagine the universe's whole history squeezed into one calendar year, with the Big Bang on January 1. Roughly when would our solar system form?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Around September"
+      },
+      {
+        "id": "b",
+        "text": "In mid-January"
+      },
+      {
+        "id": "c",
+        "text": "In early May"
+      },
+      {
+        "id": "d",
+        "text": "On the evening of December 31"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: on this cosmic calendar, the solar system forms around September 10.",
+      "b": "Far too early: the first stars and galaxies were only beginning to form then.",
+      "c": "Still too early; the solar system is much younger than the universe.",
+      "d": "That is when humans appear, not the solar system."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0070",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "astrobiology",
+    "answerLabel": "They are common around other stars",
+    "explanation": "Kepler data revealed many systems packed with rocky planets very close to their stars. Such planets are missing from our solar system, which made astronomers wonder whether our system is the unusual one.",
+    "fact": "Discovering many such packed systems led astronomers to wonder if it was our solar system that was different.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: challenges the assumption that our solar system is typical.",
+      "sources": [
+        {
+          "title": "21.6 New Perspectives on Planet Formation - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/21-6-new-perspectives-on-planet-formation",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 21.6: New Perspectives on Planet Formation",
+          "supportedClaims": [
+            "Kepler data show rocky planets inside Mercury's orbit, missing from our solar system, are common around other stars such as Kepler-444; this led astronomers to wonder if our solar system was different."
+          ]
+        }
+      ],
+      "notes": "Close-in rocky planets, Kepler-444 and the reversed question from OpenStax 21.6."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Our solar system has no planets orbiting closer to the Sun than Mercury. What did the Kepler mission find about such close-in rocky planets elsewhere?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They cannot exist anywhere"
+      },
+      {
+        "id": "b",
+        "text": "They are common around other stars"
+      },
+      {
+        "id": "c",
+        "text": "They exist only around giant stars"
+      },
+      {
+        "id": "d",
+        "text": "They always turn out to be gas giants"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Kepler found plenty of them, so they clearly can exist.",
+      "b": "Correct: Kepler showed that rocky planets inside a Mercury-like orbit are common around other stars.",
+      "c": "They were found around ordinary stars, like Kepler-444.",
+      "d": "Many of them are rocky, not gas giants."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0071",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Oddly shaped irregular galaxies",
+    "explanation": "As galaxies pass through and pull on each other, gravity distorts their shapes. Some end up as oddly shaped irregular galaxies, which may hold plenty of gas and dust for new stars.",
+    "fact": "When galaxies collide, their central supermassive black holes can merge.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: describes outcomes of a process that is hard to picture.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxy Types: Irregular",
+          "supportedClaims": [
+            "When galaxies collide they may create oddly shaped irregulars; irregular galaxies born from collisions host a mix of older and younger stars and may hold gas and dust."
+          ]
+        },
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Hole Types: Supermassive",
+          "supportedClaims": [
+            "Supermassive black holes can merge with others when galaxies collide."
+          ]
+        }
+      ],
+      "notes": "Irregular galaxies from collisions from NASA Galaxy Types; merging black holes from NASA Black Hole Types."
+    },
+    "gameId": "space_trivia",
+    "prompt": "When two galaxies collide and pull on each other, what kind of galaxy can result?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A perfectly round elliptical with no stars"
+      },
+      {
+        "id": "b",
+        "text": "A single giant star"
+      },
+      {
+        "id": "c",
+        "text": "Oddly shaped irregular galaxies"
+      },
+      {
+        "id": "d",
+        "text": "Nothing; colliding galaxies always pass by unchanged"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Galaxies cannot end up with no stars after a collision.",
+      "b": "Galaxies contain billions of stars and cannot merge into one star.",
+      "c": "Correct: collisions can distort galaxies into irregular shapes, often with a mix of older and younger stars.",
+      "d": "Galaxy collisions can change galaxies dramatically."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0072",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "A planet closer to the Sun than Mercury",
+    "explanation": "Schwabe kept daily records of sunspots, hoping to catch an unknown planet's dark silhouette crossing the Sun. He never found it, but noticed that the number of sunspots rose and fell in a cycle about a decade long.",
+    "fact": "Schwabe was a German pharmacist and amateur astronomer.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a historical story with plausible-sounding distractors.",
+      "sources": [
+        {
+          "title": "15.2 The Solar Cycle - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/15-2-the-solar-cycle",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 15.2: The Solar Cycle",
+          "supportedClaims": [
+            "Schwabe, a German pharmacist and amateur astronomer, recorded sunspots daily while looking for a planet inside Mercury's orbit; he found the sunspot cycle instead."
+          ]
+        }
+      ],
+      "notes": "Schwabe's planet search, profession and the sunspot cycle from OpenStax 15.2. Rotation seen from sunspots is general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "In the 1800s, Heinrich Schwabe discovered the sunspot cycle while looking for something else. What was he searching for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A new comet heading for Earth"
+      },
+      {
+        "id": "b",
+        "text": "Proof that the Sun spins"
+      },
+      {
+        "id": "c",
+        "text": "Life on the Moon"
+      },
+      {
+        "id": "d",
+        "text": "A planet closer to the Sun than Mercury"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Comets were not his target.",
+      "b": "The Sun's spin had already been seen from moving sunspots.",
+      "c": "He was watching the Sun, not the Moon.",
+      "d": "Correct: he hoped to spot a planet inside Mercury's orbit crossing the Sun, and instead noticed sunspot numbers rising and falling."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0073",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Its center outshines all its stars",
+    "explanation": "In an active galaxy, the central region blazes with more than 100 times the light of all its stars combined, powered by material near a supermassive black hole.",
+    "fact": "Active galaxies can be spiral, elliptical or irregular in shape.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a defining fact with tempting distractors.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxy Types: Active Galaxies",
+          "supportedClaims": [
+            "Around 10% of known galaxies are active, with centers more than 100 times brighter than the combined light of their stars; active galaxies can be spiral, elliptical or irregular."
+          ]
+        }
+      ],
+      "notes": "Share of active galaxies, brightness and shapes from NASA Galaxy Types. The black-hole power source is general background consistent with that page."
+    },
+    "gameId": "space_trivia",
+    "prompt": "About one in ten known galaxies is called \"active.\" What sets them apart?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its center outshines all its stars"
+      },
+      {
+        "id": "b",
+        "text": "Its stars move much faster than usual"
+      },
+      {
+        "id": "c",
+        "text": "It is forming planets very rapidly"
+      },
+      {
+        "id": "d",
+        "text": "It spins backward compared with other galaxies"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: an active galaxy's center appears more than 100 times brighter than the combined light of its stars.",
+      "b": "Star speeds are not what defines an active galaxy.",
+      "c": "Planet formation is not what makes a galaxy active.",
+      "d": "Spin direction has nothing to do with being active."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0074",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "A dense core of metals like iron",
+    "explanation": "Beneath its deep layers of hydrogen, Saturn likely has a dense core of iron, nickel and rocky material, squeezed by enormous pressure and heat.",
+    "fact": "Saturn's core is wrapped in liquid metallic hydrogen inside a layer of ordinary liquid hydrogen.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the interior of a gas giant is not obvious.",
+      "sources": [
+        {
+          "title": "Saturn: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Saturn Facts: Structure",
+          "supportedClaims": [
+            "Saturn's center is a dense core of metals like iron and nickel surrounded by rock, enveloped by liquid metallic hydrogen inside a layer of liquid hydrogen."
+          ]
+        }
+      ],
+      "notes": "Core, surrounding layers and composition from NASA Saturn facts."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Saturn is mostly hydrogen and helium. What do scientists think lies at its very center?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing; it is hollow"
+      },
+      {
+        "id": "b",
+        "text": "A dense core of metals like iron"
+      },
+      {
+        "id": "c",
+        "text": "A small star that never ignited"
+      },
+      {
+        "id": "d",
+        "text": "A frozen ocean of water"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Gravity pulls material to the center; a giant planet cannot be hollow.",
+      "b": "Correct: Saturn's center is thought to be a dense core of metals like iron and nickel surrounded by rock.",
+      "c": "Saturn is far too small to have a star inside.",
+      "d": "The core is made of metal and rock, not a frozen ocean."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0075",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "They sweep up and speed up particles ahead of them",
+    "explanation": "A fast coronal mass ejection plows through the slower solar wind. Charged particles caught in front of it get accelerated, which raises the chance and strength of radiation storms when they reach Earth.",
+    "fact": "The fastest coronal mass ejections can travel at about 6.2 million miles per hour.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a cause-and-effect chain in space weather.",
+      "sources": [
+        {
+          "title": "Auroras - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/auroras/",
+          "accessedOn": "2026-12-21",
+          "section": "Auroras: Space Weather",
+          "supportedClaims": [
+            "Fast CMEs can overtake slower charged particles in the solar wind, accelerating them and increasing the risk and intensity of radiation storms at Earth; CMEs can reach about 6.2 million mph."
+          ]
+        }
+      ],
+      "notes": "Overtaking, acceleration, radiation storms and CME speed from NASA Auroras (space weather section)."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Fast eruptions from the Sun, called coronal mass ejections, can raise the risk of radiation storms at Earth. How?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They block sunlight from reaching Earth"
+      },
+      {
+        "id": "b",
+        "text": "They pull Earth closer to the Sun"
+      },
+      {
+        "id": "c",
+        "text": "They sweep up and speed up particles ahead of them"
+      },
+      {
+        "id": "d",
+        "text": "They make the Sun briefly grow larger"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "They do not dim the Sun's light at Earth.",
+      "b": "They cannot change Earth's orbit.",
+      "c": "Correct: fast ejections overtake slower charged particles and accelerate them, increasing radiation reaching Earth.",
+      "d": "The Sun's size does not change."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0076",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "Einstein's general relativity",
+    "explanation": "Mercury's closest point to the Sun slowly advances around the Sun. Newton's gravity could not account for all of it, but Einstein's theory of curved spacetime predicted the leftover amount almost exactly.",
+    "fact": "General relativity predicts an extra shift of 43 arcseconds per century in Mercury's orbit.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: links a small orbital puzzle to a revolution in physics.",
+      "sources": [
+        {
+          "title": "24.3 Tests of General Relativity - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 24.3: Tests of General Relativity",
+          "supportedClaims": [
+            "General relativity predicts that the perihelion of Mercury should advance slightly more than Newtonian gravity predicts, by an extra 43 arcsec per century, close to the observed discrepancy."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: general relativity",
+          "supportedClaims": [
+            "General relativity is among the theories developed by Albert Einstein that are central to modern science."
+          ]
+        }
+      ],
+      "notes": "Mercury's perihelion advance and the 43 arcsec prediction from OpenStax 24.3; Einstein's theories from the NASA glossary. The \"hidden planet\" idea (Vulcan) is general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "For decades, Mercury's orbit slowly shifted a little more than Newton's laws predicted. What finally explained the difference?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A hidden planet near the Sun"
+      },
+      {
+        "id": "b",
+        "text": "Dust slowing Mercury down"
+      },
+      {
+        "id": "c",
+        "text": "Pulls from Jupiter's moons"
+      },
+      {
+        "id": "d",
+        "text": "Einstein's general relativity"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "A hidden planet was proposed, but none was ever found.",
+      "b": "Dust is far too thin to change Mercury's orbit this way.",
+      "c": "Jupiter's moons are much too far away to matter.",
+      "d": "Correct: the curvature of spacetime near the Sun makes Mercury's orbit shift by exactly the extra amount observed."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0077",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "Clocks run at different rates in orbit",
+    "explanation": "Moving clocks and clocks higher in a gravitational field keep time differently from clocks on the ground. GPS depends on precise timing, so both relativity effects must be corrected.",
+    "fact": "The Global Positioning System is made up of more than 20 satellites.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: connects relativity to an everyday technology.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: time dilation",
+          "supportedClaims": [
+            "Time dilation occurs for clocks moving relative to the observer and at different heights in a gravitational field; both effects must be included for GPS to work."
+          ]
+        },
+        {
+          "title": "What Is a Satellite? - NASA",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-satellite-2/",
+          "accessedOn": "2026-12-21",
+          "section": "What Is a Satellite?",
+          "supportedClaims": [
+            "A group of more than 20 satellites make up the Global Positioning System."
+          ]
+        }
+      ],
+      "notes": "Time dilation from motion and gravity, and GPS needing both, from the NASA glossary; GPS satellite count from NASA \"What Is a Satellite?\"."
+    },
+    "gameId": "space_trivia",
+    "prompt": "GPS satellites carry very precise clocks. Why must engineers apply Einstein's relativity for GPS to work?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clocks run at different rates in orbit"
+      },
+      {
+        "id": "b",
+        "text": "Radio signals travel faster than light in space"
+      },
+      {
+        "id": "c",
+        "text": "The satellites' weight changes their orbit daily"
+      },
+      {
+        "id": "d",
+        "text": "Earth's magnetic field bends the signals"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: because of their speed and height in Earth's gravity, satellite clocks tick at slightly different rates than clocks on the ground.",
+      "b": "Nothing travels faster than light; radio signals move at light speed.",
+      "c": "Weight does not change a satellite's orbit each day.",
+      "d": "Magnetic bending is not the reason relativity is needed."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0078",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Cecilia Payne-Gaposchkin",
+    "explanation": "Using stellar spectra, Cecilia Payne-Gaposchkin showed in her 1925 thesis that stars, including the Sun, are mostly hydrogen and helium. Many astronomers at first found the result hard to believe.",
+    "fact": "Payne-Gaposchkin was the first woman to earn a PhD in astronomy in the United States.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: a major discovery whose discoverer is less widely known, with other famous astronomers as distractors.",
+      "sources": [
+        {
+          "title": "15.1 The Structure and Composition of the Sun - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/15-1-the-structure-and-composition-of-the-sun",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 15.1: The Structure and Composition of the Sun",
+          "supportedClaims": [
+            "That the Sun and stars are mostly hydrogen and helium was first shown in a 1925 thesis by Cecilia Payne-Gaposchkin, the first woman to get a PhD in astronomy in the US."
+          ]
+        },
+        {
+          "title": "Saturn: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Saturn Facts: Formation",
+          "supportedClaims": [
+            "Saturn is mostly hydrogen and helium, the same two main components that make up the Sun."
+          ]
+        }
+      ],
+      "notes": "Thesis, date, result and first PhD from OpenStax 15.1; Saturn sharing the Sun's main components from NASA Saturn facts. Leavitt from OpenStax 19.3; Cannon and Hubble roles and early skepticism are general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Who first showed, in 1925, that the Sun and stars are made mostly of hydrogen and helium?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Henrietta Leavitt"
+      },
+      {
+        "id": "b",
+        "text": "Cecilia Payne-Gaposchkin"
+      },
+      {
+        "id": "c",
+        "text": "Edwin Hubble"
+      },
+      {
+        "id": "d",
+        "text": "Annie Jump Cannon"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Leavitt discovered the period-luminosity rule for Cepheid stars.",
+      "b": "Correct: her 1925 thesis showed that stars are made mostly of hydrogen and helium.",
+      "c": "Hubble is famous for galaxies and the expanding universe.",
+      "d": "Cannon classified stars by their spectra, but did not show their makeup."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0079",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "About 1 hour 20 minutes",
+    "explanation": "Light travels at a steady speed, so 10 times the distance takes 10 times as long: 8 × 10 = 80 minutes. Converting, 80 minutes = 60 + 20, or 1 hour 20 minutes.",
+    "fact": "Saturn takes nearly 30 years to complete one orbit of the Sun.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: two steps (multiply, then convert minutes to hours and minutes), all inputs given; distractors catch adding and unit slips.",
+      "sources": [
+        {
+          "title": "Venus: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/venus/venus-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Venus Facts: Size and Distance",
+          "supportedClaims": [
+            "Sunlight takes about eight minutes to travel from the Sun to Earth."
+          ]
+        },
+        {
+          "title": "11.2 The Giant Planets - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/11-2-the-giant-planets",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 11.2: The Giant Planets",
+          "supportedClaims": [
+            "Saturn is about twice as far as Jupiter, almost 10 AU, and takes nearly 30 years to orbit."
+          ]
+        }
+      ],
+      "notes": "Arithmetic: 8 × 10 = 80 min = 1 h 20 min (checked). Eight minutes to Earth from NASA Venus facts; Saturn at almost 10 AU and 30-year orbit from OpenStax 11.2."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Sunlight takes about 8 minutes to reach Earth. Saturn is about 10 times farther from the Sun than Earth is. Roughly how long does sunlight take to reach Saturn, in hours and minutes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 18 minutes"
+      },
+      {
+        "id": "b",
+        "text": "About 80 hours"
+      },
+      {
+        "id": "c",
+        "text": "About 1 hour 20 minutes"
+      },
+      {
+        "id": "d",
+        "text": "About 48 minutes"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "This adds 8 and 10 instead of multiplying.",
+      "b": "This multiplies correctly but treats 80 minutes as 80 hours.",
+      "c": "Correct: 8 × 10 = 80 minutes, and 80 minutes is 1 hour and 20 minutes.",
+      "d": "This uses 6 times the distance instead of 10."
+    },
+    "calculation": true
+  },
+  {
+    "id": "et-0080",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "observation",
+    "answerLabel": "They come from far beyond our galaxy",
+    "explanation": "If the bursts came from our galaxy's disk, more would appear along the Milky Way. Instead they came from all directions equally, a sign that they were spread through the distant universe. They are now known to originate in far-off galaxies.",
+    "fact": "Gamma-ray bursts are the most powerful class of explosion in the universe.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: uses the distribution of events on the sky to infer distance.",
+      "sources": [
+        {
+          "title": "23.6 The Mystery of the Gamma-Ray Bursts - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-6-the-mystery-of-the-gamma-ray-bursts",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.6: The Mystery of the Gamma-Ray Bursts",
+          "supportedClaims": [
+            "Compton (launched 1991) found burst sources distributed isotropically, not concentrated in the Milky Way's plane as expected for disk sources."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: gamma-ray burst",
+          "supportedClaims": [
+            "GRBs are the most powerful class of explosion in the universe, brief blasts of gamma rays originating in distant galaxies, appearing anywhere in the sky."
+          ]
+        }
+      ],
+      "notes": "Compton results, isotropy and the disk expectation from OpenStax 23.6; distant-galaxy origin and power from the NASA glossary."
+    },
+    "gameId": "space_trivia",
+    "prompt": "In the 1990s, a satellite found gamma-ray bursts arriving evenly from all over the sky, not crowded along the Milky Way. What did this suggest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They come from Earth's upper atmosphere"
+      },
+      {
+        "id": "b",
+        "text": "They come from stars in the Milky Way's disk"
+      },
+      {
+        "id": "c",
+        "text": "They are produced by the Sun"
+      },
+      {
+        "id": "d",
+        "text": "They come from far beyond our galaxy"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Bursts from Earth's air would not look like this, and later work traced them to distant galaxies.",
+      "b": "Sources in the Milky Way's disk would cluster along the band of the Milky Way, which the bursts did not.",
+      "c": "Bursts from the Sun would come from one direction, not from everywhere.",
+      "d": "Correct: an even spread pointed to sources very far away, and later work showed they come from distant galaxies."
+    },
+    "calculation": false
+  }
+]

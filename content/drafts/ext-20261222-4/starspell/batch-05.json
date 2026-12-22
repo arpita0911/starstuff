@@ -1,0 +1,652 @@
+[
+  {
+    "id": "ss-0081",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "solar",
+    "answerLabel": "Solar",
+    "explanation": "\"Solar\" means having to do with the Sun. The solar wind, for example, is a constant outflow of charged particles streaming from the Sun in all directions.",
+    "fact": "Near Earth, the solar wind typically moves at about 895,000 miles per hour.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a familiar adjective, five letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: solar wind",
+          "supportedClaims": [
+            "The solar wind is a constant outflow of charged particles and magnetic fields from the Sun in all directions, typically about 895,000 mph near Earth."
+          ]
+        }
+      ],
+      "notes": "Solar wind description and speed from the NASA glossary (solar wind)."
+    },
+    "gameId": "starspell",
+    "word": "solar",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0082",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Dwarf",
+    "explanation": "A dwarf planet orbits the Sun and is massive enough to be round, but it has not cleared its orbit of similar-sized objects. The word \"dwarf\" is also used for small, ordinary stars like red dwarfs.",
+    "fact": "The recognized dwarf planets include Ceres, Pluto, Eris, Makemake and Haumea.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a familiar word, five letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: dwarf planet",
+          "supportedClaims": [
+            "A dwarf planet orbits the Sun, is round, but has not cleared its orbital path; dwarf planets include Ceres, Pluto, Eris, Makemake and Haumea."
+          ]
+        }
+      ],
+      "notes": "Definition and list from the NASA glossary (dwarf planet); dwarf stars from the glossary (dwarf star). fof-0050 covers why Pluto was reclassified; this fact is the list."
+    },
+    "gameId": "starspell",
+    "word": "dwarf",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0083",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "Astronomy",
+    "explanation": "Astronomy is the science of everything beyond Earth's atmosphere: the positions, motions, makeup and life stories of planets, stars, galaxies and the universe itself.",
+    "fact": "Astrophysics is the branch of astronomy that studies the physical nature of stars, galaxies and gas clouds, such as their temperatures and chemical makeup.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the name of the science itself, nine letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: astronomy; astrophysics",
+          "supportedClaims": [
+            "Astronomy is the scientific study of matter in outer space, including positions, motion, composition and evolution of celestial bodies; astrophysics is the branch concerned with the physical nature of stars, galaxies and interstellar clouds."
+          ]
+        }
+      ],
+      "notes": "Definitions of astronomy and astrophysics from the NASA glossary."
+    },
+    "gameId": "starspell",
+    "word": "astronomy",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0084",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Dust",
+    "explanation": "Cosmic dust is made of tiny solid particles drifting through space, many smaller than a grain of sand. Much of it comes from comets and asteroids, and some from dying stars and supernovae.",
+    "fact": "Cosmic dust is the largest source of material from space that reaches Earth today.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: an everyday word, four letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: cosmic dust",
+          "supportedClaims": [
+            "Cosmic dust particles range from a few molecules to 0.1 mm; much comes from comets and asteroids, some from aging stars and supernovae; they are the largest source of extraterrestrial material arriving on Earth."
+          ]
+        }
+      ],
+      "notes": "Size, sources and infall from the NASA glossary (cosmic dust)."
+    },
+    "gameId": "starspell",
+    "word": "dust",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0085",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "stellar_physics",
+    "answerLabel": "Giant",
+    "explanation": "A giant star is an aging star that has puffed up after using the hydrogen fuel in its core. Giants are larger and brighter than ordinary stars of the same temperature.",
+    "fact": "A giant star swells because exhausting its core hydrogen makes its outer layers puff up.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a familiar word, five letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: giant star",
+          "supportedClaims": [
+            "A giant star is an evolved star, brighter and larger than main sequence stars of the same temperature, having exhausted core hydrogen, which puffs up its outer layers."
+          ]
+        }
+      ],
+      "notes": "Definition and cause from the NASA glossary (giant star). fof-0049 covers the Sun's future; this fact describes giants in general."
+    },
+    "gameId": "starspell",
+    "word": "giant",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0086",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "galaxies",
+    "answerLabel": "Spiral",
+    "explanation": "A spiral galaxy is a flat, spinning disk of stars, gas and dust with arms winding out from a central bulge. Our Milky Way is a spiral galaxy.",
+    "fact": "The arms of a spiral galaxy are rich in young, hot stars.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a familiar shape word, six letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: spiral galaxy",
+          "supportedClaims": [
+            "A spiral galaxy has a central bulge of older stars and a flattened disk with a spiral pattern of young, hot stars."
+          ]
+        }
+      ],
+      "notes": "Structure and young stars in arms from the NASA glossary (spiral galaxy). The Milky Way as a spiral is general background."
+    },
+    "gameId": "starspell",
+    "word": "spiral",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0087",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Frequency",
+    "explanation": "A wave's frequency is how many wave cycles pass a point each second. For light, higher frequency means shorter wavelength and more energy.",
+    "fact": "Frequency is measured in hertz; one hertz is one cycle per second.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a physics word, nine letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: frequency",
+          "supportedClaims": [
+            "Frequency describes how many cycles pass a point in a given time, often measured in hertz, where 1 Hz is one cycle per second."
+          ]
+        }
+      ],
+      "notes": "Definition and hertz from the NASA glossary (frequency). The energy link is from the glossary (photon), used in ss-0027's fact, so it is mentioned only in the explanation here."
+    },
+    "gameId": "starspell",
+    "word": "frequency",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0088",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Electron",
+    "explanation": "An electron is a tiny particle with a negative electric charge, found in the outer parts of atoms. Electrons jumping between energy levels create the bright and dark lines in spectra.",
+    "fact": "An electron has only about 0.0005 times the mass of a proton.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a familiar physics word, eight letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: electron",
+          "supportedClaims": [
+            "An electron is a negatively charged particle in the outer layers of atoms with 0.0005 the mass of the proton."
+          ]
+        }
+      ],
+      "notes": "Definition and mass ratio from the NASA glossary (electron). Spectral lines from electron transitions are general background (OpenStax 5.5)."
+    },
+    "gameId": "starspell",
+    "word": "electron",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0089",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "gravity",
+    "answerLabel": "Weight",
+    "explanation": "Weight is the pull of gravity on an object. Your mass stays the same everywhere, but your weight would change on the Moon or another planet.",
+    "fact": "Unlike mass, weight changes depending on where you are.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: an everyday word with a precise science meaning, six letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: weight",
+          "supportedClaims": [
+            "Weight is the force on an object due to gravity, and it changes with location."
+          ]
+        }
+      ],
+      "notes": "Definition and dependence on location from the NASA glossary (weight). et-0033 uses lunar weight as a calculation; this fact is the definition only."
+    },
+    "gameId": "starspell",
+    "word": "weight",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0090",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Bulge",
+    "explanation": "A galaxy's bulge is the thick, crowded concentration of stars at the center of a spiral galaxy, rising above and below the thin disk.",
+    "fact": "Some spiral galaxies are seen edge-on from Earth, which hides their spiral arms from view.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a familiar word with a galaxy meaning, five letters.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxy Types: Spiral",
+          "supportedClaims": [
+            "Spiral galaxies have a pancake-like disk of stars and a central bulge; some spiral arms cannot be seen from Earth because we view the galaxy edge on."
+          ]
+        }
+      ],
+      "notes": "Bulge, disk and edge-on viewing from NASA Galaxy Types; older stars in the bulge from the NASA glossary (spiral galaxy)."
+    },
+    "gameId": "starspell",
+    "word": "bulge",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0091",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "cosmology",
+    "answerLabel": "Hydrogen",
+    "explanation": "Hydrogen is the lightest and simplest element: one proton and one electron. It formed in the early universe and is the main fuel of stars.",
+    "fact": "Hydrogen makes up about 75% of the normal matter in the universe.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a familiar element name, eight letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: hydrogen",
+          "supportedClaims": [
+            "Hydrogen is the lightest atom, formed in the early universe; it is the most abundant element, about 75% of normal matter; an atom is one proton and one electron."
+          ]
+        }
+      ],
+      "notes": "Structure, origin and abundance from the NASA glossary (hydrogen); stellar fusion from the glossary (fusion)."
+    },
+    "gameId": "starspell",
+    "word": "hydrogen",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0092",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "compact_objects",
+    "answerLabel": "Gamma",
+    "explanation": "Gamma rays are the highest-energy, shortest-wavelength form of light. They come from extreme events such as neutron star mergers and the collapse of massive stars into black holes.",
+    "fact": "Gamma rays can pass through materials that block X-rays.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a Greek letter used for a kind of light, five letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: gamma rays",
+          "supportedClaims": [
+            "Gamma rays are the highest-energy, shortest-wavelength light; they penetrate materials opaque to X-rays and are produced by neutron star mergers and black hole formation."
+          ]
+        }
+      ],
+      "notes": "Description, sources and penetration from the NASA glossary (gamma rays). et-0080 covers gamma-ray bursts with a different fact."
+    },
+    "gameId": "starspell",
+    "word": "gamma",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0093",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "astrobiology",
+    "answerLabel": "Molecule",
+    "explanation": "A molecule is two or more atoms bound together, like water's two hydrogen atoms joined to one oxygen atom. Astronomers detect molecules in planetary atmospheres and in the clouds between stars.",
+    "fact": "A molecule is the smallest unit of a compound that can take part in that compound's typical chemical reactions.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a science word, eight letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: molecule",
+          "supportedClaims": [
+            "A molecule is two or more atoms bound together, such as water; it is the smallest unit of a compound that can take part in its characteristic reactions."
+          ]
+        }
+      ],
+      "notes": "Definition and water example from the NASA glossary (molecule). Molecules in space from the glossary (ammonia, methane), used in other records."
+    },
+    "gameId": "starspell",
+    "word": "molecule",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0094",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Wave",
+    "explanation": "A wave is a vibration that carries energy from one place to another. Sound waves are vibrations in air, while light waves are vibrations in electric and magnetic fields and can cross empty space.",
+    "fact": "Light waves are vibrations in electromagnetic fields, so unlike sound they need no air to travel.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: an everyday word with a physics meaning, four letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: wave",
+          "supportedClaims": [
+            "A wave is a vibration transferring energy; sound waves are vibrations in air and light waves are vibrations in electromagnetic fields."
+          ]
+        }
+      ],
+      "notes": "Definition and examples from the NASA glossary (wave). \"No air needed\" follows from the definition and photons traveling in a vacuum (glossary, photon)."
+    },
+    "gameId": "starspell",
+    "word": "wave",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0095",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Transient",
+    "explanation": "In astronomy, a transient is something that appears in the sky and then fades away quickly, such as a supernova or a gamma-ray burst. Survey telescopes scan the sky to catch them.",
+    "fact": "A gamma-ray burst is a classic example of a transient.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a familiar word used in a specialist way, nine letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: transient",
+          "supportedClaims": [
+            "A transient is a source that appears and then quickly disappears, such as a gamma-ray burst."
+          ]
+        }
+      ],
+      "notes": "Definition and example from the NASA glossary (transient). Survey telescopes are general background."
+    },
+    "gameId": "starspell",
+    "word": "transient",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0096",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "Starburst",
+    "explanation": "A starburst galaxy is forming new stars far faster than ordinary galaxies, often after a close encounter or merger with another galaxy.",
+    "fact": "The Milky Way makes about three Sun-like stars a year, while a starburst galaxy can make 100 or more.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: a compound technical term, nine letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: starburst galaxy",
+          "supportedClaims": [
+            "A starburst galaxy forms stars at an exceptionally high rate; the Milky Way forms about three Sun-like stars a year, starbursts 100 or more; starbursts may be triggered by encounters or mergers."
+          ]
+        },
+        {
+          "title": "Messier 82 (The Cigar Galaxy) - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+          "accessedOn": "2026-12-21",
+          "section": "Messier 82",
+          "supportedClaims": [
+            "Red in the Hubble image of M82 represents hydrogen and infrared light indicating starburst activity."
+          ]
+        }
+      ],
+      "notes": "Definition, rates and triggers from the NASA glossary (starburst galaxy); M82 as a starburst example from Hubble Messier 82."
+    },
+    "gameId": "starspell",
+    "word": "starburst",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0097",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "Accretion",
+    "explanation": "Accretion is growth by gradually gathering more matter through gravity. Young stars, planets and black holes all grow this way, often from a swirling disk of gas and dust.",
+    "fact": "The supermassive black hole at the center of the Milky Way is surrounded by a swirling accretion disk of hot gas.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: a technical process word, nine letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: accretion",
+          "supportedClaims": [
+            "Accretion is growth by gradual accumulation of matter by gravity; young stars, planets and black holes grow this way."
+          ]
+        },
+        {
+          "title": "Black Holes - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Holes",
+          "supportedClaims": [
+            "The supermassive black hole at the Milky Way's center, Sagittarius A*, is surrounded by a swirling accretion disk of hot gas."
+          ]
+        }
+      ],
+      "notes": "Definition from the NASA glossary (accretion; accretion disk); the Milky Way's central disk from NASA Black Holes."
+    },
+    "gameId": "starspell",
+    "word": "accretion",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0098",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "Aphelion",
+    "explanation": "Aphelion is the point in an orbit around the Sun that is farthest from the Sun. Its opposite, the closest point, is perihelion. A planet moves slowest at aphelion and fastest at perihelion.",
+    "fact": "From 1979 to 1999, Pluto was near perihelion and actually closer to the Sun than Neptune.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: a technical orbital term, eight letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: apoapsis; angular momentum",
+          "supportedClaims": [
+            "The apoapsis is the farthest point of an orbit, called aphelion for a body orbiting the Sun; a planet moves faster at perihelion and slower at aphelion."
+          ]
+        },
+        {
+          "title": "Pluto: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Pluto: Orbit",
+          "supportedClaims": [
+            "From 1979 to 1999 Pluto was near perihelion and closer to the Sun than Neptune."
+          ]
+        }
+      ],
+      "notes": "Aphelion and speed changes from the NASA glossary (apoapsis; angular momentum); Pluto's perihelion from NASA Pluto facts."
+    },
+    "gameId": "starspell",
+    "word": "aphelion",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0099",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "cosmology",
+    "answerLabel": "Gluon",
+    "explanation": "A gluon is the force-carrying particle of the strong force, which glues quarks together inside protons and neutrons and binds atomic nuclei.",
+    "fact": "The strong nuclear force acts only over distances about the size of an atomic nucleus.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: a particle physics term, five letters.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: elementary particle",
+          "supportedClaims": [
+            "Force carriers include the gluon, for the strong force, which binds atomic nuclei together."
+          ]
+        },
+        {
+          "title": "16.2 Mass, Energy, and the Theory of Relativity - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/16-2-mass-energy-and-the-theory-of-relativity",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 16.2: Mass, Energy, and the Theory of Relativity",
+          "supportedClaims": [
+            "Particles in the nucleus are held together by the strong nuclear force, a short-range force acting over distances about the size of the nucleus."
+          ]
+        }
+      ],
+      "notes": "Gluon as the strong-force carrier from the NASA glossary (elementary particle); strong force range from OpenStax 16.2."
+    },
+    "gameId": "starspell",
+    "word": "gluon",
+    "dictionaryVersion": "guesses-v1"
+  },
+  {
+    "id": "ss-0100",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "observation",
+    "answerLabel": "Sidereal",
+    "explanation": "\"Sidereal\" means measured relative to the distant stars. A sidereal day is how long a planet takes to spin once compared with the stars, slightly different from a day measured by the Sun.",
+    "fact": "The Moon's sidereal month, one orbit measured against the stars, is about 27.3 days, shorter than its cycle of phases.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: an uncommon technical word, eight letters.",
+      "sources": [
+        {
+          "title": "4.5 Phases and Motions of the Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-5-phases-and-motions-of-the-moon",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.5: Phases and Motions of the Moon",
+          "supportedClaims": [
+            "The Moon's sidereal period, its revolution measured relative to the stars, is 27.3217 days."
+          ]
+        },
+        {
+          "title": "10.1 The Nearest Planets: An Overview - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/10-1-the-nearest-planets-an-overview",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 10.1: The Nearest Planets: An Overview",
+          "supportedClaims": [
+            "Mars's sidereal day is 24 hours 37 minutes 23 seconds, a little longer than Earth's rotation period."
+          ]
+        }
+      ],
+      "notes": "Sidereal day and Mars example from OpenStax 10.1; solar versus sidereal day from OpenStax 4.3; sidereal month from OpenStax 4.5."
+    },
+    "gameId": "starspell",
+    "word": "sidereal",
+    "dictionaryVersion": "guesses-v1"
+  }
+]

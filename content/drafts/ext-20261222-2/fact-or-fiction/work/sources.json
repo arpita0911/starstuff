@@ -1,0 +1,11 @@
+{
+  "nasa-uranus-facts": {
+    "url": "https://science.nasa.gov/uranus/facts/",
+    "finalUrl": "https://science.nasa.gov/uranus/facts/",
+    "title": "Uranus: Facts - NASA Science",
+    "publisher": "NASA",
+    "status": 200,
+    "accessedOn": "2026-12-22",
+    "chars": 6714
+  }
+}

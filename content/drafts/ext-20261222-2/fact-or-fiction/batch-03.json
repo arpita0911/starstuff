@@ -1,0 +1,682 @@
+[
+  {
+    "id": "fof-0041",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "gravity",
+    "answerLabel": "Gravity in space",
+    "explanation": "A space station in orbit is constantly falling toward Earth while also moving sideways fast enough to keep missing it. The astronauts fall at the same rate as the station, so they seem to float.",
+    "fact": "Gravity is what keeps the Moon in orbit around Earth and Earth in orbit around the Sun.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: \"zero gravity\" is a very common phrase that gives the wrong idea.",
+      "sources": [
+        {
+          "title": "What Is Microgravity? - NASA",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/",
+          "accessedOn": "2026-12-21",
+          "section": "What Is Microgravity? Is There Gravity in Space?",
+          "supportedClaims": [
+            "Some people think there is no gravity in space, but a small amount of gravity is found everywhere; gravity holds the Moon in orbit around Earth and Earth around the Sun; free fall is motion where gravity alone causes acceleration."
+          ]
+        }
+      ],
+      "notes": "Gravity everywhere in space and orbits from NASA \"What Is Microgravity?\". Free fall defined on the same page."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "There is no gravity in space, which is why astronauts float.",
+    "isTrue": false,
+    "correctedStatement": "Gravity reaches everywhere in space; astronauts float because they and their spacecraft are falling around Earth together."
+  },
+  {
+    "id": "fof-0042",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Mercury's missing air",
+    "explanation": "Mercury is small and close to the Sun, so it cannot keep a real atmosphere. It has only a thin exosphere of atoms knocked off its surface by the solar wind and tiny impacts.",
+    "fact": "Mercury's thin exosphere is made mostly of oxygen, sodium, hydrogen, helium and potassium.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a simple fact about a planet many people know little about.",
+      "sources": [
+        {
+          "title": "Mercury: Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mercury/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mercury Facts: Atmosphere",
+          "supportedClaims": [
+            "Instead of an atmosphere, Mercury has a thin exosphere of atoms blasted off the surface by the solar wind and meteoroids, made mostly of oxygen, sodium, hydrogen, helium and potassium."
+          ]
+        }
+      ],
+      "notes": "Exosphere and its makeup from NASA Mercury facts."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Mercury has almost no atmosphere, only a very thin layer of atoms.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0043",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Halley's Comet",
+    "explanation": "Halley's Comet travels on a long, stretched orbit that carries it out beyond Neptune. It comes back near the Sun only once in a human lifetime or so.",
+    "fact": "Halley's Comet has been recorded on every pass near the Sun since 239 BCE.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the comet is famous, but how rarely it returns is less well known.",
+      "sources": [
+        {
+          "title": "13.3 The “Long-Haired” Comets - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.3: The \"Long-Haired\" Comets",
+          "supportedClaims": [
+            "Comet Halley has been recorded on every passage since 239 BCE at intervals of 74 to 79 years; its aphelion is beyond Neptune's orbit."
+          ]
+        }
+      ],
+      "notes": "Return interval, aphelion beyond Neptune and record since 239 BCE from OpenStax 13.3."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Halley's Comet returns to the inner solar system every year.",
+    "isTrue": false,
+    "correctedStatement": "Halley's Comet returns about every 74 to 79 years."
+  },
+  {
+    "id": "fof-0044",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Where meteors come from",
+    "explanation": "Meteoroids are bits of rock, metal and dust in space, ranging from dust grains to boulders about a meter across. When one plunges into our atmosphere, it heats up and vaporizes, making a streak of light.",
+    "fact": "A meteoroid can be as small as a dust grain or as large as about a meter across; anything bigger is usually called an asteroid.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a basic fact about \"shooting stars\" that many people never learn.",
+      "sources": [
+        {
+          "title": "Meteors and Meteorites - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+          "accessedOn": "2026-12-21",
+          "section": "Meteors and Meteorites",
+          "supportedClaims": [
+            "Most meteoroids are pieces of comets or asteroids; they range up to about 1 meter, and larger bodies are generally classified as asteroids; meteors vaporize in the atmosphere."
+          ]
+        }
+      ],
+      "notes": "Origin, size range and vaporization from NASA Meteors and Meteorites. The daily infall figure is cm-0086's fact, so it is not used."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Most meteoroids are small pieces of comets or asteroids.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0045",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Neptune's distance",
+    "explanation": "Neptune is the eighth and most distant planet. At more than 30 times Earth's distance, it takes about 165 years to circle the Sun once.",
+    "fact": "Sunlight on Earth is roughly 900 times as bright as sunlight on Neptune, where noon would look like dim twilight to us.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the outer solar system is vast, but the fact itself is simple.",
+      "sources": [
+        {
+          "title": "Neptune: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/neptune/neptune-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Neptune Facts",
+          "supportedClaims": [
+            "Neptune is more than 30 times as far from the Sun as Earth; it completed its first 165-year orbit since discovery in 2011; sunlight on Earth is roughly 900 times as bright as on Neptune."
+          ]
+        }
+      ],
+      "notes": "Distance, 165-year orbit and sunlight comparison from NASA Neptune facts."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Neptune is more than 30 times farther from the Sun than Earth is.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0046",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "gravity",
+    "answerLabel": "Gravity on the Moon",
+    "explanation": "Every object with mass has gravity. The Moon is much smaller than Earth, so its pull is weaker, which is why astronauts could bound across its surface.",
+    "fact": "Weak lunar gravity is why astronauts in moonwalk footage seem to bounce.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: floating astronauts and bouncing moonwalks give the wrong impression.",
+      "sources": [
+        {
+          "title": "Moon Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth's Moon: Facts",
+          "supportedClaims": [
+            "Gravity at the Moon's surface is one-sixth of Earth's, which is why astronauts appear to bounce in moonwalk footage."
+          ]
+        }
+      ],
+      "notes": "One-sixth gravity and bouncing moonwalks from NASA Moon facts."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Moon has no gravity at all.",
+    "isTrue": false,
+    "correctedStatement": "The Moon has gravity, about one-sixth as strong at its surface as Earth's."
+  },
+  {
+    "id": "fof-0047",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Andromeda and the Milky Way",
+    "explanation": "Andromeda is moving toward us. In about 4 billion years, the two galaxies are expected to collide and slowly combine into one larger, rounder galaxy.",
+    "fact": "Computer models suggest that the merged galaxy will be more rounded than either spiral is today.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: it sounds like science fiction, but it is a mainstream prediction.",
+      "sources": [
+        {
+          "title": "25.6 The Formation of the Galaxy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/25-6-the-formation-of-the-galaxy",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 25.6: The Formation of the Galaxy",
+          "supportedClaims": [
+            "In about 4 billion years, the Milky Way and Andromeda will collide and merge to form a larger, more rounded galaxy."
+          ]
+        }
+      ],
+      "notes": "Collision timing and merged shape from OpenStax 25.6."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Milky Way and the Andromeda Galaxy are on a collision course and are expected to merge.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0048",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Where Hubble orbits",
+    "explanation": "Hubble does not need to be far away. It only needs to be above the atmosphere, which blurs and blocks starlight, so it circles fairly close to Earth.",
+    "fact": "Hubble was the first major astronomical observatory placed into orbit around Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: people often imagine space telescopes far from Earth.",
+      "sources": [
+        {
+          "title": "About Hubble - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+          "accessedOn": "2026-12-21",
+          "section": "About Hubble",
+          "supportedClaims": [
+            "Hubble orbits 300 miles above Earth, avoiding the distorting effects of the atmosphere."
+          ]
+        },
+        {
+          "title": "Hubble Observatory - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/observatory/",
+          "accessedOn": "2026-12-21",
+          "section": "The Observatory",
+          "supportedClaims": [
+            "Hubble is the first astronomical observatory placed into orbit around Earth."
+          ]
+        }
+      ],
+      "notes": "Orbit height and reason from NASA About Hubble; first observatory in orbit from NASA Hubble Observatory page."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Hubble Space Telescope orbits far out beyond the Moon.",
+    "isTrue": false,
+    "correctedStatement": "Hubble orbits only about 300 miles (483 kilometers) above Earth's surface."
+  },
+  {
+    "id": "fof-0049",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "The Sun's lifetime",
+    "explanation": "The Sun has been shining for about 4.5 billion years. Scientists expect it to last another 5 billion years or so before it swells up and finally becomes a white dwarf.",
+    "fact": "Scientists expect the Sun to keep shining for roughly another 5 billion years.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the Sun's age and future are not common knowledge.",
+      "sources": [
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Sun Facts: Formation and Future",
+          "supportedClaims": [
+            "The Sun is a little less than halfway through its lifetime and will last another 5 billion years or so before it becomes a white dwarf."
+          ]
+        }
+      ],
+      "notes": "Remaining lifetime and white dwarf end from NASA Sun facts. The red-giant engulfing fact is already fof-0017's fact, so it is not repeated."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Sun is a little less than halfway through its lifetime.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0050",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Why Pluto was reclassified",
+    "explanation": "Under the 2006 definition, a planet must have cleared other objects from the region around its orbit. Pluto shares its zone with many Kuiper Belt objects, so it became a dwarf planet.",
+    "fact": "Pluto's average temperature is about -387 degrees Fahrenheit, far too cold for life.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: \"too small\" is the most popular explanation, but it is not the reason given.",
+      "sources": [
+        {
+          "title": "Pluto: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Pluto Facts: Why is Pluto no longer a planet?",
+          "supportedClaims": [
+            "Pluto was reclassified as a dwarf planet in 2006 by the IAU because other objects might cross its orbit; its temperature averages -387°F."
+          ]
+        }
+      ],
+      "notes": "Reclassification reason and date from NASA Pluto facts. The clearing rule is the IAU definition, described in the explanation as general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Pluto lost its planet status simply because it is too small.",
+    "isTrue": false,
+    "correctedStatement": "Pluto was reclassified as a dwarf planet in 2006 because other objects can cross its orbit, not just because of its size."
+  },
+  {
+    "id": "fof-0051",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Seeing a total solar eclipse",
+    "explanation": "The Moon's darkest shadow is small when it reaches Earth, so only a narrow strip of land gets a total eclipse. A much wider area sees part of the Sun covered.",
+    "fact": "A lunar eclipse, by contrast, can be seen from the entire night side of Earth.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: people often assume eclipses look the same everywhere.",
+      "sources": [
+        {
+          "title": "4.7 Eclipses of the Sun and Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-7-eclipses-of-the-sun-and-moon",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.7: Eclipses of the Sun and Moon",
+          "supportedClaims": [
+            "Only people within the small area covered by the tip of the Moon's shadow see a total solar eclipse; those in the penumbra see a partial one; a lunar eclipse can be seen from the entire night side of Earth."
+          ]
+        }
+      ],
+      "notes": "Small area of totality, partial eclipse in the penumbra, and lunar eclipse visibility from OpenStax 4.7."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Everyone on the daytime side of Earth can see a total solar eclipse when one happens.",
+    "isTrue": false,
+    "correctedStatement": "Totality is seen only in a small area where the tip of the Moon's darkest shadow touches Earth; people nearby see only a partial eclipse."
+  },
+  {
+    "id": "fof-0052",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "cosmology",
+    "answerLabel": "Dark matter outweighs normal matter",
+    "explanation": "Everything we can see, from stars to people, is ordinary matter, only about 5 percent of the universe. Dark matter, which we detect only through its gravity, makes up about 27 percent.",
+    "fact": "Dark matter interacts with ordinary matter through gravity but does not give off light we can see.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the idea that most matter is invisible is surprising to many people.",
+      "sources": [
+        {
+          "title": "Dark Matter - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dark-matter/",
+          "accessedOn": "2026-12-21",
+          "section": "Dark Matter",
+          "supportedClaims": [
+            "Ordinary matter makes up about 5% of the universe and dark matter about 27%; dark matter interacts with ordinary matter through gravity."
+          ]
+        }
+      ],
+      "notes": "Percentages and gravity-only interaction from NASA Dark Matter. \"Several times\" reflects 27% versus 5%."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The universe contains several times more dark matter than ordinary matter.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0053",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Seasons on Mars",
+    "explanation": "Mars is tilted 25 degrees, close to Earth's 23.4 degrees. Like Earth, it has distinct seasons, but each one lasts longer because a Martian year is longer.",
+    "fact": "A year on Mars lasts 687 Earth days.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: you need to apply the cause of Earth's seasons to another planet.",
+      "sources": [
+        {
+          "title": "Mars: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mars Facts: Orbit and Rotation",
+          "supportedClaims": [
+            "Mars' axis is tilted 25 degrees, similar to Earth's 23.4 degrees; Mars has distinct, longer seasons; its year is 687 Earth days."
+          ]
+        }
+      ],
+      "notes": "Tilt, seasons and year length from NASA Mars facts."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Mars has seasons because its axis is tilted, much like Earth's.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0054",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "cosmology",
+    "answerLabel": "How galaxies are arranged",
+    "explanation": "Maps of millions of galaxies show a lumpy pattern. Clusters form long arcs and sheets, with enormous bubbles of nearly empty space in between.",
+    "fact": "Typical voids are about 150 million light-years across.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: from Earth the sky looks evenly scattered, but 3D maps reveal a very uneven structure.",
+      "sources": [
+        {
+          "title": "28.3 The Distribution of Galaxies in Space - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 28.3: The Distribution of Galaxies in Space",
+          "supportedClaims": [
+            "Clusters of galaxies are not arranged uniformly but in huge filamentary superclusters; voids look like huge empty bubbles with typical diameters of 150 million light-years."
+          ]
+        }
+      ],
+      "notes": "Filamentary superclusters, voids and their size from OpenStax 28.3."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Galaxies are spread out evenly across the universe, like raisins in a well-mixed cake.",
+    "isTrue": false,
+    "correctedStatement": "Galaxies gather in clusters and huge, thread-like superclusters, separated by vast, nearly empty voids."
+  },
+  {
+    "id": "fof-0055",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Looking back in time",
+    "explanation": "Light takes time to travel. Light from a galaxy billions of light-years away left it billions of years ago, so we see that galaxy as it was then. Astronomers call this the look-back time.",
+    "fact": "By comparing galaxies at different distances, astronomers can study how galaxies changed over cosmic history.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the link between distance and time is easy to state but surprising at first.",
+      "sources": [
+        {
+          "title": "28.1 Observations of Distant Galaxies - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/28-1-observations-of-distant-galaxies",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 28.1: Observations of Distant Galaxies",
+          "supportedClaims": [
+            "By observing galaxies at different distances and therefore different look-back times, astronomers study how galaxies changed over time."
+          ]
+        }
+      ],
+      "notes": "Look-back time and studying galaxy change from OpenStax 28.1."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "When astronomers look at very distant galaxies, they see them as they were long ago.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0056",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "cosmology",
+    "answerLabel": "Big Bang without a center",
+    "explanation": "The Big Bang was not like a bomb going off in an empty room. Space itself has been expanding everywhere, so every galaxy sees the others moving away, and no spot is the middle.",
+    "fact": "Astronomers describe the Big Bang as an \"explosion\" of space, time, matter and energy that happened everywhere.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: the word \"bang\" strongly suggests an explosion from one point.",
+      "sources": [
+        {
+          "title": "29.4 The Cosmic Microwave Background - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 29.4: The Cosmic Microwave Background",
+          "supportedClaims": [
+            "The Big Bang should not be thought of as a localized explosion in space; there was no single site; it was an explosion of space, time, matter and energy that happened everywhere."
+          ]
+        },
+        {
+          "title": "26.5 The Expanding Universe - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 26.5: The Expanding Universe",
+          "supportedClaims": [
+            "The universe has no boundaries, no edges and no center."
+          ]
+        }
+      ],
+      "notes": "No single site and explosion of space from OpenStax 29.4; no center or edges from OpenStax 26.5."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Big Bang was an explosion at one spot in space, and galaxies are still flying away from that center.",
+    "isTrue": false,
+    "correctedStatement": "The Big Bang happened everywhere at once as an expansion of space itself; the universe has no center or edge."
+  },
+  {
+    "id": "fof-0057",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "cosmology",
+    "answerLabel": "Dark energy and dark matter",
+    "explanation": "Dark matter pulls on things through gravity. Dark energy does the opposite job on the largest scales, speeding up the expansion of the universe. Together they make up about 95 percent of the universe.",
+    "fact": "Dark energy makes up roughly 68 to 70 percent of the universe, more than dark and ordinary matter combined.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: the similar names hide two very different ideas.",
+      "sources": [
+        {
+          "title": "Dark Matter - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dark-matter/",
+          "accessedOn": "2026-12-21",
+          "section": "Dark Matter",
+          "supportedClaims": [
+            "The universe is made of normal matter (5%), dark matter (27%) and dark energy (68%)."
+          ]
+        },
+        {
+          "title": "What is Dark Energy? Inside Our Accelerating, Expanding Universe - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dark-energy/",
+          "accessedOn": "2026-12-21",
+          "section": "What Is Dark Energy?",
+          "supportedClaims": [
+            "Dark energy is making the universe expand at an accelerating rate and is about 68.3 to 70% of the universe."
+          ]
+        }
+      ],
+      "notes": "Dark matter share and role from NASA Dark Matter; dark energy share and acceleration from NASA Dark Energy. \"About 95 percent\" adds 27% and 68%."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Dark energy and dark matter are two names for the same mysterious thing.",
+    "isTrue": false,
+    "correctedStatement": "They are different: dark matter adds unseen gravity that holds galaxies together, while dark energy is driving the universe to expand faster and faster."
+  },
+  {
+    "id": "fof-0058",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Picturing the Oort Cloud",
+    "explanation": "The Oort Cloud is thought to be a vast shell of icy objects far beyond Pluto. Its members are tiny, dark and extremely distant, so pictures of it are artists' concepts.",
+    "fact": "The Oort Cloud is thought to wrap around the Sun, planets and Kuiper Belt like a big, thick bubble.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: illustrations are common enough that many assume it has been photographed.",
+      "sources": [
+        {
+          "title": "Oort Cloud",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/oort-cloud/",
+          "accessedOn": "2026-12-21",
+          "section": "Oort Cloud",
+          "supportedClaims": [
+            "The Oort Cloud lies far beyond Pluto and the Kuiper Belt; NASA has no direct images of it; it is thought to be a thick bubble of icy objects around the solar system."
+          ]
+        },
+        {
+          "title": "13.4 The Origin and Fate of Comets and Related Objects - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-4-the-origin-and-fate-of-comets-and-related-objects",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.4: The Origin and Fate of Comets and Related Objects",
+          "supportedClaims": [
+            "The Oort cloud is named for the reservoir of ancient icy objects from which long-period comets come, inferred from comets whose orbits were disturbed by nearby stars."
+          ]
+        }
+      ],
+      "notes": "No direct images, location and shell shape from NASA Oort Cloud. The comet-based reasoning is in OpenStax 13.4."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Telescopes have taken direct photographs of the Oort Cloud surrounding our solar system.",
+    "isTrue": false,
+    "correctedStatement": "The Oort Cloud is so far away that there are no direct images of it; its existence is inferred, mostly from comets."
+  },
+  {
+    "id": "fof-0059",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Ice on Mercury",
+    "explanation": "Some craters near Mercury's poles are in permanent shadow and never see sunlight. They can stay cold enough to keep water ice, even though the sunlit surface is scorching.",
+    "fact": "Mercury's surface can cool to about -290 degrees Fahrenheit at night despite the heat of the day.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: ice on the planet nearest the Sun sounds impossible until you think about permanent shadow.",
+      "sources": [
+        {
+          "title": "Mercury: Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mercury/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mercury Facts: Surface",
+          "supportedClaims": [
+            "Mercury may have water ice in permanently shadowed polar craters; surface temperatures can drop to -290°F."
+          ]
+        },
+        {
+          "title": "9.1 General Properties of the Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/9-1-general-properties-of-the-moon",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 9.1: General Properties of the Moon",
+          "supportedClaims": [
+            "On the Moon, water ice has been detected in permanently shadowed craters near the poles, showing that such shadows can preserve ice."
+          ]
+        }
+      ],
+      "notes": "Polar crater ice and night temperature from NASA Mercury facts, which say ice \"may\" exist; the statement uses \"may\" to match. The lunar polar-ice detection in OpenStax supports the shadowed-crater mechanism."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Mercury, the planet closest to the Sun, may have water ice inside some of its craters.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0060",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "The Moon's missing atmosphere",
+    "explanation": "Gas molecules move fast, and on a small world they can escape into space. The Moon's low gravity lets them leak away, leaving only a very thin exosphere.",
+    "fact": "The Moon has only about one-eightieth of Earth's mass.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: it needs you to connect a world's gravity with its ability to keep air.",
+      "sources": [
+        {
+          "title": "9.1 General Properties of the Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/9-1-general-properties-of-the-moon",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 9.1: General Properties of the Moon",
+          "supportedClaims": [
+            "The Moon has one-eightieth Earth's mass and about one-sixth its surface gravity, too low to retain an atmosphere."
+          ]
+        },
+        {
+          "title": "Moon Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth's Moon: Facts",
+          "supportedClaims": [
+            "The Moon has a very thin and tenuous atmosphere called an exosphere."
+          ]
+        }
+      ],
+      "notes": "Mass, gravity and inability to retain an atmosphere from OpenStax 9.1; thin exosphere from NASA Moon facts."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Moon's gravity is too weak for it to hold onto a real atmosphere.",
+    "isTrue": true,
+    "correctedStatement": null
+  }
+]

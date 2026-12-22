@@ -247,7 +247,7 @@ export default [
     notes: 'Image record PIA18365 (Cassini). Width comparison from the description; the discovery fact is from OpenStax 12.5. The credit names the institute, not the gap, and it is distinct from the Saturn record (nts-0001).',
     ev: [
       { s: 'img-nts-0090', sec: 'PIA18365: The Great Divide', claims: ['The Cassini Division between the B and A rings is almost as wide as Mercury.'], q: ['the Cassini Division seen here between the bright B ring and dimmer A ring is almost as wide as the planet Mercury'] },
-      { s: 'ox-12-5', sec: 'OpenStax Astronomy 2e 12.5: Planetary Rings', claims: ['The Cassini Division lies between the A and B Rings and was first glimpsed by Cassini in 1675.'], q: ['Between the A and B Rings is a wide gap named the Cassini Division', 'who first glimpsed it through a telescope in 1675'] },
+      { s: 'ox-12-5', sec: 'Astronomy 2e 12.5: Planetary Rings (and Enceladus)', claims: ['The Cassini Division lies between the A and B Rings and was first glimpsed by Cassini in 1675.'], q: ['Between the A and B Rings is a wide gap named the Cassini Division', 'who first glimpsed it through a telescope in 1675'] },
     ],
   },
   {
@@ -460,7 +460,7 @@ export default [
     notes: 'Image record PIA05273 (Opportunity microscopic imager mosaic). Hematite and water from OpenStax 10.5. The credit names institutions. This is the fourth Mars-related record in the pack but on a distinct subject (soil minerals).',
     ev: [
       { s: 'img-nts-0099', sec: 'PIA05273: "Berries" on the Ground', claims: ['The mosaic shows round, blueberry-shaped formations in Martian soil at Meridiani Planum from Opportunity\'s microscopic imager.'], q: ['round, blueberry-shaped formations in the martian soil'] },
-      { s: 'ox-10-5', sec: 'OpenStax Astronomy 2e 10.5: Divergent Planetary Evolution', claims: ['Small hematite-rich spheres, nicknamed "blueberries", formed in watery environments; the rocks also suggested a shallow salty lake.'], q: ['small spheres that were rich in the mineral hematite, which forms only in watery environments', 'suggesting there had been a shallow salty lake in that location'] },
+      { s: 'ox-10-5', sec: 'Astronomy 2e 10.5: Water and Life on Mars', claims: ['Small hematite-rich spheres, nicknamed "blueberries", formed in watery environments; the rocks also suggested a shallow salty lake.'], q: ['small spheres that were rich in the mineral hematite, which forms only in watery environments', 'suggesting there had been a shallow salty lake in that location'] },
     ],
   },
   {

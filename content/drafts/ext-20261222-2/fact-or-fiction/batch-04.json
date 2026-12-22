@@ -1,0 +1,752 @@
+[
+  {
+    "id": "fof-0061",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Jupiter's mass",
+    "explanation": "When the solar system formed, Jupiter took most of the mass the Sun did not. Everything else orbiting the Sun combined adds up to less than half of Jupiter.",
+    "fact": "Jupiter is made of the same main ingredients as a star, hydrogen and helium.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: Jupiter is famous for being big; this shows just how big.",
+      "sources": [
+        {
+          "title": "Jupiter Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Jupiter Facts: Formation",
+          "supportedClaims": [
+            "Jupiter ended up with more than twice the combined material of the other bodies in the solar system and has the same ingredients as a star."
+          ]
+        }
+      ],
+      "notes": "Mass share and star-like ingredients from NASA Jupiter facts. fof-0037 covers why Jupiter is not a star; this record's fact is only about its makeup."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Jupiter holds more than twice as much material as all the other planets, moons and other bodies orbiting the Sun put together.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0062",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "stellar_physics",
+    "answerLabel": "An average star",
+    "explanation": "The Sun looks huge to us because it is so close. Compared with other stars it is ordinary, a yellow dwarf of middling size and brightness.",
+    "fact": "Many solar systems have more than one star.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: our Sun is the only star we see up close, so it is easy to overrate.",
+      "sources": [
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Sun Facts: Size and Distance",
+          "supportedClaims": [
+            "The Sun is only an average star in size; stars up to 100 times larger have been found; many solar systems have more than one star."
+          ]
+        }
+      ],
+      "notes": "Average size, larger stars and multiple-star systems from NASA Sun facts."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Sun is one of the largest stars in the universe.",
+    "isTrue": false,
+    "correctedStatement": "The Sun is only an average-sized star; stars up to 100 times larger have been found."
+  },
+  {
+    "id": "fof-0063",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "solar",
+    "answerLabel": "Size of the Sun",
+    "explanation": "About 100 Earths could sit side by side across the Sun's face. Even giant Jupiter is only about a tenth of the Sun's width.",
+    "fact": "The Sun is about 10 times wider than Jupiter, the biggest planet.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a simple size comparison with a round number.",
+      "sources": [
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Sun Facts: 10 things",
+          "supportedClaims": [
+            "The Sun is about 100 times wider than Earth and about 10 times wider than Jupiter."
+          ]
+        }
+      ],
+      "notes": "Width comparisons from NASA Sun facts (\"10 things\")."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Sun is about 100 times wider than Earth.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0064",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "The largest moon",
+    "explanation": "Our Moon is big compared with Earth, but several moons of the giant planets are larger. Ganymede tops the list.",
+    "fact": "Ganymede is bigger than both the planet Mercury and the dwarf planet Pluto.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: our Moon is the one we know, so people often assume it is the biggest.",
+      "sources": [
+        {
+          "title": "Ganymede",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+          "accessedOn": "2026-12-21",
+          "section": "Ganymede overview",
+          "supportedClaims": [
+            "Ganymede is the largest moon in the solar system, bigger than Mercury and Pluto."
+          ]
+        }
+      ],
+      "notes": "Largest moon and size comparisons from NASA Ganymede. nts-0068 (Ganymede) uses its magnetic field as the fact, not its size."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Earth's Moon is the largest moon in the solar system.",
+    "isTrue": false,
+    "correctedStatement": "Jupiter's moon Ganymede is the largest moon in the solar system; it is even bigger than the planet Mercury."
+  },
+  {
+    "id": "fof-0065",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "exploration",
+    "answerLabel": "Landing on Titan",
+    "explanation": "The Cassini spacecraft carried a lander called Huygens to Saturn. In 2005 Huygens parachuted through Titan's thick haze and landed on its surface.",
+    "fact": "Cassini found methane rivers flowing to a methane sea on Titan.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a landing so far away sounds unlikely, but it happened.",
+      "sources": [
+        {
+          "title": "12.2 The Galilean Moons of Jupiter - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/12-2-the-galilean-moons-of-jupiter",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 12.2: The Galilean Moons of Jupiter",
+          "supportedClaims": [
+            "The Cassini spacecraft and its Huygens probe, which landed on Titan's surface, returned information beginning in 2004."
+          ]
+        },
+        {
+          "title": "Cassini-Huygens - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mission/cassini/",
+          "accessedOn": "2026-12-21",
+          "section": "Cassini-Huygens",
+          "supportedClaims": [
+            "Cassini revealed a world where methane rivers run to a methane sea."
+          ]
+        }
+      ],
+      "notes": "Huygens landing from OpenStax 12.2 (information \"beginning in 2004\", the landing itself in January 2005 is general background). Methane rivers and sea from NASA Cassini."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "A space probe has landed on Saturn's moon Titan.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0066",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "galaxies",
+    "answerLabel": "One galaxy among many",
+    "explanation": "For a long time people thought our galaxy was the whole universe. We now know that the visible universe holds hundreds of billions of galaxies.",
+    "fact": "The largest galaxies hold trillions of stars and can span more than a million light-years.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a basic fact about our place in the universe.",
+      "sources": [
+        {
+          "title": "28.4 The Challenge of Dark Matter - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 28.4: The Challenge of Dark Matter",
+          "supportedClaims": [
+            "The universe holds trillions of stars in hundreds of billions of galaxies."
+          ]
+        },
+        {
+          "title": "Galaxies - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/galaxies/",
+          "accessedOn": "2026-12-21",
+          "section": "Galaxy Basics",
+          "supportedClaims": [
+            "The largest galaxies contain trillions of stars and can be more than a million light-years across."
+          ]
+        }
+      ],
+      "notes": "Number of galaxies from OpenStax 28.4; galaxy sizes from NASA Galaxies."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Milky Way is the only galaxy in the universe.",
+    "isTrue": false,
+    "correctedStatement": "The Milky Way is just one of hundreds of billions of galaxies."
+  },
+  {
+    "id": "fof-0067",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "compact_objects",
+    "answerLabel": "Where black holes are found",
+    "explanation": "When a star many times the Sun's mass runs out of fuel, its core can collapse and leave a black hole behind. These stellar-mass black holes are scattered through galaxies like ours.",
+    "fact": "A star needs more than about eight times the Sun's mass to end its life as a supernova.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: famous black hole images show galaxy centers, which hides the more common kind.",
+      "sources": [
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Hole Types: Stellar",
+          "supportedClaims": [
+            "Astronomers divide black holes into stellar-mass, supermassive and intermediate-mass; a star with more than eight times the Sun's mass ends as a supernova, leaving a neutron star or black hole."
+          ]
+        },
+        {
+          "title": "Black Holes - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Holes: 10 things",
+          "supportedClaims": [
+            "One type of black hole is born when massive stars run out of fuel and explode in supernovae."
+          ]
+        }
+      ],
+      "notes": "Stellar black hole formation and the eight-solar-mass threshold from NASA Black Hole Types; supernova origin from NASA Black Holes."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Black holes exist only at the centers of galaxies.",
+    "isTrue": false,
+    "correctedStatement": "Supermassive black holes sit at galaxy centers, but smaller stellar-mass black holes form when massive stars die, and they can be found throughout a galaxy."
+  },
+  {
+    "id": "fof-0068",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Made of star stuff",
+    "explanation": "Stars build heavier elements such as carbon and oxygen and spread them into space when they die. New stars, planets and eventually people formed from that enriched material.",
+    "fact": "Stars form from clouds of gas and dust, and at the end of their lives they return part of their gas to space for future stars.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: it sounds poetic, but it is a direct result of how stars work.",
+      "sources": [
+        {
+          "title": "30.1 The Cosmic Context for Life - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/30-1-the-cosmic-context-for-life",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 30.1: The Cosmic Context for Life",
+          "supportedClaims": [
+            "Humans, like most of Earth, are composed of atoms that were forged in earlier generations of stars."
+          ]
+        },
+        {
+          "title": "22.4 Further Evolution of Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/22-4-further-evolution-of-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 22.4: Further Evolution of Stars",
+          "supportedClaims": [
+            "Stars form from vast clouds of gas and dust and return part of their gas to galactic reservoirs as they die."
+          ]
+        }
+      ],
+      "notes": "Atoms forged in earlier stars from OpenStax 30.1; cosmic recycling from OpenStax 22.4."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Many of the atoms in your body were made inside earlier generations of stars.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0069",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Mass of the asteroid belt",
+    "explanation": "There are many asteroids, but most are small. Added up, they would make an object smaller than our Moon, nowhere near the size of Earth.",
+    "fact": "Asteroids are rocky leftovers from the formation of the solar system about 4.6 billion years ago.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the sheer number of asteroids makes their total mass easy to overestimate.",
+      "sources": [
+        {
+          "title": "Asteroids",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/asteroids/",
+          "accessedOn": "2026-12-21",
+          "section": "Asteroids: Introduction",
+          "supportedClaims": [
+            "Asteroids are rocky remnants from the solar system's formation about 4.6 billion years ago; their total mass is less than that of Earth's Moon."
+          ]
+        }
+      ],
+      "notes": "Total mass and origin from NASA Asteroids. The size range is ss-0014's fact, so it is not used."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "All the asteroids together hold more mass than planet Earth.",
+    "isTrue": false,
+    "correctedStatement": "The total mass of all the asteroids combined is less than that of Earth's Moon."
+  },
+  {
+    "id": "fof-0070",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Finding exoplanets",
+    "explanation": "Planets are tiny and faint next to their bright stars, so photographing them is very hard. Instead astronomers spot the dip in starlight when a planet crosses its star, or the small wobble a planet's pull gives its star.",
+    "fact": "The first exoplanet around a Sun-like star was found in 1995.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: news images of exoplanets are usually artists' concepts, which gives the wrong impression.",
+      "sources": [
+        {
+          "title": "What’s a transit? - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/exoplanets/whats-a-transit/",
+          "accessedOn": "2026-12-21",
+          "section": "What's a transit?",
+          "supportedClaims": [
+            "Most known exoplanets have been discovered using the transit method, without directly seeing the planet."
+          ]
+        },
+        {
+          "title": "21.4 Planets beyond the Solar System: Search and Discovery - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/21-4-planets-beyond-the-solar-system-search-and-discovery",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 21.4: Planets beyond the Solar System: Search and Discovery",
+          "supportedClaims": [
+            "Instead of direct images, astronomers relied on indirect observations; the first exoplanet around a main-sequence star was found in 1995."
+          ]
+        }
+      ],
+      "notes": "Transit method share from NASA \"What's a transit?\"; indirect methods and the 1995 discovery from OpenStax 21.4."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Most planets around other stars were found by taking pictures of them directly.",
+    "isTrue": false,
+    "correctedStatement": "Most known exoplanets were found indirectly, mainly by the transit method: watching a star dim slightly as a planet passes in front of it."
+  },
+  {
+    "id": "fof-0071",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Mercury's long day",
+    "explanation": "Mercury spins slowly while racing around the Sun. One full day-night cycle takes 176 Earth days, while one orbit takes only 88, so a Mercury day lasts about two Mercury years.",
+    "fact": "From some places on Mercury, the Sun appears to rise briefly, set, and rise again.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: we expect a day to be much shorter than a year, as it is on Earth.",
+      "sources": [
+        {
+          "title": "Mercury: Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mercury/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mercury Facts: Orbit and Rotation",
+          "supportedClaims": [
+            "One Mercury solar day equals 176 Earth days, just over two Mercury years; from some places the Sun rises briefly, sets and rises again."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: orbital period",
+          "supportedClaims": [
+            "Mercury's year is 88 Earth days."
+          ]
+        }
+      ],
+      "notes": "Solar day, double sunrise and orbit from NASA Mercury facts; 88-day year from NASA glossary."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "On Mercury, one full day from sunrise to sunrise lasts longer than its year.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0072",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Location of the Kuiper Belt",
+    "explanation": "The asteroid belt holds rocky bodies between Mars and Jupiter. Far beyond Neptune lies the Kuiper Belt, full of icy worlds, including Pluto.",
+    "fact": "Pluto and Arrokoth, both visited by New Horizons, are Kuiper Belt objects.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: both are \"belts\" of small bodies, so they are easily confused.",
+      "sources": [
+        {
+          "title": "Kuiper Belt",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/kuiper-belt/",
+          "accessedOn": "2026-12-21",
+          "section": "The Kuiper Belt",
+          "supportedClaims": [
+            "The Kuiper Belt is a doughnut-shaped region of icy objects beyond Neptune's orbit, home to Pluto and Arrokoth, both visited by New Horizons."
+          ]
+        }
+      ],
+      "notes": "Kuiper Belt location, shape and members from NASA Kuiper Belt."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Kuiper Belt is another name for the asteroid belt between Mars and Jupiter.",
+    "isTrue": false,
+    "correctedStatement": "The Kuiper Belt is a separate, doughnut-shaped region of icy bodies beyond the orbit of Neptune."
+  },
+  {
+    "id": "fof-0073",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Pluto's size",
+    "explanation": "Pluto is only about two-thirds as wide as our Moon. Because it is also less dense, it has only about one-sixth of the Moon's mass.",
+    "fact": "Pluto probably has a rocky core surrounded by a mantle of water ice.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: Pluto was called a planet for decades, so people expect it to be bigger than a moon.",
+      "sources": [
+        {
+          "title": "Pluto: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Pluto Facts: Structure",
+          "supportedClaims": [
+            "Pluto is about two-thirds the diameter of Earth's Moon, with about one-sixth its mass, and probably has a rocky core and water-ice mantle."
+          ]
+        }
+      ],
+      "notes": "Diameter, mass and structure from NASA Pluto facts."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Pluto is smaller than Earth's Moon.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0074",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "Space weather",
+    "explanation": "Eruptions on the Sun send out charged particles and magnetic fields. When they hit Earth, they can upset satellite orbits, scramble signals and stress power grids.",
+    "fact": "Disruptions to GPS caused by solar eruptions have occasionally led aviation authorities to restrict flights.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the Sun seems too far away to affect our gadgets.",
+      "sources": [
+        {
+          "title": "15.4 Space Weather - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/15-4-space-weather",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 15.4: Space Weather",
+          "supportedClaims": [
+            "CMEs can change satellite orbits and distort their signals enough to reduce GPS accuracy, occasionally forcing the FAA to restrict flights."
+          ]
+        }
+      ],
+      "notes": "CME effects on satellites and GPS and flight restrictions from OpenStax 15.4."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Storms on the Sun have no effect on technology here on Earth.",
+    "isTrue": false,
+    "correctedStatement": "Solar storms such as coronal mass ejections can disturb satellites and even reduce the accuracy of GPS positions."
+  },
+  {
+    "id": "fof-0075",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Where stars are born",
+    "explanation": "Inside dark clouds of gas and dust, gravity pulls clumps of material together. As a clump collapses it heats up until fusion starts and a star is born.",
+    "fact": "About half the time a collapsing protostar ends up in a binary or multiple star system.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: a basic idea of star birth, without technical detail.",
+      "sources": [
+        {
+          "title": "30.2 Astrobiology - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/30-2-astrobiology",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 30.2: Astrobiology",
+          "supportedClaims": [
+            "New stars form from the reservoir of gas and dust in interstellar clouds."
+          ]
+        },
+        {
+          "title": "14.4 Comparison with Other Planetary Systems - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/14-4-comparison-with-other-planetary-systems",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 14.4: Comparison with Other Planetary Systems",
+          "supportedClaims": [
+            "Roughly half the time a protostar fragments or is bound to other protostars, forming a binary or multiple star system."
+          ]
+        }
+      ],
+      "notes": "Star formation in clouds from OpenStax 30.2 (Scorpius cloud caption); binaries from OpenStax 14.4."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "New stars form inside cold, dense clouds of gas and dust.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0076",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "Fast-spinning pulsars",
+    "explanation": "A pulsar is a spinning neutron star that sweeps beams of radiation across space like a lighthouse. Some in binary systems have been spun up by material from a companion to more than 500 turns per second.",
+    "fact": "The Crab Nebula's pulsar sends out pulses 30 times each second with extreme regularity.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: the speed seems impossible for an object more massive than the Sun.",
+      "sources": [
+        {
+          "title": "23.5 The Evolution of Binary Star Systems - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-5-the-evolution-of-binary-star-systems",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.5: The Evolution of Binary Star Systems",
+          "supportedClaims": [
+            "Pulsars in binary systems have been found spinning more than 500 times per second."
+          ]
+        },
+        {
+          "title": "23.4 Pulsars and the Discovery of Neutron Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-4-pulsars-and-the-discovery-of-neutron-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.4: Pulsars and the Discovery of Neutron Stars",
+          "supportedClaims": [
+            "The Crab Nebula pulsar's energy arrives in sharp bursts 30 times each second."
+          ]
+        },
+        {
+          "title": "Neutron Stars - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+          "accessedOn": "2026-12-21",
+          "section": "Neutron Stars",
+          "supportedClaims": [
+            "Neutron stars are about 20 kilometers across, with the mass of a sun squeezed into a city-sized object."
+          ]
+        }
+      ],
+      "notes": "Millisecond pulsars from OpenStax 23.5; the Crab pulsar rate from OpenStax 23.4. Spin-up by a companion is general background in the explanation."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Some pulsars spin more than 500 times every second.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0077",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "cosmology",
+    "answerLabel": "What expansion stretches",
+    "explanation": "Expansion stretches the space between groups of galaxies. Galaxies and clusters are held together by their own gravity, so they stay the same size while the gaps between them grow.",
+    "fact": "The empty voids between filaments of galaxies grow larger as space stretches.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: \"the universe is expanding\" makes many people think everything in it is growing.",
+      "sources": [
+        {
+          "title": "28.3 The Distribution of Galaxies in Space - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 28.3: The Distribution of Galaxies in Space",
+          "supportedClaims": [
+            "Galaxies and clusters of galaxies are held together by gravity and do not expand as the universe does, while voids grow larger."
+          ]
+        },
+        {
+          "title": "26.5 The Expanding Universe - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 26.5: The Expanding Universe",
+          "supportedClaims": [
+            "The universe has no boundaries, edges or center."
+          ]
+        }
+      ],
+      "notes": "Bound structures not expanding and growing voids from OpenStax 28.3."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "As the universe expands, galaxies and clusters of galaxies do not expand along with it.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0078",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Type Ia supernovae",
+    "explanation": "A white dwarf in a close pair can pull material from its companion. If it grows past a critical mass, it blows apart completely in a type Ia supernova.",
+    "fact": "Type Ia supernovae shine with very similar peak brightness, so astronomers use them as \"standard bulbs\" to measure great distances.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: \"supernova\" usually brings massive stars to mind, but this type has a different origin.",
+      "sources": [
+        {
+          "title": "23.5 The Evolution of Binary Star Systems - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-5-the-evolution-of-binary-star-systems",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.5: The Evolution of Binary Star Systems",
+          "supportedClaims": [
+            "A white dwarf exceeding the Chandrasekhar limit can produce a type Ia supernova, which is brighter than core-collapse supernovae and serves as a standard bulb."
+          ]
+        },
+        {
+          "title": "17.1 The Brightness of Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/17-1-the-brightness-of-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 17.1: The Brightness of Stars",
+          "supportedClaims": [
+            "If objects had the same light output, like standard bulbs, their apparent brightness would reveal their distance."
+          ]
+        }
+      ],
+      "notes": "White dwarf origin past the Chandrasekhar limit, greater brightness and standard bulbs from OpenStax 23.5."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Type Ia supernovae happen when a very massive star's core collapses at the end of its life.",
+    "isTrue": false,
+    "correctedStatement": "Type Ia supernovae are explosions of white dwarfs that pass a critical mass limit, and they are brighter than core-collapse supernovae."
+  },
+  {
+    "id": "fof-0079",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "Detecting gravitational waves",
+    "explanation": "Starlight bending around the Sun tested Einstein's theory in 1919, but that is not gravitational waves. LIGO measures tiny stretches of space between mirrors kilometers apart, caused by waves passing through Earth.",
+    "fact": "Each LIGO station has two 4-kilometer-long vacuum pipes arranged in an L shape.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: two famous tests of Einstein's ideas are easy to mix up.",
+      "sources": [
+        {
+          "title": "23.6 The Mystery of the Gamma-Ray Bursts - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-6-the-mystery-of-the-gamma-ray-bursts",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.6: The Mystery of the Gamma-Ray Bursts",
+          "supportedClaims": [
+            "Gravitational wave astronomy became feasible only in 2015, and the first events came from merging black holes."
+          ]
+        },
+        {
+          "title": "24.7 Gravitational Wave Astronomy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 24.7: Gravitational Wave Astronomy",
+          "supportedClaims": [
+            "Each LIGO station has two 4-kilometer vacuum pipes in an L-shape with mirrors and laser light."
+          ]
+        }
+      ],
+      "notes": "First detection in 2015, black hole mergers from OpenStax 23.6; LIGO design from OpenStax 24.7. The 1919 light-bending test is general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Gravitational waves were first detected by noticing starlight bending around the Sun.",
+    "isTrue": false,
+    "correctedStatement": "Gravitational waves were first detected in 2015 by the LIGO observatories, which use lasers and mirrors in long vacuum pipes; the first events came from merging black holes."
+  },
+  {
+    "id": "fof-0080",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "astrobiology",
+    "answerLabel": "Planets are common",
+    "explanation": "Since the first discoveries in the 1990s, searches have turned up planets around many kinds of stars. The evidence now suggests planets are the rule, not the exception.",
+    "fact": "Planets usually reveal themselves indirectly, by a slight wobble of their star or by dimming its light when they pass in front.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: for most of history, no one knew whether other stars had planets at all.",
+      "sources": [
+        {
+          "title": "21.4 Planets beyond the Solar System: Search and Discovery - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/21-4-planets-beyond-the-solar-system-search-and-discovery",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 21.4: Planets beyond the Solar System: Search and Discovery",
+          "supportedClaims": [
+            "Today we know that most stars form with planets; planets cause a wobble in their star or dim its light during transits."
+          ]
+        },
+        {
+          "title": "What is an exoplanet? - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/exoplanets/what-is-an-exoplanet/",
+          "accessedOn": "2026-12-21",
+          "section": "What is an exoplanet?",
+          "supportedClaims": [
+            "Exoplanets come in a wide variety of sizes, from gas giants larger than Jupiter to rocky planets about the size of Earth or Mars."
+          ]
+        }
+      ],
+      "notes": "Most stars form with planets and indirect methods from OpenStax 21.4."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Astronomers now think most stars form with planets.",
+    "isTrue": true,
+    "correctedStatement": null
+  }
+]

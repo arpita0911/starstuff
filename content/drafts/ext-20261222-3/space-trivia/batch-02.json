@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "et-0021",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Earth's spin axis is tilted",
+    "explanation": "Earth's spin axis is not straight up and down compared with its orbit. As Earth travels around the Sun, first one hemisphere and then the other leans toward the Sun, getting more direct sunlight and longer days.",
+    "fact": "Mars also has seasons, because its spin axis is tilted too.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a familiar topic with the classic distance misconception as a distractor.",
+      "sources": [
+        {
+          "title": "11.2 The Giant Planets - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/11-2-the-giant-planets",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 11.2: The Giant Planets",
+          "supportedClaims": [
+            "Earth and Mars have seasons because their spin axes are tilted relative to the orbital plane, so one hemisphere or the other leans toward the Sun."
+          ]
+        }
+      ],
+      "notes": "Tilt as the cause of seasons on Earth and Mars from OpenStax 11.2. Opposite seasons in the two hemispheres are general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "What is the main reason Earth has summer and winter?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Earth's spin axis is tilted"
+      },
+      {
+        "id": "b",
+        "text": "Earth is much closer to the Sun in summer"
+      },
+      {
+        "id": "c",
+        "text": "The Sun gives off more energy in summer"
+      },
+      {
+        "id": "d",
+        "text": "The Moon blocks some sunlight in winter"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: because the axis is tilted, each hemisphere leans toward the Sun for part of the year and away for the rest.",
+      "b": "Tempting, but Earth's distance from the Sun changes only slightly, and the two hemispheres have opposite seasons at the same time.",
+      "c": "The Sun's output stays nearly steady through the year; it does not switch between summer and winter levels.",
+      "d": "The Moon is far too small to shade Earth for a whole season."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0022",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Air scatters blue light the most",
+    "explanation": "Sunlight contains every color. Tiny air molecules scatter blue light far more efficiently than red, so blue light bounces around the sky and reaches our eyes from every direction.",
+    "fact": "The setting Sun looks red because its light crosses so much air that most of the blue is scattered away.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: an everyday question with a well-known wrong answer (ocean reflection).",
+      "sources": [
+        {
+          "title": "20.3 Cosmic Dust - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/20-3-cosmic-dust",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 20.3: Cosmic Dust",
+          "supportedClaims": [
+            "Scattering of sunlight by air molecules makes the sky blue; red light is less likely to be scattered, so the Sun looks red near the horizon."
+          ]
+        }
+      ],
+      "notes": "Blue scattering and red sunsets from OpenStax 20.3; blue sky as scattered sunlight also in OpenStax 17.2."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why is the daytime sky blue?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The sky reflects the blue of the oceans"
+      },
+      {
+        "id": "b",
+        "text": "Air scatters blue light the most"
+      },
+      {
+        "id": "c",
+        "text": "The Sun gives off mostly blue light"
+      },
+      {
+        "id": "d",
+        "text": "Air is a blue-colored gas"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "A popular idea, but the sky is blue over deserts and far inland too.",
+      "b": "Correct: air molecules scatter blue sunlight much more than red, spreading blue light across the whole sky.",
+      "c": "Sunlight contains all colors; the blue is picked out by scattering in the air.",
+      "d": "The gases in air are transparent; the color comes from scattered sunlight, not from the gas itself."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0023",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "It spins once each time it orbits Earth",
+    "explanation": "The Moon rotates at exactly the same rate that it orbits Earth. This match, called synchronous rotation, keeps the same hemisphere pointed toward us all the time.",
+    "fact": "Calling the Moon's far side the \"dark side\" is misleading: it gets sunlight just like the near side.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a familiar observation with two tempting misconceptions.",
+      "sources": [
+        {
+          "title": "Moon Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth's Moon: Facts",
+          "supportedClaims": [
+            "The Moon rotates at the same rate it revolves around Earth, so the same hemisphere always faces Earth; calling the far side the dark side is misleading since different parts are lit at different times."
+          ]
+        }
+      ],
+      "notes": "Synchronous rotation and the misleading \"dark side\" label from NASA Moon facts."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why do we always see the same side of the Moon from Earth?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Moon does not spin at all"
+      },
+      {
+        "id": "b",
+        "text": "The far side is always in darkness"
+      },
+      {
+        "id": "c",
+        "text": "It spins once each time it orbits Earth"
+      },
+      {
+        "id": "d",
+        "text": "Earth's shadow hides the other side"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "A common guess, but a Moon that did not spin would show us all its sides during each orbit.",
+      "b": "The far side gets just as much sunlight as the near side over a month; we simply never face it.",
+      "c": "Correct: the Moon turns once on its axis in the same time it takes to orbit Earth, so one hemisphere always faces us.",
+      "d": "Earth's shadow touches the Moon only during lunar eclipses."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0024",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Sunlight and the solar wind push it outward",
+    "explanation": "Gas and dust released from the comet are pushed outward by sunlight and by the solar wind. So the tail always streams away from the Sun, whichever way the comet is moving.",
+    "fact": "Isaac Newton suggested that a push from sunlight forms comet tails, an idea close to the modern view.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the smoke-trail picture is intuitive but wrong.",
+      "sources": [
+        {
+          "title": "13.3 The “Long-Haired” Comets - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.3: The \"Long-Haired\" Comets",
+          "supportedClaims": [
+            "Comet tails always point away from the Sun, not back along the orbit; Newton proposed they form by a repulsive force of sunlight."
+          ]
+        },
+        {
+          "title": "Comets",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/comets/",
+          "accessedOn": "2026-12-21",
+          "section": "Comets",
+          "supportedClaims": [
+            "The dust and gases form a tail that stretches away from the Sun for millions of miles."
+          ]
+        }
+      ],
+      "notes": "Tails point away from the Sun and Newton's idea from OpenStax 13.3; tail length from NASA Comets. The solar wind's role is covered in OpenStax 13.3."
+    },
+    "gameId": "space_trivia",
+    "prompt": "A comet's tail always points away from the Sun, even when the comet is heading outward. Why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The tail is left behind like a trail of smoke"
+      },
+      {
+        "id": "b",
+        "text": "The planets' gravity pulls the tail outward"
+      },
+      {
+        "id": "c",
+        "text": "The comet is spinning very fast"
+      },
+      {
+        "id": "d",
+        "text": "Sunlight and the solar wind push it outward"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Tempting, but a trailing tail would point back along the comet's path, which it does not.",
+      "b": "The planets are far too distant to steer a comet's tail.",
+      "c": "A comet's spin does not set the tail's direction.",
+      "d": "Correct: the pressure of sunlight and the stream of particles from the Sun blow the tail material away from the Sun."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0025",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Its thick air traps heat",
+    "explanation": "Venus's dense atmosphere lets sunlight in but traps the heat that the surface gives off. This runaway greenhouse effect keeps the surface hotter than Mercury's sunlit side.",
+    "fact": "Venus's surface is about 872 degrees Fahrenheit, hot enough to melt lead.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: it breaks the simple rule that closer means hotter.",
+      "sources": [
+        {
+          "title": "Venus: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/venus/venus-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Venus Facts",
+          "supportedClaims": [
+            "Venus's thick atmosphere traps heat in a runaway greenhouse effect, making it the hottest planet, hot enough to melt lead, about 872°F."
+          ]
+        }
+      ],
+      "notes": "Runaway greenhouse and temperature from NASA Venus facts; the runaway process is explained in OpenStax 10.3. Cloud makeup and slow spin are general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Venus is farther from the Sun than Mercury, yet Venus is the hottest planet. Why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its thick air traps heat"
+      },
+      {
+        "id": "b",
+        "text": "It has more active volcanoes than any planet"
+      },
+      {
+        "id": "c",
+        "text": "It spins so fast that friction heats it"
+      },
+      {
+        "id": "d",
+        "text": "Its clouds are made of burning gas"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: Venus's thick carbon dioxide atmosphere traps heat in a runaway greenhouse effect.",
+      "b": "Venus has volcanoes, but they are not what keeps its whole surface so hot.",
+      "c": "Venus actually spins very slowly, and spinning does not heat a planet.",
+      "d": "Venus's clouds are not burning; they are droplets that reflect sunlight."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0026",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Earth passes through a comet's dusty trail",
+    "explanation": "A comet leaves a trail of dust along its orbit. Earth crosses that trail at the same point in its own orbit each year, so the shower comes back on about the same dates.",
+    "fact": "Meteor showers are usually named after the star or constellation where the meteors seem to come from.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: connects a yearly event to Earth's orbit.",
+      "sources": [
+        {
+          "title": "Meteors and Meteorites - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+          "accessedOn": "2026-12-21",
+          "section": "Meteors and Meteorites: Meteor Showers",
+          "supportedClaims": [
+            "Meteor showers occur at regular intervals as Earth passes through the dusty trail of a comet or asteroid, and are usually named for a nearby star or constellation."
+          ]
+        }
+      ],
+      "notes": "Debris trails and shower naming from NASA Meteors and Meteorites."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why do meteor showers return around the same dates every year?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Comets fall toward Earth on a fixed schedule"
+      },
+      {
+        "id": "b",
+        "text": "Earth passes through a comet's dusty trail"
+      },
+      {
+        "id": "c",
+        "text": "Meteors are released by the Moon each month"
+      },
+      {
+        "id": "d",
+        "text": "Seasonal weather makes meteors easier to see"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Comets themselves do not fall on Earth during showers; only tiny bits of their dust do.",
+      "b": "Correct: each year Earth crosses the same trail of debris left along a comet's orbit.",
+      "c": "The Moon does not release meteors.",
+      "d": "Weather affects viewing, but it does not create the yearly showers."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0027",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "How hot its surface is",
+    "explanation": "A star's color is set by its surface temperature. Hot stars shine bluish white, while cooler stars glow orange or red.",
+    "fact": "Red dwarfs are the least massive and least luminous stars, but they are also the most numerous.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: everyday experience links red to hot, the opposite of stars.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: wavelength; dwarf star",
+          "supportedClaims": [
+            "A star's color is determined by its temperature, with the hottest stars emitting more blue light; red dwarfs are the least massive, least luminous and most numerous stars."
+          ]
+        }
+      ],
+      "notes": "Color and temperature and the red dwarf fact from the NASA glossary."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Some stars look bluish and others reddish. What does a star's color mainly tell astronomers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "How far away the star is"
+      },
+      {
+        "id": "b",
+        "text": "How old the star is"
+      },
+      {
+        "id": "c",
+        "text": "How hot its surface is"
+      },
+      {
+        "id": "d",
+        "text": "Which way the star is moving"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Distance changes how bright a star looks, not its basic color.",
+      "b": "Age can matter indirectly, but color is a direct measure of surface temperature.",
+      "c": "Correct: the hottest stars give off more blue light and the coolest more red light.",
+      "d": "Motion shifts spectral lines only slightly; it does not make a star look blue or red to the eye."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0028",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "The Sun's bright surface outshines it",
+    "explanation": "The corona gives off about half as much light as the full moon, which is tiny compared with the Sun's surface. Like city lights hiding the stars, the bright surface hides the corona until the Moon blocks it.",
+    "fact": "The corona stretches millions of kilometers above the Sun's visible surface.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the answer needs the idea of contrast rather than a change in the corona.",
+      "sources": [
+        {
+          "title": "15.1 The Structure and Composition of the Sun - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/15-1-the-structure-and-composition-of-the-sun",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 15.1: The Structure and Composition of the Sun",
+          "supportedClaims": [
+            "The corona extends millions of kilometers and emits about half as much light as the full moon; we do not see it until an eclipse because of the brilliance of the photosphere."
+          ]
+        }
+      ],
+      "notes": "Corona visibility, brightness and extent from OpenStax 15.1."
+    },
+    "gameId": "space_trivia",
+    "prompt": "The Sun's glowing outer atmosphere, the corona, is usually invisible from Earth. Why can we see it during a total solar eclipse?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The eclipse heats the corona until it glows"
+      },
+      {
+        "id": "b",
+        "text": "The Moon reflects extra light onto the corona"
+      },
+      {
+        "id": "c",
+        "text": "The corona only exists during eclipses"
+      },
+      {
+        "id": "d",
+        "text": "The Sun's bright surface outshines it"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "The corona is always hot and glowing; an eclipse does not change its temperature.",
+      "b": "The Moon is dark during a solar eclipse; it blocks light rather than adding it.",
+      "c": "The corona is always there, stretching millions of kilometers into space.",
+      "d": "Correct: normally the Sun's brilliant surface drowns out the faint corona; when the Moon covers that surface, the corona shows."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0029",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Its spectral lines shift toward the blue",
+    "explanation": "This is the Doppler effect. Lines in a star's spectrum shift toward the blue end if the star approaches and toward the red end if it recedes. The bigger the shift, the faster the motion.",
+    "fact": "Motion along our line of sight to a star is called radial velocity.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the red/blue swap is an easy mix-up.",
+      "sources": [
+        {
+          "title": "17.4 Using Spectra to Measure Stellar Radius, Composition, and Motion - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/17-4-using-spectra-to-measure-stellar-radius-composition-and-motion",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 17.4: Using Spectra to Measure Stellar Radius, Composition, and Motion",
+          "supportedClaims": [
+            "Spectral lines shift toward the red if a star moves away and toward the blue if it moves toward us; the greater the shift, the faster; line-of-sight motion is called radial velocity."
+          ]
+        }
+      ],
+      "notes": "Spectral line shifts and radial velocity from OpenStax 17.4; Doppler effect definition from the NASA glossary."
+    },
+    "gameId": "space_trivia",
+    "prompt": "How can astronomers tell that a distant star is moving toward us?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its spectral lines shift toward the blue"
+      },
+      {
+        "id": "b",
+        "text": "It slowly gets bigger in photographs"
+      },
+      {
+        "id": "c",
+        "text": "It twinkles more than other stars"
+      },
+      {
+        "id": "d",
+        "text": "Its spectral lines shift toward the red"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: motion toward us squeezes the light waves, shifting the star's spectral lines toward shorter, bluer wavelengths.",
+      "b": "Stars are so distant that they stay points of light; their size does not visibly change.",
+      "c": "Twinkling comes from Earth's air, not the star's motion.",
+      "d": "This is the sign of a star moving away from us."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0030",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Moving pockets of air bend their light",
+    "explanation": "Starlight passes through Earth's turbulent atmosphere, where small patches of air of different density keep bending it. The star's point of light jumps and flickers. Above the atmosphere, stars do not twinkle.",
+    "fact": "Astronomers call the twinkling of stars scintillation.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the effect is caused near us, not at the star.",
+      "sources": [
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: scintillation",
+          "supportedClaims": [
+            "Scintillation is the twinkling of stars caused by light passing through small-scale fluctuations in air density in Earth's turbulent atmosphere."
+          ]
+        }
+      ],
+      "notes": "Scintillation definition from the NASA glossary. \"No twinkling above the atmosphere\" is general background consistent with that definition."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why do stars twinkle when seen from the ground?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stars flicker as they burn"
+      },
+      {
+        "id": "b",
+        "text": "Moving pockets of air bend their light"
+      },
+      {
+        "id": "c",
+        "text": "Dust between the stars blocks them on and off"
+      },
+      {
+        "id": "d",
+        "text": "Our eyes tire when looking at faint lights"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Stars shine steadily; the flicker is added on the way to us.",
+      "b": "Correct: small, shifting changes in the density of Earth's turbulent air keep bending the starlight.",
+      "c": "Interstellar dust dims starlight, but it does not change fast enough to cause twinkling.",
+      "d": "Twinkling is real and is measured by instruments too."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0031",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Liquid metal moving in its core",
+    "explanation": "Earth's outer core is liquid metal. As it circulates, it creates electric currents, and moving charges produce a magnetic field that reaches out into space.",
+    "fact": "Earth's magnetic field can trap electrons and other charged particles above the atmosphere.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the bar-magnet comparison misleads many people.",
+      "sources": [
+        {
+          "title": "8.1 The Global Perspective - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/8-1-the-global-perspective",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 8.1: The Global Perspective",
+          "supportedClaims": [
+            "Earth's magnetic field is generated by moving material in its liquid metallic core, which sets up a circulating electric current; the field traps small quantities of charged particles."
+          ]
+        }
+      ],
+      "notes": "Field generation and particle trapping from OpenStax 8.1."
+    },
+    "gameId": "space_trivia",
+    "prompt": "What produces Earth's magnetic field?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A giant solid bar magnet inside Earth"
+      },
+      {
+        "id": "b",
+        "text": "Iron-rich rocks in the crust"
+      },
+      {
+        "id": "c",
+        "text": "Liquid metal moving in its core"
+      },
+      {
+        "id": "d",
+        "text": "Electric currents from lightning"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Earth's field looks somewhat like a bar magnet's, but there is no solid magnet inside.",
+      "b": "Some crustal rocks are magnetic, but they are far too weak to make the planet-wide field.",
+      "c": "Correct: circulating liquid metal in the core sets up electric currents that produce the field.",
+      "d": "Lightning is brief and local; it cannot create a steady global field."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0032",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Craters had been erased from much of its surface",
+    "explanation": "Old surfaces pile up craters. Voyager saw that craters were missing from about half of Enceladus, which meant fresh material had covered them recently in geological terms.",
+    "fact": "Saturn's E Ring is constantly resupplied by material from Enceladus.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: uses crater counting as a clock, an idea that takes a step of reasoning.",
+      "sources": [
+        {
+          "title": "12.5 Planetary Rings (and Enceladus) - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/12-5-planetary-rings-and-enceladus",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 12.5: Planetary Rings (and Enceladus)",
+          "supportedClaims": [
+            "Voyager images showed craters erased from about half of Enceladus, indicating geological activity in the past few million years; the E Ring is continually replenished from Enceladus."
+          ]
+        }
+      ],
+      "notes": "Erased craters and E Ring replenishment from OpenStax 12.5."
+    },
+    "gameId": "space_trivia",
+    "prompt": "What early clue from Voyager suggested that Saturn's small moon Enceladus had been geologically active recently?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It glowed red from internal heat"
+      },
+      {
+        "id": "b",
+        "text": "It had a thick, cloudy atmosphere"
+      },
+      {
+        "id": "c",
+        "text": "It was orbiting backward around Saturn"
+      },
+      {
+        "id": "d",
+        "text": "Craters had been erased from much of its surface"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Enceladus is a cold, bright, icy moon; it does not glow red.",
+      "b": "Enceladus has no thick atmosphere.",
+      "c": "Enceladus orbits in the normal direction.",
+      "d": "Correct: about half its surface had lost its craters, a sign that something had resurfaced it in the past few million years."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0033",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "gravity",
+    "answerLabel": "50 pounds",
+    "explanation": "Weight depends on the pull of gravity. With one-sixth of Earth's gravity, the astronaut weighs one-sixth as much: 300 ÷ 6 = 50 pounds. The astronaut's mass does not change.",
+    "fact": "The Moon holds water ice, most concentrated in permanently dark craters near its poles.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: one simple division with all inputs given; distractors catch subtracting, multiplying or assuming zero gravity.",
+      "sources": [
+        {
+          "title": "Moon Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth's Moon: Facts",
+          "supportedClaims": [
+            "Gravity on the Moon's surface is one-sixth of Earth's; the Moon harbors water ice, most concentrated in darkened craters at the poles."
+          ]
+        }
+      ],
+      "notes": "Arithmetic: 300 ÷ 6 = 50 (checked). One-sixth gravity and polar water ice from NASA Moon facts."
+    },
+    "gameId": "space_trivia",
+    "prompt": "An astronaut in a spacesuit weighs 300 pounds on Earth. Gravity on the Moon's surface is one-sixth of Earth's. How much would the suited astronaut weigh on the Moon?",
+    "options": [
+      {
+        "id": "a",
+        "text": "50 pounds"
+      },
+      {
+        "id": "b",
+        "text": "294 pounds"
+      },
+      {
+        "id": "c",
+        "text": "1,800 pounds"
+      },
+      {
+        "id": "d",
+        "text": "0 pounds"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: one-sixth of 300 is 300 ÷ 6 = 50 pounds.",
+      "b": "This subtracts 6 instead of dividing by 6.",
+      "c": "This multiplies by 6; weight on the Moon is less, not more.",
+      "d": "The Moon has gravity, just weaker than Earth's, so weight does not drop to zero."
+    },
+    "calculation": true
+  },
+  {
+    "id": "et-0034",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Gas pressure inside balances gravity",
+    "explanation": "The Sun's hot interior gas pushes outward with great pressure. At each point that push exactly balances the weight of the layers above, a state called hydrostatic equilibrium. If the balance tips, the Sun shrinks or swells slightly until it is restored.",
+    "fact": "If the Sun's pressure were too low, it would contract and build up pressure until the balance returned.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: needs the idea of a balance of forces rather than a solid structure.",
+      "sources": [
+        {
+          "title": "16.3 The Solar Interior: Theory - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/16-3-the-solar-interior-theory",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 16.3: The Solar Interior: Theory",
+          "supportedClaims": [
+            "In a star's interior, gravity is balanced at each point by outward gas pressure; if the pressure were too low, the star would contract and build up pressure."
+          ]
+        }
+      ],
+      "notes": "Hydrostatic equilibrium and self-correction from OpenStax 16.3."
+    },
+    "gameId": "space_trivia",
+    "prompt": "The Sun's enormous gravity pulls all its gas inward. Why doesn't the Sun collapse?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Sun is solid deep inside"
+      },
+      {
+        "id": "b",
+        "text": "Gas pressure inside balances gravity"
+      },
+      {
+        "id": "c",
+        "text": "The planets' gravity pulls it outward"
+      },
+      {
+        "id": "d",
+        "text": "Its fast spin flings material outward"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "The Sun is made of hot gas all the way to the center.",
+      "b": "Correct: at every depth, the outward push of hot gas balances the inward pull of gravity.",
+      "c": "The planets' pull on the Sun is tiny.",
+      "d": "The Sun spins slowly; spin is not what holds it up."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0035",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Measuring radioactive elements in meteorites",
+    "explanation": "Radioactive atoms decay at steady, known rates. By measuring them and their decay products in meteorites, scientists find ages of about 4.5 billion years, as old as anything measured in the solar system.",
+    "fact": "Meteorites include the oldest and most primitive materials scientists can study directly in the laboratory.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: connects radioactive dating with the special value of meteorites.",
+      "sources": [
+        {
+          "title": "14.2 Meteorites: Stones from Heaven - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/14-2-meteorites-stones-from-heaven",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 14.2: Meteorites: Stones from Heaven",
+          "supportedClaims": [
+            "Meteorites include the oldest, most primitive materials available for lab study; radioactive dating gives ages between 4.50 and 4.56 billion years."
+          ]
+        }
+      ],
+      "notes": "Radioactive ages of meteorites and their primitive nature from OpenStax 14.2. Ice-core ranges are general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "How have scientists worked out how long ago the solar system formed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Counting layers of ice at Earth's poles"
+      },
+      {
+        "id": "b",
+        "text": "Measuring how fast the Sun is shrinking"
+      },
+      {
+        "id": "c",
+        "text": "Measuring radioactive elements in meteorites"
+      },
+      {
+        "id": "d",
+        "text": "Timing how long light takes to reach Pluto"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "Ice cores record Earth's climate over hundreds of thousands of years, far too short.",
+      "b": "The Sun is not steadily shrinking in a way that dates the solar system.",
+      "c": "Correct: radioactive elements decay at known rates, and meteorites preserve some of the oldest material in the solar system.",
+      "d": "Light travel time gives a distance, not an age."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0036",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "observation",
+    "answerLabel": "It shifts against distant stars as Earth orbits",
+    "explanation": "This is parallax, the same effect you see when you look at your thumb with one eye and then the other. Using Earth's orbit as a huge baseline, astronomers measure a nearby star's tiny shift against more distant stars and turn the angle into a distance.",
+    "fact": "The smaller a star's parallax shift, the farther away it is.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: several distractors sound like real methods, and the answer requires geometric reasoning.",
+      "sources": [
+        {
+          "title": "19.2 Surveying the Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/19-2-surveying-the-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 19.2: Surveying the Stars",
+          "supportedClaims": [
+            "Seen from opposite sides of Earth's orbit, a nearby star shifts position against more distant stars; the smaller the parallax, the more distant the object."
+          ]
+        },
+        {
+          "title": "Universe glossary - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/glossary/",
+          "accessedOn": "2026-12-21",
+          "section": "Glossary: parallax",
+          "supportedClaims": [
+            "Parallax is half the angle a star appears to move as Earth orbits from one side of the Sun to the other."
+          ]
+        }
+      ],
+      "notes": "Parallax, opposite sides of Earth's orbit, and the smaller-shift rule from OpenStax 19.2; definition also in the NASA glossary. The thumb analogy is general background."
+    },
+    "gameId": "space_trivia",
+    "prompt": "How do astronomers directly measure the distance to a nearby star?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They bounce radar signals off the star"
+      },
+      {
+        "id": "b",
+        "text": "They measure how bright the star looks"
+      },
+      {
+        "id": "c",
+        "text": "They time how long its light takes to arrive"
+      },
+      {
+        "id": "d",
+        "text": "It shifts against distant stars as Earth orbits"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "Radar works for planets and asteroids, but the echoes from stars would be far too faint and slow.",
+      "b": "Brightness alone cannot tell a dim nearby star from a bright faraway one.",
+      "c": "We cannot know when the light left the star, so its travel time cannot be timed.",
+      "d": "Correct: seen from opposite sides of Earth's orbit, a nearby star shifts slightly; the smaller the shift, the farther the star."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0037",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Fusing iron gives off no energy",
+    "explanation": "Stars hold themselves up with energy from fusion. Lighter nuclei release energy as they fuse toward iron, but fusing iron absorbs energy instead. With no energy source left, the core collapses in under a second, triggering a supernova.",
+    "fact": "Before reaching iron, a massive star's core builds heavier and heavier elements, including oxygen, neon, magnesium and silicon.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: requires knowing that fusion gives energy only up to iron.",
+      "sources": [
+        {
+          "title": "Supernovae - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/supernovae1.html",
+          "accessedOn": "2026-12-21",
+          "section": "Supernovae",
+          "supportedClaims": [
+            "When the core is essentially iron it has nothing left to fuse, because fusing iron yields no net energy; the star begins to collapse in less than a second."
+          ]
+        },
+        {
+          "title": "22.5 The Evolution of More Massive Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/22-5-the-evolution-of-more-massive-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 22.5: The Evolution of More Massive Stars",
+          "supportedClaims": [
+            "Oxygen, neon, magnesium and finally silicon build heavier elements; iron is the endpoint, and fusing iron requires energy rather than releasing it."
+          ]
+        }
+      ],
+      "notes": "Iron fusion yielding no net energy and rapid collapse from NASA Imagine the Universe (Supernovae); fusion of iron requiring energy from OpenStax 22.5; fusion sequence up to silicon from OpenStax 22.5."
+    },
+    "gameId": "space_trivia",
+    "prompt": "A massive star's core collapses soon after it fills with iron. Why does iron mark the end?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fusing iron gives off no energy"
+      },
+      {
+        "id": "b",
+        "text": "Iron is too heavy to stay in the core"
+      },
+      {
+        "id": "c",
+        "text": "Iron blocks the star's light from escaping"
+      },
+      {
+        "id": "d",
+        "text": "The star has used up all its gravity"
+      }
+    ],
+    "correctOptionId": "a",
+    "distractorRationales": {
+      "a": "Correct: fusing lighter elements releases energy, but fusing iron uses up energy, so the core loses its support.",
+      "b": "Iron sinks to the center rather than leaving it; its weight is not the issue.",
+      "c": "The problem is energy production in the core, not light being blocked.",
+      "d": "Gravity never runs out; it is the outward support that fails."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0038",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "observation",
+    "answerLabel": "Their pulsing rhythm reveals their true brightness",
+    "explanation": "Henrietta Leavitt found that a Cepheid's period, the time from bright to dim and back, is linked to how much light it truly gives off. Knowing the true brightness and measuring how faint it looks tells astronomers how far away it is.",
+    "fact": "Henrietta Leavitt discovered the link between a Cepheid's period and its luminosity in 1908.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: links a star's rhythm to its true brightness and then to distance, a two-step idea.",
+      "sources": [
+        {
+          "title": "19.3 Variable Stars: One Key to Cosmic Distances - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/19-3-variable-stars-one-key-to-cosmic-distances",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 19.3: Variable Stars: One Key to Cosmic Distances",
+          "supportedClaims": [
+            "The period-luminosity relation was discovered in 1908 by Henrietta Leavitt; cepheids are pulsating variable stars whose light curves give accurate distances."
+          ]
+        },
+        {
+          "title": "What is Dark Energy? Inside Our Accelerating, Expanding Universe - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dark-energy/",
+          "accessedOn": "2026-12-21",
+          "section": "Dark Energy",
+          "supportedClaims": [
+            "All Cepheids with a certain period have the same luminosity; Leavitt's findings made it possible to measure distances to Cepheids in far-off galaxies."
+          ]
+        }
+      ],
+      "notes": "Period-luminosity relation and its use for distances from NASA Dark Energy page and OpenStax 19.3 (Leavitt, 1908)."
+    },
+    "gameId": "space_trivia",
+    "prompt": "Why are Cepheid variable stars so useful for measuring distances to other galaxies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They are always the closest stars in a galaxy"
+      },
+      {
+        "id": "b",
+        "text": "Their pulsing rhythm reveals their true brightness"
+      },
+      {
+        "id": "c",
+        "text": "They give off radio signals that can be timed"
+      },
+      {
+        "id": "d",
+        "text": "They never change in brightness"
+      }
+    ],
+    "correctOptionId": "b",
+    "distractorRationales": {
+      "a": "Cepheids are scattered throughout galaxies; their position is not what makes them useful.",
+      "b": "Correct: a Cepheid's pulsation period tells its true brightness, and comparing that with how bright it looks gives its distance.",
+      "c": "Cepheids are used through their light, not through timed radio signals.",
+      "d": "Cepheids are variable stars: they brighten and dim in a regular cycle."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0039",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "It spins faster as it shrinks",
+    "explanation": "This is conservation of angular momentum. As the cloud pulls its material into a smaller space, it must turn faster, just as a spinning skater speeds up by pulling in her arms. The fast spin also flattens surrounding material into a disk.",
+    "fact": "Disks of material around young stars, formed by this spin-up, can now be seen directly with Hubble and Webb.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: applies a physics principle to star formation.",
+      "sources": [
+        {
+          "title": "21.1 Star Formation - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/21-1-star-formation",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 21.1: Star Formation",
+          "supportedClaims": [
+            "By conservation of angular momentum, a rotating body spins more rapidly as it decreases in size, like a figure skater."
+          ]
+        },
+        {
+          "title": "14.4 Comparison with Other Planetary Systems - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/14-4-comparison-with-other-planetary-systems",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 14.4: Comparison with Other Planetary Systems",
+          "supportedClaims": [
+            "Conservation of angular momentum spins up a collapsing protostar and flattens surrounding material into a disk; Hubble and Webb can observe such structures."
+          ]
+        }
+      ],
+      "notes": "Spin-up and figure skater analogy from OpenStax 21.1; disk flattening and modern observations from OpenStax 14.4."
+    },
+    "gameId": "space_trivia",
+    "prompt": "A slowly turning cloud of gas collapses to form a new star. What happens to its spin as it shrinks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It stops spinning completely"
+      },
+      {
+        "id": "b",
+        "text": "It keeps the same slow spin"
+      },
+      {
+        "id": "c",
+        "text": "It spins faster as it shrinks"
+      },
+      {
+        "id": "d",
+        "text": "It reverses direction"
+      }
+    ],
+    "correctOptionId": "c",
+    "distractorRationales": {
+      "a": "The spin cannot just vanish; it is carried into the smaller object.",
+      "b": "Shrinking does change the spin rate; it does not stay the same.",
+      "c": "Correct: like a figure skater pulling in her arms, the shrinking cloud spins faster and flattens material into a disk.",
+      "d": "Nothing in the collapse reverses the spin."
+    },
+    "calculation": false
+  },
+  {
+    "id": "et-0040",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "gravity",
+    "answerLabel": "Whether the Sun's gravity bends starlight",
+    "explanation": "Einstein's new theory of gravity predicted that starlight skimming past the Sun would be bent. Stars near the Sun can be photographed only during an eclipse, so astronomers compared their positions with photos taken months earlier. The shift confirmed the prediction.",
+    "fact": "The confirmation of light bending in 1919 made Einstein world famous.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: links a historical observation to general relativity.",
+      "sources": [
+        {
+          "title": "24.3 Tests of General Relativity - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 24.3: Tests of General Relativity",
+          "supportedClaims": [
+            "Einstein suggested eclipse photographs could reveal light deflection near the Sun; stars were photographed six months earlier and then during the eclipse."
+          ]
+        },
+        {
+          "title": "16.2 Mass, Energy, and the Theory of Relativity - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/16-2-mass-energy-and-the-theory-of-relativity",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 16.2: Mass, Energy, and the Theory of Relativity",
+          "supportedClaims": [
+            "General relativity was confirmed by measurements of the bending of starlight during a 1919 eclipse, making Einstein world famous."
+          ]
+        }
+      ],
+      "notes": "Method (photos six months earlier, then during eclipse) from OpenStax 24.3; 1919 confirmation and Einstein's fame from OpenStax 16.2."
+    },
+    "gameId": "space_trivia",
+    "prompt": "In 1919, astronomers photographed stars near the Sun during a total solar eclipse. What were they testing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whether the Sun's corona was hotter than its surface"
+      },
+      {
+        "id": "b",
+        "text": "Whether the Moon had an atmosphere"
+      },
+      {
+        "id": "c",
+        "text": "How far away the Sun is"
+      },
+      {
+        "id": "d",
+        "text": "Whether the Sun's gravity bends starlight"
+      }
+    ],
+    "correctOptionId": "d",
+    "distractorRationales": {
+      "a": "The corona's heat was not known or tested this way in 1919.",
+      "b": "The Moon's lack of air was already clear; this was about stars near the Sun.",
+      "c": "The Sun's distance was already known, and star photographs would not measure it.",
+      "d": "Correct: Einstein's general relativity predicted that light passing near the Sun would bend, shifting the stars' apparent positions."
+    },
+    "calculation": false
+  }
+]

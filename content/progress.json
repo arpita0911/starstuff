@@ -1,16 +1,16 @@
 {
-  "lastChecked": "2026-12-22T17:13:08.476Z",
+  "lastChecked": "2026-12-22T18:06:41.497Z",
   "targetsFile": "content/content-targets.json",
   "readiness": {
     "engineering": {
-      "pack": "initial-v1",
+      "pack": "ext-20261222-4",
       "ready": true,
-      "records": 180,
+      "records": 80,
       "rule": "Every game file in the pack assembled from passed batches, validated against its declared counts, media and dictionary gates passed, manifest reviewed."
     },
     "fullBank": {
-      "ready": false,
-      "records": 180,
+      "ready": true,
+      "records": 500,
       "target": 500,
       "rule": "Every game reaches its eventual target in content/content-targets.json."
     }
@@ -129,6 +129,50 @@
           },
           "sha256": "a846d237938398ac04acffbd0b291d4e008a7133f85763a79e01c80090e8f7c7",
           "validatedAt": "2026-12-21T15:21:12.508Z"
+        },
+        "ext-20261222-1": {
+          "file": "content/packs/ext-20261222-1/cosmic-mystery.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:08.848Z"
+        },
+        "ext-20261222-2": {
+          "file": "content/packs/ext-20261222-2/cosmic-mystery.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:13.872Z"
+        },
+        "ext-20261222-3": {
+          "file": "content/packs/ext-20261222-3/cosmic-mystery.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:18.938Z"
+        },
+        "ext-20261222-4": {
+          "file": "content/packs/ext-20261222-4/cosmic-mystery.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:24.032Z"
         }
       },
       "notes": [
@@ -211,10 +255,10 @@
             "medium": 9,
             "hard": 5
           },
-          "sha256": "0cef1b0d20135d1b3d11c4d6305f06c649a95682ae7383ed36e5d5a7b3bbe81a",
+          "sha256": "0e106291147be5c8759781a8c331d571730fb712f0b9c64d1eb8dd79a417d4aa",
           "validation": {
             "result": "passed",
-            "checkedAt": "2026-12-22T17:00:19.531Z",
+            "checkedAt": "2026-12-22T17:27:24.688Z",
             "errors": 0,
             "warnings": 0
           }
@@ -229,10 +273,10 @@
             "medium": 9,
             "hard": 5
           },
-          "sha256": "b4bb7c85e0fb33022d68729e9a5b6cf7bd8b431f9563ccd11f04c7267842681f",
+          "sha256": "2dc122d0a074f424e6506ffca8af7746767f90b2f96075a4dec059608f301e11",
           "validation": {
             "result": "passed",
-            "checkedAt": "2026-12-22T17:12:55.515Z",
+            "checkedAt": "2026-12-22T17:27:28.656Z",
             "errors": 0,
             "warnings": 0
           }
@@ -259,23 +303,57 @@
             "medium": 36,
             "hard": 20
           },
-          "sha256": "fda8e0738990d9a54fdd0cd3e13e8314394b961a797bb55f7c222aae48a2c23c",
-          "validatedAt": "2026-12-22T17:13:08.476Z"
+          "sha256": "ba72562087304cb6ffffc80c941e9ab2694551e4eaad816c2eca35162ef55733",
+          "validatedAt": "2026-12-22T18:06:09.877Z"
+        },
+        "ext-20261222-2": {
+          "file": "content/packs/ext-20261222-2/name-that-space.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:14.859Z"
+        },
+        "ext-20261222-3": {
+          "file": "content/packs/ext-20261222-3/name-that-space.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:19.958Z"
+        },
+        "ext-20261222-4": {
+          "file": "content/packs/ext-20261222-4/name-that-space.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:25.035Z"
         }
       },
       "notes": [
-        "2026-12-21: Batch 1 (nts-0001..nts-0020) drafted, reviewed, validated, assembled into initial-v1 with 20 processed images (media PASS). Image candidates and rights records are in content/drafts/initial-v1/name-that-space/work/image-research.json. Next: batch 2 (nts-0021..nts-0040) in an extension pack; do not reuse the 20 subjects."
+        "2026-12-21: Batch 1 (nts-0001..nts-0020) drafted, reviewed, validated, assembled into initial-v1 with 20 processed images (media PASS). Image candidates and rights records are in content/drafts/initial-v1/name-that-space/work/image-research.json. Next: batch 2 (nts-0021..nts-0040) in an extension pack; do not reuse the 20 subjects.",
+        "2026-12-22: Batches 2-5 (nts-0021..nts-0100) drafted, reviewed, validated and assembled into extension pack ext-20261222-1 with 80 processed images (media PASS; positions 20/20/20/20). Game complete at 100/100 (30/45/25)."
       ]
     },
     "fact_or_fiction": {
-      "status": "in_progress",
+      "status": "complete",
       "eventualTotal": 100,
       "eventualQuotas": {
         "easy": 30,
         "medium": 45,
         "hard": 25
       },
-      "passedRecords": 20,
+      "passedRecords": 100,
       "batches": [
         {
           "batch": 1,
@@ -294,11 +372,81 @@
             "errors": 0,
             "warnings": 0
           }
+        },
+        {
+          "batch": 2,
+          "pack": "ext-20261222-2",
+          "range": "fof-0021..fof-0040",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "f391a0401e1d04a91a2476b0940a3139dbfd7854816e0a4a2178b41267112139",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T17:27:41.666Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 3,
+          "pack": "ext-20261222-2",
+          "range": "fof-0041..fof-0060",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "093747422078efad93b797d7ecc43dae8a447ee1bcde54d21dd501a33eda2a12",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T17:27:45.672Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 4,
+          "pack": "ext-20261222-2",
+          "range": "fof-0061..fof-0080",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "6295e8ea0f6075042a32e825a9e7656b358248be910f012b84520ee750cd5b61",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T17:28:07.900Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 5,
+          "pack": "ext-20261222-2",
+          "range": "fof-0081..fof-0100",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "e360a00412403be9b40dd410983e72a12b645616369e8f5c6ba2259ce9deda04",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T17:31:27.412Z",
+            "errors": 0,
+            "warnings": 0
+          }
         }
       ],
-      "remainingIds": [
-        "fof-0021..fof-0100"
-      ],
+      "remainingIds": [],
       "packFiles": {
         "initial-v1": {
           "file": "content/packs/initial-v1/fact-or-fiction.json",
@@ -310,21 +458,66 @@
           },
           "sha256": "76082282056805f04ededc34dd7c3dad90bdfc8d30b8d9a986ea33abae61b0c9",
           "validatedAt": "2026-12-21T15:27:53.349Z"
+        },
+        "ext-20261222-2": {
+          "file": "content/packs/ext-20261222-2/fact-or-fiction.json",
+          "count": 80,
+          "quotas": {
+            "easy": 24,
+            "medium": 36,
+            "hard": 20
+          },
+          "sha256": "7739f9dad830d8bd0c843862582ccb895e81711a507ea2aceb39a5d243af6f42",
+          "validatedAt": "2026-12-22T18:06:15.988Z"
+        },
+        "ext-20261222-1": {
+          "file": "content/packs/ext-20261222-1/fact-or-fiction.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:10.961Z"
+        },
+        "ext-20261222-3": {
+          "file": "content/packs/ext-20261222-3/fact-or-fiction.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:21.001Z"
+        },
+        "ext-20261222-4": {
+          "file": "content/packs/ext-20261222-4/fact-or-fiction.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:26.090Z"
         }
       },
       "notes": [
-        "2026-12-21: Batch 1 (fof-0001..fof-0020) drafted, reviewed, validated, assembled into initial-v1 (10 true / 10 false). Next: batch 2 uses the even-batch pattern (Easy 3T/3F, Medium 4T/5F, Hard 3T/2F)."
+        "2026-12-21: Batch 1 (fof-0001..fof-0020) drafted, reviewed, validated, assembled into initial-v1 (10 true / 10 false). Next: batch 2 uses the even-batch pattern (Easy 3T/3F, Medium 4T/5F, Hard 3T/2F).",
+        "2026-12-22: Batches 2-5 (fof-0021..fof-0100) drafted, reviewed, validated and assembled into extension pack ext-20261222-2 (40 true / 40 false; game total 50/50). Game complete at 100/100 (30/45/25)."
       ]
     },
     "space_trivia": {
-      "status": "in_progress",
+      "status": "complete",
       "eventualTotal": 100,
       "eventualQuotas": {
         "easy": 30,
         "medium": 45,
         "hard": 25
       },
-      "passedRecords": 20,
+      "passedRecords": 100,
       "batches": [
         {
           "batch": 1,
@@ -343,11 +536,81 @@
             "errors": 0,
             "warnings": 0
           }
+        },
+        {
+          "batch": 2,
+          "pack": "ext-20261222-3",
+          "range": "et-0021..et-0040",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "ae5e446247fec99140baa1d8a3b8a1b7282e0c7fc61e5e4a71b80ae9c01bed75",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T17:43:51.801Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 3,
+          "pack": "ext-20261222-3",
+          "range": "et-0041..et-0060",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "a16e19d30bccc220981670e230b7d54ca542a68d2b440f60547c00e5e5debe17",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T17:48:01.988Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 4,
+          "pack": "ext-20261222-3",
+          "range": "et-0061..et-0080",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "b1a45382ef4dc54fc060d7f24fbb53ce9f091ab035c741380e54c9aa4d9d8a8d",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T17:52:18.760Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 5,
+          "pack": "ext-20261222-3",
+          "range": "et-0081..et-0100",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "8625c9726f67c7d4a80e446efe5a459b135ee018f8a755964d2fadfd1ca364ea",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T17:55:55.195Z",
+            "errors": 0,
+            "warnings": 0
+          }
         }
       ],
-      "remainingIds": [
-        "et-0021..et-0100"
-      ],
+      "remainingIds": [],
       "packFiles": {
         "initial-v1": {
           "file": "content/packs/initial-v1/space-trivia.json",
@@ -359,21 +622,66 @@
           },
           "sha256": "a4d61aefcdae8e572c9b3fbeb9da411e9aa2311024108bce6cdeaab102a3a469",
           "validatedAt": "2026-12-21T15:35:00.413Z"
+        },
+        "ext-20261222-3": {
+          "file": "content/packs/ext-20261222-3/space-trivia.json",
+          "count": 80,
+          "quotas": {
+            "easy": 24,
+            "medium": 36,
+            "hard": 20
+          },
+          "sha256": "e5656c035b3aa67d4ebaaac9569915d8422e43b9678f43dac76dcce9ff9d8d8a",
+          "validatedAt": "2026-12-22T18:06:22.031Z"
+        },
+        "ext-20261222-1": {
+          "file": "content/packs/ext-20261222-1/space-trivia.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:11.909Z"
+        },
+        "ext-20261222-2": {
+          "file": "content/packs/ext-20261222-2/space-trivia.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:16.988Z"
+        },
+        "ext-20261222-4": {
+          "file": "content/packs/ext-20261222-4/space-trivia.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:27.097Z"
         }
       },
       "notes": [
-        "2026-12-21: Batch 1 (et-0001..et-0020) drafted, reviewed, validated, assembled into initial-v1. Calculation: et-0007 (Medium). Next: batch 2 needs one Medium calculation and 5 correct answers per position."
+        "2026-12-21: Batch 1 (et-0001..et-0020) drafted, reviewed, validated, assembled into initial-v1. Calculation: et-0007 (Medium). Next: batch 2 needs one Medium calculation and 5 correct answers per position.",
+        "2026-12-22: Batches 2-5 (et-0021..et-0100) drafted, reviewed, validated and assembled into extension pack ext-20261222-3 (positions 20/20/20/20). Calculations: et-0033, et-0054 (Medium), et-0079, et-0100 (Hard); 5 in total. Game complete at 100/100 (30/45/25)."
       ]
     },
     "starspell": {
-      "status": "in_progress",
+      "status": "complete",
       "eventualTotal": 100,
       "eventualQuotas": {
         "easy": 30,
         "medium": 45,
         "hard": 25
       },
-      "passedRecords": 20,
+      "passedRecords": 100,
       "batches": [
         {
           "batch": 1,
@@ -392,11 +700,81 @@
             "errors": 0,
             "warnings": 0
           }
+        },
+        {
+          "batch": 2,
+          "pack": "ext-20261222-4",
+          "range": "ss-0021..ss-0040",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "a10ae9a63467621395c455c5c7640ba8f896529773ba528e7ee366254d31002b",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T17:59:43.503Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 3,
+          "pack": "ext-20261222-4",
+          "range": "ss-0041..ss-0060",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "7f37d835db1cf55c0412071d1e2da40b24483671af45b99f33ef2ae4c78cf539",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T18:02:02.392Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 4,
+          "pack": "ext-20261222-4",
+          "range": "ss-0061..ss-0080",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "562065faa9fefbd1db466a78f8662848e34af531cd399bad909e664bb3dce376",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T18:03:44.479Z",
+            "errors": 0,
+            "warnings": 0
+          }
+        },
+        {
+          "batch": 5,
+          "pack": "ext-20261222-4",
+          "range": "ss-0081..ss-0100",
+          "count": 20,
+          "quotas": {
+            "easy": 6,
+            "medium": 9,
+            "hard": 5
+          },
+          "sha256": "0a802e4a040792e05b58d55f26f755e8faf31b617e73bea81542ffe5672fa2b1",
+          "validation": {
+            "result": "passed",
+            "checkedAt": "2026-12-22T18:05:25.849Z",
+            "errors": 0,
+            "warnings": 0
+          }
         }
       ],
-      "remainingIds": [
-        "ss-0021..ss-0100"
-      ],
+      "remainingIds": [],
       "packFiles": {
         "initial-v1": {
           "file": "content/packs/initial-v1/starspell.json",
@@ -408,10 +786,55 @@
           },
           "sha256": "b3b3257ff3fbba9d8d614b96f5632d1abd32997a767488e51c93f2223a92246f",
           "validatedAt": "2026-12-21T15:41:44.720Z"
+        },
+        "ext-20261222-4": {
+          "file": "content/packs/ext-20261222-4/starspell.json",
+          "count": 80,
+          "quotas": {
+            "easy": 24,
+            "medium": 36,
+            "hard": 20
+          },
+          "sha256": "b5fa35852af4493d0beefdd7a3fd712fdcc0ca3b0aa9140c68fe64bce0287867",
+          "validatedAt": "2026-12-22T18:06:28.166Z"
+        },
+        "ext-20261222-1": {
+          "file": "content/packs/ext-20261222-1/starspell.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:12.921Z"
+        },
+        "ext-20261222-2": {
+          "file": "content/packs/ext-20261222-2/starspell.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:17.946Z"
+        },
+        "ext-20261222-3": {
+          "file": "content/packs/ext-20261222-3/starspell.json",
+          "count": 0,
+          "quotas": {
+            "easy": 0,
+            "medium": 0,
+            "hard": 0
+          },
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "validatedAt": "2026-12-22T18:06:22.988Z"
         }
       },
       "notes": [
-        "2026-12-21: Batch 1 (ss-0001..ss-0020) drafted, reviewed, validated, assembled into initial-v1. Dictionary guesses-v1 built from SCOWL 2020.12.07 plus content/wordlists/science-extras.txt and frozen (content/wordlists/guesses-v1.lock.json). Future targets must already be in guesses-v1."
+        "2026-12-21: Batch 1 (ss-0001..ss-0020) drafted, reviewed, validated, assembled into initial-v1. Dictionary guesses-v1 built from SCOWL 2020.12.07 plus content/wordlists/science-extras.txt and frozen (content/wordlists/guesses-v1.lock.json). Future targets must already be in guesses-v1.",
+        "2026-12-22: Batches 2-5 (ss-0021..ss-0100) drafted, reviewed, validated and assembled into extension pack ext-20261222-4. All 80 words already in frozen guesses-v1 (dictionary unchanged). Game complete at 100/100 (30/45/25)."
       ]
     }
   }

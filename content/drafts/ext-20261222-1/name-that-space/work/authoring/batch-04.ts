@@ -390,7 +390,7 @@ export default [
     notes: 'Image record PIA12348 (Great Observatories composite: Spitzer, Hubble, Chandra). CC BY because ESA appears in the credit. Facts from the image description; dust blocking visible light from OpenStax 25.4. Credit names observatories, not the target. Different from the Milky Way band record (nts-0042).',
     ev: [
       { s: 'img-nts-0076', sec: 'PIA12348: Great Observatories Unique Views of the Milky Way', claims: ['Infrared and X-ray observations see through the dust to the activity near the galactic core; the image spans about the width of the full Moon.'], q: ['observations using infrared light and X-ray light see through the obscuring dust', 'about the same angular width as the full moon'] },
-      { s: 'ox-25-4', sec: 'OpenStax Astronomy 2e 25.4: The Mysterious Center of the Galaxy', claims: ['Interstellar dust absorbs visible light, so we cannot see into the center of the Galaxy in visible light.'], q: ['we cannot even see into the center of the Galaxy in visible light because of absorption by the interstellar dust'] },
+      { s: 'ox-25-4', sec: 'Astronomy 2e 25.4: The Center of the Galaxy', claims: ['Interstellar dust absorbs visible light, so we cannot see into the center of the Galaxy in visible light.'], q: ['we cannot even see into the center of the Galaxy in visible light because of absorption by the interstellar dust'] },
     ],
   },
   {

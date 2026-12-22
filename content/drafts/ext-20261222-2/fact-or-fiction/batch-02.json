@@ -1,0 +1,682 @@
+[
+  {
+    "id": "fof-0021",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Moonlight",
+    "explanation": "The Moon is a rocky world with no light source of its own. We see it because sunlight bounces off it, and the changing share of its sunlit half that faces us gives the phases.",
+    "fact": "Even though it only reflects sunlight, the Moon is the brightest object in the night sky.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a basic idea about our nearest neighbor that many people never stop to check.",
+      "sources": [
+        {
+          "title": "4.5 Phases and Motions of the Moon - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-5-phases-and-motions-of-the-moon",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.5: Phases and Motions of the Moon",
+          "supportedClaims": [
+            "The Moon does not shine under its own power but glows with reflected sunlight; it is the brightest object in the night sky."
+          ]
+        }
+      ],
+      "notes": "Reflected sunlight and brightest night-sky object from OpenStax 4.5."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Moon shines because it makes its own light, like a dim star.",
+    "isTrue": false,
+    "correctedStatement": "The Moon makes no light of its own; moonlight is sunlight reflected off its surface."
+  },
+  {
+    "id": "fof-0022",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Venus spins backward",
+    "explanation": "Most planets spin in the same direction as they orbit the Sun. Venus turns very slowly the other way, so on Venus the Sun would rise in the west.",
+    "fact": "Venus is similar in size and structure to Earth, which is why it is sometimes called Earth's twin.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a surprising but simple fact about a familiar planet.",
+      "sources": [
+        {
+          "title": "Venus: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/venus/venus-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Venus Facts: Introduction",
+          "supportedClaims": [
+            "Venus spins slowly in the opposite direction from most planets and is similar in structure and size to Earth."
+          ]
+        }
+      ],
+      "notes": "Backward spin and Earth-like size from NASA Venus facts. Sunrise in the west follows directly from the backward spin."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Venus spins in the opposite direction from most other planets.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0023",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Saturn's rings",
+    "explanation": "From far away the rings look like solid bands, but they are made of billions of separate particles, each orbiting Saturn on its own.",
+    "fact": "A few ring particles are as large as mountains, but most are tiny icy grains.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the rings look solid in pictures, which makes this a natural mistake.",
+      "sources": [
+        {
+          "title": "Saturn: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/saturn/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Saturn Facts: Rings",
+          "supportedClaims": [
+            "The rings are chunks of ice and rock, ranging from dust-sized icy grains to chunks as big as a house, with a few as large as mountains."
+          ]
+        }
+      ],
+      "notes": "Ring particle makeup and sizes from NASA Saturn facts."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Saturn's rings are solid, flat sheets of rock wrapped around the planet.",
+    "isTrue": false,
+    "correctedStatement": "Saturn's rings are made of countless separate pieces of ice and rock, from dust-sized grains to chunks as big as a house."
+  },
+  {
+    "id": "fof-0024",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Jupiter's short day",
+    "explanation": "Despite its huge size, Jupiter spins faster than any other planet. One full turn takes only about 10 hours.",
+    "fact": "Jupiter is also the oldest planet, formed from gas and dust left over after the Sun formed.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: it sounds backward that the biggest planet spins fastest, but the fact is simple.",
+      "sources": [
+        {
+          "title": "Jupiter Facts",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Jupiter Facts: Introduction",
+          "supportedClaims": [
+            "Jupiter has the shortest day in the solar system, about 9.9 hours, and is the oldest planet."
+          ]
+        }
+      ],
+      "notes": "Day length and oldest planet from NASA Jupiter facts (about 9.9 hours, rounded to about 10 in the explanation)."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Jupiter, the biggest planet, has the shortest day of any planet in the solar system.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0025",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Martian air",
+    "explanation": "Mars is a cold, dusty desert world wrapped in only a thin layer of air. That thin air holds in little heat and gives little protection from space.",
+    "fact": "Mars has two small moons, Phobos and Deimos, which may be captured asteroids.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a basic comparison between Earth and its neighbor; some may wrongly picture Mars as Earth-like.",
+      "sources": [
+        {
+          "title": "Mars: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mars Facts: Introduction and Moons",
+          "supportedClaims": [
+            "Mars is a dusty, cold desert world with a very thin atmosphere; its two moons may be captured asteroids."
+          ]
+        }
+      ],
+      "notes": "Thin atmosphere and moons from NASA Mars facts."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Mars has a much thinner atmosphere than Earth.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0026",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "Light-years",
+    "explanation": "Because \"year\" is in the name, it is easy to think a light-year is a length of time. It is really a distance, used because space is so huge that kilometers become awkward.",
+    "fact": "Light is the fastest thing in the universe, so its speed makes a handy standard for measuring cosmic distances.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the word \"year\" makes this a very common mix-up.",
+      "sources": [
+        {
+          "title": "1.4 Numbers in Astronomy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/1-4-numbers-in-astronomy",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 1.4: Numbers in Astronomy",
+          "supportedClaims": [
+            "A light-year is the distance light travels in one year; the name can wrongly suggest a unit of time; light's speed is the fastest possible, making it a good distance standard."
+          ]
+        }
+      ],
+      "notes": "Definition and the common confusion from OpenStax 1.4."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "A light-year is a unit that measures time.",
+    "isTrue": false,
+    "correctedStatement": "A light-year measures distance: how far light travels in one year."
+  },
+  {
+    "id": "fof-0027",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Neptune's winds",
+    "explanation": "Neptune is dark and cold, yet its winds are the fastest known in the solar system. They whip frozen methane clouds around at more than 1,200 miles per hour, about five times Earth's strongest winds.",
+    "fact": "Neptune is the only planet in our solar system that cannot be seen with the naked eye.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: you might expect a planet so far from the Sun to be calm.",
+      "sources": [
+        {
+          "title": "Neptune: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/neptune/neptune-facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Neptune Facts",
+          "supportedClaims": [
+            "Neptune's winds exceed 1,200 mph while Earth's most powerful winds reach about 250 mph; Neptune is the only planet not visible to the naked eye."
+          ]
+        }
+      ],
+      "notes": "Wind speeds and naked-eye visibility from NASA Neptune facts. \"About five times\" compares 1,200 mph with Earth's 250 mph as given on the page."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Neptune's winds blow several times faster than the strongest winds on Earth.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0028",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "The North Star",
+    "explanation": "Earth's axis traces a slow circle in the sky over thousands of years, a motion called precession. Polaris happens to sit near the north celestial pole now, but other stars will take its place.",
+    "fact": "Polaris is getting closer to the pole and will be closest around the year 2100.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the North Star feels permanent, but the slow wobble of Earth's axis changes it.",
+      "sources": [
+        {
+          "title": "2.2 Ancient Astronomy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/2-2-ancient-astronomy",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 2.2: Ancient Astronomy",
+          "supportedClaims": [
+            "Polaris is the star closest to the north celestial pole today, reaching its closest point around 2100; Vega will be the North Star in 14,000 years."
+          ]
+        }
+      ],
+      "notes": "Polaris closest around 2100 and Vega as North Star in 14,000 years from OpenStax 2.2. Precession named in the explanation as general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Polaris has always been the North Star and always will be.",
+    "isTrue": false,
+    "correctedStatement": "Earth's axis slowly wobbles, so the North Star changes; in about 14,000 years Vega will be the North Star."
+  },
+  {
+    "id": "fof-0029",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Ice giants",
+    "explanation": "All four giant planets have hydrogen-rich atmospheres, but Uranus and Neptune contain far more water, methane and ammonia \"ices\" inside. That is why astronomers put them in their own class.",
+    "fact": "Uranus has 13 faint rings and 28 small moons.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the four giant planets are often lumped together, hiding an important difference.",
+      "sources": [
+        {
+          "title": "11.1 Exploring the Outer Planets - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/11-1-exploring-the-outer-planets",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 11.1: Exploring the Outer Planets",
+          "supportedClaims": [
+            "Uranus and Neptune are sometimes called ice giants because their interiors contain far more of the ice component than Jupiter and Saturn."
+          ]
+        },
+        {
+          "title": "Uranus: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/uranus/facts/",
+          "accessedOn": "2026-12-22",
+          "section": "Uranus Facts: Introduction",
+          "supportedClaims": [
+            "The ice giant Uranus is surrounded by 13 faint rings and 28 small moons."
+          ]
+        }
+      ],
+      "notes": "Ice giant definition from OpenStax 11.1; rings and moons from NASA Uranus facts. \"Ices\" listed in the explanation as general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Uranus and Neptune are gas giants made almost entirely of hydrogen and helium, just like Jupiter and Saturn.",
+    "isTrue": false,
+    "correctedStatement": "Uranus and Neptune are called ice giants because their interiors hold much more \"ice\" material than Jupiter and Saturn."
+  },
+  {
+    "id": "fof-0030",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "solar",
+    "answerLabel": "Sunspot temperature",
+    "explanation": "Sunspots form where the Sun's magnetic field pokes through its surface and holds back some of the heat flowing up. They are still extremely hot; they only look dark next to the brighter, hotter surface around them.",
+    "fact": "A single sunspot can last from days to months.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: dark spots might seem to mark something extreme, but they are actually cooler.",
+      "sources": [
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Sun Facts: Key Sun Features",
+          "supportedClaims": [
+            "Sunspots are areas slightly cooler than the surrounding photosphere, created where the magnetic field pokes out; they last from days to months."
+          ]
+        }
+      ],
+      "notes": "Cooler temperature, magnetic origin and lifetime from NASA Sun facts."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Sunspots look dark because they are hotter than the rest of the Sun's surface.",
+    "isTrue": false,
+    "correctedStatement": "Sunspots are slightly cooler than the surrounding surface, which is why they look darker."
+  },
+  {
+    "id": "fof-0031",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "gravity",
+    "answerLabel": "Planet orbits",
+    "explanation": "Kepler studied careful observations of Mars and found its orbit was a slightly squashed circle, an ellipse. Most planet orbits are close to circular, but none is perfect.",
+    "fact": "Kepler worked out the shape of planetary orbits from earlier observations of Mars made without a telescope.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: diagrams usually draw circles, so the true shape is easy to miss.",
+      "sources": [
+        {
+          "title": "3.1 The Laws of Planetary Motion - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 3.1: The Laws of Planetary Motion",
+          "supportedClaims": [
+            "Working with Mars data, Kepler found the orbit had the shape of a somewhat flattened circle, an ellipse."
+          ]
+        }
+      ],
+      "notes": "Ellipse discovery from Mars data in OpenStax 3.1. The naked-eye observations were Tycho Brahe's, described in the same section; not named here."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The planets move around the Sun in perfect circles.",
+    "isTrue": false,
+    "correctedStatement": "Planets travel on ellipses, slightly flattened circles, as Johannes Kepler discovered."
+  },
+  {
+    "id": "fof-0032",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Red dwarfs",
+    "explanation": "Red dwarfs are small, cool stars that give off only a tiny fraction of the Sun's light. They are the most common kind of star near us, yet nearly all of them need a telescope to be seen.",
+    "fact": "In one survey of the stars and brown dwarfs near the Sun, about 7 out of every 10 were red dwarfs.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: the bright stars we see are not typical; the most common stars are invisible to the eye.",
+      "sources": [
+        {
+          "title": "19.2 Surveying the Stars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/19-2-surveying-the-stars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 19.2: Surveying the Stars",
+          "supportedClaims": [
+            "A survey counted 357 stars and brown dwarfs within 10 parsecs, 248 of them red dwarfs, and nearly all require a telescope to see."
+          ]
+        }
+      ],
+      "notes": "Survey numbers (248 of 357 red dwarfs) and naked-eye invisibility from OpenStax 19.2. \"About 7 out of 10\" rounds 248/357."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Most of the stars near the Sun are red dwarfs too dim to see with the naked eye.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0033",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "stellar_physics",
+    "answerLabel": "Space between stars",
+    "explanation": "Between the stars lies very thin gas and dust called the interstellar medium. It is spread so thin that it would count as a near-perfect vacuum on Earth, but over vast distances it adds up to clouds that can form new stars.",
+    "fact": "Inside dense clouds, gas and dust can be a thousand times or more denser than the interstellar average.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: clouds that form stars sound thick, but by Earth standards they are almost nothing.",
+      "sources": [
+        {
+          "title": "20.1 The Interstellar Medium - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/20-1-the-interstellar-medium",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 20.1: The Interstellar Medium",
+          "supportedClaims": [
+            "Even in dense interstellar clouds, the gas and dust are more nearly a vacuum than any we can make on Earth."
+          ]
+        }
+      ],
+      "notes": "Interstellar gas and dust and the vacuum comparison from OpenStax 20.1."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Even the densest clouds of gas between the stars are emptier than the best vacuum we can make on Earth.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0034",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Pluto's moon Charon",
+    "explanation": "Charon is so large compared with Pluto that the pair are often called a double planet. No other moon is that big relative to the body it orbits.",
+    "fact": "Pluto has five known moons, and the average temperature on Pluto is about -387 degrees Fahrenheit.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: most moons are tiny compared with their planets, so Charon's size is a surprise.",
+      "sources": [
+        {
+          "title": "Pluto: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Pluto Facts: Moons",
+          "supportedClaims": [
+            "Pluto has five known moons, the largest Charon is about half Pluto's size, and the pair are often called a double planet; Pluto averages -387°F."
+          ]
+        }
+      ],
+      "notes": "Charon size, double planet, five moons and temperature from NASA Pluto facts. The validator compares facts with nts-0067 (Charon); this record's fact covers moon count and temperature instead."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Pluto's largest moon, Charon, is about half the size of Pluto itself.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0035",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Asteroid belt spacing",
+    "explanation": "Movies show the asteroid belt as a dense field of tumbling rocks, but the belt covers an enormous volume. The typical gap between asteroids is several million kilometers.",
+    "fact": "Spacecraft such as Galileo, Cassini and New Horizons crossed the asteroid belt without a collision.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: science fiction has made the crowded belt a familiar but wrong picture.",
+      "sources": [
+        {
+          "title": "13.1 Asteroids - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-1-asteroids",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.1: Asteroids",
+          "supportedClaims": [
+            "The typical spacing between asteroids is several million kilometers, which let Galileo, Cassini, Rosetta and New Horizons cross the belt without collision."
+          ]
+        }
+      ],
+      "notes": "Spacing and spacecraft crossings from OpenStax 13.1."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The asteroid belt is so crowded that spacecraft must zigzag to avoid crashing into rocks.",
+    "isTrue": false,
+    "correctedStatement": "Asteroids in the belt are typically millions of kilometers apart, so spacecraft pass through without dodging."
+  },
+  {
+    "id": "fof-0036",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "solar",
+    "answerLabel": "Hot corona",
+    "explanation": "You might expect the Sun to cool as you move away from it, but the corona gets hotter the farther it stretches from the surface. It reaches millions of degrees while the surface is only thousands.",
+    "fact": "The corona can reach about 3.5 million degrees Fahrenheit (2 million degrees Celsius).",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: it goes against intuition, and the cause is still being studied.",
+      "sources": [
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Sun Facts: Structure",
+          "supportedClaims": [
+            "The corona gets hotter the farther it stretches from the surface, reaching up to 3.5 million °F, much hotter than the photosphere."
+          ]
+        },
+        {
+          "title": "15.1 The Structure and Composition of the Sun - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/15-1-the-structure-and-composition-of-the-sun",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 15.1: The Structure and Composition of the Sun",
+          "supportedClaims": [
+            "The corona is the outermost layer of the Sun's atmosphere, extends millions of kilometers above the photosphere, and is normally seen only during total eclipses."
+          ]
+        }
+      ],
+      "notes": "Corona temperature and its rise with distance from NASA Sun facts; surface temperature from the same page."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Sun's thin outer atmosphere, the corona, is far hotter than its visible surface.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0037",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "stellar_physics",
+    "answerLabel": "Jupiter as a star",
+    "explanation": "Objects between about 13 and 80 times Jupiter's mass are brown dwarfs: too small to shine steadily by fusing hydrogen like a true star. Doubling Jupiter would still leave it a planet.",
+    "fact": "Brown dwarfs are about the same size as Jupiter even though they can be dozens of times more massive.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: the \"failed star\" nickname is popular, and the real mass gap is much larger than people guess.",
+      "sources": [
+        {
+          "title": "18.2 Measuring Stellar Masses - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 18.2: Measuring Stellar Masses",
+          "supportedClaims": [
+            "Brown dwarfs are similar to Jupiter in radius but have about 13 to 80 times Jupiter's mass."
+          ]
+        },
+        {
+          "title": "Types - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/stars/types/",
+          "accessedOn": "2026-12-21",
+          "section": "Star Types: Brown Dwarfs",
+          "supportedClaims": [
+            "Brown dwarfs are more massive than planets but not quite as massive as stars, between 13 and 80 Jupiter masses."
+          ]
+        }
+      ],
+      "notes": "Brown dwarf mass range and similar radius from OpenStax 18.2 and 17.3; \"not quite as massive as stars\" from NASA Star Types. No figure is given for doubling; the correction relies on the 80-Jupiter-mass upper bound."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Jupiter is a \"failed star\" that would start shining by fusion if it were only about twice as massive.",
+    "isTrue": false,
+    "correctedStatement": "Even brown dwarfs, which fall short of being stars, have up to about 80 times Jupiter's mass; Jupiter is nowhere near massive enough to become a star."
+  },
+  {
+    "id": "fof-0038",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "solar",
+    "answerLabel": "Sunlight's long journey",
+    "explanation": "Light made in the core is absorbed and re-emitted countless times, bouncing in random directions. Estimates put the trip from center to surface at 100,000 to 1,000,000 years, while the last leg to Earth takes about eight minutes.",
+    "fact": "Neutrinos made in the core do not get trapped; they cross the Sun and reach its surface in about 2 seconds.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: people know sunlight reaches us in minutes, but not how long it is trapped inside.",
+      "sources": [
+        {
+          "title": "16.3 The Solar Interior: Theory - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/16-3-the-solar-interior-theory",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 16.3: The Solar Interior: Theory",
+          "supportedClaims": [
+            "Energy takes between 100,000 and 1,000,000 years to get from the center of the Sun to its surface, while neutrinos reach the surface in a little more than 2 seconds."
+          ]
+        },
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Sun Facts: Structure",
+          "supportedClaims": [
+            "The Sun's heat and light are produced in its core, where hydrogen is fused into helium."
+          ]
+        }
+      ],
+      "notes": "Random walk time and neutrino crossing from OpenStax 16.3. The eight-minute travel time to Earth is in fof-0004 and is only referenced, not used as this record's fact."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Energy made in the Sun's core takes many thousands of years to work its way out to the surface.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0039",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "Neutron star density",
+    "explanation": "A neutron star packs more than the Sun's mass into a ball about the size of a city. Its matter is so tightly squeezed that a sugar-cube-sized piece would weigh roughly a billion tons.",
+    "fact": "A typical neutron star is only about 20 kilometers (12 miles) across.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: the density is so extreme that the comparison sounds made up.",
+      "sources": [
+        {
+          "title": "Neutron Stars - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+          "accessedOn": "2026-12-21",
+          "section": "Neutron Stars",
+          "supportedClaims": [
+            "One sugar cube of neutron star material would weigh about 1 billion tons on Earth, about as much as a mountain; neutron stars are about 20 km across."
+          ]
+        },
+        {
+          "title": "23.2 Evolution of Massive Stars: An Explosive Finish - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/23-2-evolution-of-massive-stars-an-explosive-finish",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 23.2: Evolution of Massive Stars: An Explosive Finish",
+          "supportedClaims": [
+            "A neutron star is so compressed that matching its density would mean squeezing all the people in the world into a single sugar cube."
+          ]
+        }
+      ],
+      "notes": "Sugar cube weight and size from NASA Imagine the Universe (Neutron Stars); OpenStax 23.2 gives a second sugar-cube comparison."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "A sugar cube of neutron star material would weigh about as much as a mountain on Earth.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0040",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Uranus's formation",
+    "explanation": "Models of the young solar system suggest the giant planets shifted their orbits early on. Uranus and Neptune probably started closer in and migrated to the cold outer regions.",
+    "fact": "Uranus is the seventh planet from the Sun and probably reached its current orbit about 4 billion years ago.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: it seems natural to assume planets formed where they are now.",
+      "sources": [
+        {
+          "title": "Uranus: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/uranus/facts/",
+          "accessedOn": "2026-12-22",
+          "section": "Uranus Facts: Formation",
+          "supportedClaims": [
+            "Like Neptune, Uranus likely formed closer to the Sun and moved to the outer solar system about 4 billion years ago."
+          ]
+        },
+        {
+          "title": "14.4 Comparison with Other Planetary Systems - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/14-4-comparison-with-other-planetary-systems",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 14.4: Comparison with Other Planetary Systems",
+          "supportedClaims": [
+            "Giant planets can migrate after forming, most likely through interactions with leftover disk material."
+          ]
+        }
+      ],
+      "notes": "Formation closer in and migration from NASA Uranus facts, which says this \"likely\" happened, as the correction does."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Uranus and Neptune formed in the far outer solar system, right where they orbit today.",
+    "isTrue": false,
+    "correctedStatement": "Uranus and Neptune likely formed closer to the Sun and moved outward about 4 billion years ago."
+  }
+]

@@ -1,0 +1,672 @@
+[
+  {
+    "id": "fof-0081",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Lunar daytime heat",
+    "explanation": "With no air to spread heat around, the Moon's sunlit ground bakes to about 260 degrees Fahrenheit, well above water's boiling point of 212 degrees.",
+    "fact": "In darkness, the Moon's surface drops to about -280 degrees Fahrenheit.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: people picture the Moon as cold, but its sunlit side is scorching.",
+      "sources": [
+        {
+          "title": "Moon Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/moon/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Earth's Moon: Facts",
+          "supportedClaims": [
+            "The Moon reaches about 260°F in full Sun and drops to about -280°F in darkness."
+          ]
+        }
+      ],
+      "notes": "Day and night temperatures from NASA Moon facts. Water's boiling point is general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "In full sunlight, the Moon's surface can get hotter than boiling water.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0082",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "Length of a year",
+    "explanation": "Earth's trip around the Sun does not fit a whole number of days. The extra quarter day or so adds up, so our calendar adds February 29 most fourth years to keep in step.",
+    "fact": "The Moon's cycle of phases takes about 29.5 days, which also does not divide neatly into a year.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: calendars hide the leftover fraction, so most people never notice it.",
+      "sources": [
+        {
+          "title": "4.4 The Calendar - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/4-4-the-calendar",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 4.4: The Calendar",
+          "supportedClaims": [
+            "The tropical year is 365.2422 days and the month of phases is 29.5306 days; their ratios are inconvenient for calendars."
+          ]
+        }
+      ],
+      "notes": "Tropical year and lunar month lengths from OpenStax 4.4. Leap-day rule is general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Earth takes exactly 365 days to go once around the Sun.",
+    "isTrue": false,
+    "correctedStatement": "A year is about 365.24 days, which is why calendars add a leap day almost every four years."
+  },
+  {
+    "id": "fof-0083",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "astrobiology",
+    "answerLabel": "Two suns",
+    "explanation": "Many stars live in pairs. Astronomers have found planets that circle both stars of a pair, so from those worlds two suns would rise and set.",
+    "fact": "Some exoplanets orbit so close to their stars that their \"year\" lasts only a few days.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: it sounds like science fiction, but such planets have been found.",
+      "sources": [
+        {
+          "title": "What is an exoplanet? - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/exoplanets/what-is-an-exoplanet/",
+          "accessedOn": "2026-12-21",
+          "section": "What is an exoplanet?",
+          "supportedClaims": [
+            "Exoplanets can orbit two suns at once, and some orbit so tightly that a year lasts only a few days."
+          ]
+        }
+      ],
+      "notes": "Two suns and short-year planets from NASA \"What is an exoplanet?\"."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Some planets beyond our solar system orbit two suns at once.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0084",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Moving continents",
+    "explanation": "The continents ride on huge slabs of crust called plates. They move only a few centimeters a year, but over long ages that reshapes the map, opens oceans and raises mountains.",
+    "fact": "When Alfred Wegener first proposed drifting continents, no one could explain how solid continents could move.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: the ground feels fixed, so the idea of moving continents surprises many people.",
+      "sources": [
+        {
+          "title": "8.2 Earth’s Crust - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/8-2-earths-crust",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 8.2: Earth’s Crust",
+          "supportedClaims": [
+            "Crustal plates slowly move and bump into each other, changing Earth's crust; Wegener lacked a mechanism to explain how continents could drift."
+          ]
+        }
+      ],
+      "notes": "Moving plates and the missing mechanism in Wegener's time from OpenStax 8.2. The few-centimeters rate is general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Earth's continents have always been in the same places they are today.",
+    "isTrue": false,
+    "correctedStatement": "Earth's crust is broken into plates that slowly move, carrying the continents with them over millions of years."
+  },
+  {
+    "id": "fof-0085",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "planetary",
+    "answerLabel": "Meteorites from Mars",
+    "explanation": "Big impacts on Mars can blast rocks into space. A few of them eventually land on Earth as meteorites, giving scientists free samples of another planet.",
+    "fact": "Most meteorites are rocky, metallic or a mix of both.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: a surprising but simple fact.",
+      "sources": [
+        {
+          "title": "Meteors and Meteorites - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+          "accessedOn": "2026-12-21",
+          "section": "Meteors and Meteorites: Meteorites",
+          "supportedClaims": [
+            "Most meteorites are rocky, metallic, or a mix; scientists study them as samples from asteroids, comets, the Moon and even Mars."
+          ]
+        }
+      ],
+      "notes": "Meteorites as samples from Mars and their makeup from NASA Meteors and Meteorites. The blasting-off process is general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Some meteorites found on Earth originally came from Mars.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0086",
+    "version": 1,
+    "difficulty": "easy",
+    "topic": "observation",
+    "answerLabel": "What telescopes do",
+    "explanation": "Most stars stay dots no matter how much you magnify them. What matters is how much light a telescope gathers, which depends on the size of its main mirror or lens.",
+    "fact": "Besides a telescope, astronomers need a detector that senses and permanently records the light it collects.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Easy: magnification is what people expect, but light collection is what counts.",
+      "sources": [
+        {
+          "title": "6.1 Telescopes - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/6-1-telescopes",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 6.1: Telescopes",
+          "supportedClaims": [
+            "The most important functions of a telescope are to collect faint light and focus it into an image; bigger telescopes detect fainter objects; a detector senses and permanently records the radiation."
+          ]
+        }
+      ],
+      "notes": "Telescope functions and detectors from OpenStax 6.1. The aperture-bucket idea is cm-0005's fact and is not repeated as this record's fact."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "A telescope's most important job is to make things look bigger.",
+    "isTrue": false,
+    "correctedStatement": "A telescope's most important job is to collect faint light and focus it into an image; a bigger collecting area shows fainter objects."
+  },
+  {
+    "id": "fof-0087",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Webb's home in space",
+    "explanation": "L2 lies beyond Earth on the side away from the Sun. From there a telescope can keep the Sun, Earth and Moon behind its shield and stay cold enough to see infrared light.",
+    "fact": "At L2 a spacecraft is close enough to talk easily with Earth while keeping the Sun, Earth and Moon behind it.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: people often assume all space telescopes orbit Earth like Hubble.",
+      "sources": [
+        {
+          "title": "What is a Lagrange Point? - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/resource/what-is-a-lagrange-point/",
+          "accessedOn": "2026-12-21",
+          "section": "What is a Lagrange Point?",
+          "supportedClaims": [
+            "L2 is home to the James Webb Space Telescope; it is ideal for astronomy because a spacecraft can communicate with Earth and keep the Sun, Earth and Moon behind it."
+          ]
+        }
+      ],
+      "notes": "L2 as Webb's home and its advantages from NASA \"What Is a Lagrange Point?\" The page was written before launch (\"future home\"); Webb has operated at L2 since 2022, which is general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Unlike Hubble, the James Webb Space Telescope does not circle Earth; it works from a point in space called L2.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0088",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "exploration",
+    "answerLabel": "The first satellite",
+    "explanation": "Sputnik 1 was a small, uncrewed satellite. Its launch on October 4, 1957, started the space age, years before any person flew in space.",
+    "fact": "The word \"Sputnik\" originally meant \"fellow traveler.\"",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: crewed missions are more famous, which can blur the order of events.",
+      "sources": [
+        {
+          "title": "Sputnik 1 - NASA",
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/image-article/sputnik-1/",
+          "accessedOn": "2026-12-21",
+          "section": "Sputnik 1",
+          "supportedClaims": [
+            "Sputnik 1 entered Earth orbit on October 4, 1957, the first human-made object in space, beginning the space age; \"Sputnik\" meant \"fellow traveler\"."
+          ]
+        }
+      ],
+      "notes": "Sputnik 1 launch and word origin from NASA Sputnik 1 article. \"Uncrewed\" is general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The first human-made object to orbit Earth carried a crew.",
+    "isTrue": false,
+    "correctedStatement": "The first human-made object in orbit was Sputnik 1, an uncrewed satellite launched by the Soviet Union in 1957."
+  },
+  {
+    "id": "fof-0089",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Origin of lunar craters",
+    "explanation": "Early geologists assumed lunar craters were volcanic because Earth's craters usually are. Their size and shape matched impacts instead, and Apollo samples later confirmed it.",
+    "fact": "Geologist Grove K. Gilbert argued in the 1890s that lunar craters came from impacts.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: experts once believed the volcano idea too.",
+      "sources": [
+        {
+          "title": "9.3 Impact Craters - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/9-3-impact-craters",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 9.3: Impact Craters",
+          "supportedClaims": [
+            "Geologists once reasoned lunar craters were volcanic like Earth's; Grove K. Gilbert in the 1890s proposed they were the result of impacts."
+          ]
+        }
+      ],
+      "notes": "Early volcanic assumption and Gilbert's impact proposal from OpenStax 9.3. The Apollo confirmation is general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Most of the Moon's large craters were made by volcanoes.",
+    "isTrue": false,
+    "correctedStatement": "The Moon's large craters were made by impacts from asteroids and comets."
+  },
+  {
+    "id": "fof-0090",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "astrobiology",
+    "answerLabel": "Rogue planets",
+    "explanation": "Some planets were likely thrown out of their home systems by gravitational tugs. They now wander alone in permanent darkness and are called rogue planets.",
+    "fact": "Our galaxy probably contains about 400 billion stars.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: we tend to think every planet must belong to a star.",
+      "sources": [
+        {
+          "title": "What is an exoplanet? - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/exoplanets/what-is-an-exoplanet/",
+          "accessedOn": "2026-12-21",
+          "section": "What is an exoplanet?",
+          "supportedClaims": [
+            "Some exoplanets are sunless rogues wandering through the galaxy in permanent darkness; the Milky Way probably contains about 400 billion stars."
+          ]
+        }
+      ],
+      "notes": "Sunless rogue planets and star count from NASA \"What is an exoplanet?\". The ejection explanation is general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Some planets drift through the galaxy without orbiting any star.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0091",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Auroras elsewhere",
+    "explanation": "Auroras happen where charged particles stream into an atmosphere along a planet's magnetic field lines. Any world with an atmosphere can glow this way.",
+    "fact": "An aurora's colors come from the different atoms and molecules in the atmosphere that are being energized.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: auroras feel like a uniquely Earthly sight.",
+      "sources": [
+        {
+          "title": "Auroras - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/auroras/",
+          "accessedOn": "2026-12-21",
+          "section": "Auroras",
+          "supportedClaims": [
+            "Auroras occur on other planets and moons with atmospheres, such as Saturn and Jupiter; aurora colors come from atoms in the atmosphere."
+          ]
+        }
+      ],
+      "notes": "Auroras on other planets and color origin from NASA Auroras. nts-0094 shows Jupiter's aurora but its fact concerns the solar wind."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Auroras can occur on other planets, not just on Earth.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0092",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "planetary",
+    "answerLabel": "Standing on Mars",
+    "explanation": "Mars's thin air holds very little heat. The sunlit ground warms up, but the air just above it stays cold, so the temperature changes a lot over a short height.",
+    "fact": "Temperatures on Mars range from about 70 degrees Fahrenheit to about -225 degrees Fahrenheit.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: it sounds like a joke, but it follows from Mars's thin atmosphere.",
+      "sources": [
+        {
+          "title": "Mars: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/mars/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Mars Facts: Surface",
+          "supportedClaims": [
+            "At noon on the Martian equator, it would feel like spring at your feet and winter at your head; temperatures range from about 70°F to about -225°F; heat escapes easily through the thin air."
+          ]
+        }
+      ],
+      "notes": "Feet-and-head example and temperature range from NASA Mars facts."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Standing on Mars's equator at noon, your feet could feel warm while your head felt wintry.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0093",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "galaxies",
+    "answerLabel": "Stars in the Milky Way",
+    "explanation": "On a dark night you might count a few thousand stars. They are just our nearest and brightest neighbors in a galaxy of hundreds of billions.",
+    "fact": "The Milky Way is the thick stream of stars that cuts across the sky on the darkest, clearest nights.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: what we see is a tiny sample of the whole.",
+      "sources": [
+        {
+          "title": "What is an exoplanet? - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/exoplanets/what-is-an-exoplanet/",
+          "accessedOn": "2026-12-21",
+          "section": "What is an exoplanet?",
+          "supportedClaims": [
+            "The Milky Way is the stream of stars across the darkest skies and probably contains about 400 billion stars."
+          ]
+        }
+      ],
+      "notes": "Star count and description of the Milky Way band from NASA \"What is an exoplanet?\". The naked-eye figure is general background; fof-0090 uses the star count only in its notes and evidence, not as its fact."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "The Milky Way contains only a few thousand stars, the ones we can see at night.",
+    "isTrue": false,
+    "correctedStatement": "The Milky Way probably holds about 400 billion stars; only a few thousand are visible to the naked eye."
+  },
+  {
+    "id": "fof-0094",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "observation",
+    "answerLabel": "Galileo's first telescope",
+    "explanation": "Galileo heard that a telescope had been invented in the Netherlands. Working only from descriptions, he built his own and then kept improving it.",
+    "fact": "Galileo's first telescope magnified only about three times.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: Galileo is often wrongly credited with inventing the telescope, and the real story surprises people.",
+      "sources": [
+        {
+          "title": "2.4 The Birth of Modern Astronomy - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/2-4-the-birth-of-modern-astronomy",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 2.4: The Birth of Modern Astronomy",
+          "supportedClaims": [
+            "Galileo constructed a telescope without ever having seen an assembled one, with three-power magnification."
+          ]
+        }
+      ],
+      "notes": "Building a telescope without seeing one and 3x magnification from OpenStax 2.4. The Dutch origin is general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Galileo built his first telescope without ever having seen one.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0095",
+    "version": 1,
+    "difficulty": "medium",
+    "topic": "astrobiology",
+    "answerLabel": "Kinds of exoplanets",
+    "explanation": "Early searches found big planets first because they are easier to detect. Better instruments have since found many smaller, rocky worlds.",
+    "fact": "Some exoplanets are hot enough to boil metal, while others are locked in deep freeze.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Medium: early headlines about \"hot Jupiters\" left a lasting impression.",
+      "sources": [
+        {
+          "title": "What is an exoplanet? - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/exoplanets/what-is-an-exoplanet/",
+          "accessedOn": "2026-12-21",
+          "section": "What is an exoplanet?",
+          "supportedClaims": [
+            "Exoplanets range from gas giants larger than Jupiter to small rocky planets about as big as Earth or Mars, and from metal-boiling hot to deep-frozen."
+          ]
+        }
+      ],
+      "notes": "Sizes and temperature range from NASA \"What is an exoplanet?\". Detection bias is general background."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Every planet found around other stars is a gas giant like Jupiter.",
+    "isTrue": false,
+    "correctedStatement": "Exoplanets come in many sizes, from gas giants larger than Jupiter to small, rocky planets about the size of Earth or Mars."
+  },
+  {
+    "id": "fof-0096",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "solar",
+    "answerLabel": "Inside the Sun's atmosphere",
+    "explanation": "The Sun's outer atmosphere flows out as the solar wind and blows a huge magnetic bubble, the heliosphere, that reaches past all the planets. Earth sits well inside it.",
+    "fact": "Beyond the heliosphere lies interstellar space.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: we think of the Sun's atmosphere as ending near its surface.",
+      "sources": [
+        {
+          "title": "Sun: Facts - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/sun/facts/",
+          "accessedOn": "2026-12-21",
+          "section": "Sun Facts: Atmosphere",
+          "supportedClaims": [
+            "Material leaving the corona becomes the solar wind, forming the heliosphere beyond the planets; thus Earth exists inside the Sun's atmosphere; outside the heliosphere is interstellar space."
+          ]
+        },
+        {
+          "title": "Heliosphere - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/heliophysics/focus-areas/heliosphere/",
+          "accessedOn": "2026-12-21",
+          "section": "Heliosphere",
+          "supportedClaims": [
+            "The solar wind creates a bubble around the planets called the heliosphere, which acts as a shield."
+          ]
+        }
+      ],
+      "notes": "Solar wind, heliosphere and Earth inside the Sun's atmosphere from NASA Sun facts; heliosphere as a shield from NASA Heliosphere."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "In a sense, Earth orbits inside the Sun's atmosphere.",
+    "isTrue": true,
+    "correctedStatement": null
+  },
+  {
+    "id": "fof-0097",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "compact_objects",
+    "answerLabel": "Size of a black hole",
+    "explanation": "A black hole is not big; it is dense. Its event horizon is tiny compared with an ordinary star of the same mass.",
+    "fact": "Anything with an escape velocity greater than the speed of light is a black hole.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: people picture black holes as huge, but a stellar one is city-sized at most.",
+      "sources": [
+        {
+          "title": "National Aeronautics and Space Administration - Imagine the Universe!",
+          "publisher": "NASA Goddard Space Flight Center (Imagine the Universe)",
+          "url": "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html",
+          "accessedOn": "2026-12-21",
+          "section": "Black Holes",
+          "supportedClaims": [
+            "Anything with an escape velocity greater than light speed is a black hole; the Sun's mass would need to be squeezed to a radius of about 3 km."
+          ]
+        },
+        {
+          "title": "Anatomy - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/universe/black-holes/anatomy/",
+          "accessedOn": "2026-12-21",
+          "section": "Black Hole Anatomy: Event Horizon",
+          "supportedClaims": [
+            "The event horizon can be thought of as the black hole's surface; inside it, the escape velocity exceeds the speed of light."
+          ]
+        }
+      ],
+      "notes": "Squeeze radius and escape-velocity definition from NASA Imagine the Universe (Black Holes); event horizon from the same page."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "A black hole with the same mass as the Sun would be about as wide as the Sun.",
+    "isTrue": false,
+    "correctedStatement": "To become a black hole, the Sun's mass would have to be squeezed into a ball only about 3 kilometers in radius."
+  },
+  {
+    "id": "fof-0098",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Where comets come from",
+    "explanation": "Planets formed in a flat disk, so they orbit in nearly one plane. The Oort Cloud is a shell, and comets falling inward from it come from all over the sky.",
+    "fact": "Comets from the Oort Cloud were nudged toward the Sun when passing stars disturbed their orbits.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: neat diagrams of the flat solar system hide where comets really come from.",
+      "sources": [
+        {
+          "title": "Oort Cloud",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/solar-system/oort-cloud/",
+          "accessedOn": "2026-12-21",
+          "section": "Oort Cloud",
+          "supportedClaims": [
+            "Scientists think the Oort Cloud is a giant spherical shell surrounding the Sun, planets and Kuiper Belt."
+          ]
+        },
+        {
+          "title": "13.4 The Origin and Fate of Comets and Related Objects - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/13-4-the-origin-and-fate-of-comets-and-related-objects",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 13.4: The Origin and Fate of Comets and Related Objects",
+          "supportedClaims": [
+            "Comets from the far edge of the Sun's influence had orbits disturbed by nearby stars, bringing them close to the Sun."
+          ]
+        }
+      ],
+      "notes": "Spherical shell from NASA Oort Cloud; disturbed orbits from OpenStax 13.4. \"Every direction\" follows from the spherical shape."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "All comets travel in the same flat plane as the planets.",
+    "isTrue": false,
+    "correctedStatement": "Long-period comets come from the Oort Cloud, a spherical shell around the solar system, so they arrive from every direction."
+  },
+  {
+    "id": "fof-0099",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "planetary",
+    "answerLabel": "Hot Jupiters' birthplace",
+    "explanation": "Building a giant planet seems to need ice, which cannot exist close to a hot star. So astronomers think hot Jupiters formed far out and then migrated inward.",
+    "fact": "Hot Jupiters are planets of Jupiter's mass that orbit closer to their stars than Mercury does to the Sun.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: it requires connecting planet formation with later migration.",
+      "sources": [
+        {
+          "title": "14.4 Comparison with Other Planetary Systems - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/14-4-comparison-with-other-planetary-systems",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 14.4: Comparison with Other Planetary Systems",
+          "supportedClaims": [
+            "Hot Jupiters orbit closer than Mercury; giant planets likely cannot form without water ice, so all giant planets probably formed farther out."
+          ]
+        },
+        {
+          "title": "What is an exoplanet? - NASA Science",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/exoplanets/what-is-an-exoplanet/",
+          "accessedOn": "2026-12-21",
+          "section": "What is an exoplanet?",
+          "supportedClaims": [
+            "Some exoplanets orbit so tightly that a year lasts only a few days."
+          ]
+        }
+      ],
+      "notes": "Ice requirement and likely formation at a distance from OpenStax 14.4. \"Migrated inward\" follows the section's migration discussion."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Hot Jupiters, giant planets that orbit very close to their stars, formed right where we see them today.",
+    "isTrue": false,
+    "correctedStatement": "Giant planets most likely form farther out, where water ice can condense, and hot Jupiters later moved inward."
+  },
+  {
+    "id": "fof-0100",
+    "version": 1,
+    "difficulty": "hard",
+    "topic": "galaxies",
+    "answerLabel": "How far quasars are",
+    "explanation": "A quasar is powered by matter falling toward a supermassive black hole in a galaxy's core. It is so bright that it can be seen across billions of light-years, outshining all the galaxy's stars.",
+    "fact": "Some quasars shoot out pairs of narrow jets at close to the speed of light.",
+    "review": {
+      "status": "reviewed",
+      "reviewedOn": "2026-12-22",
+      "difficultyRationale": "Hard: quasars look like ordinary stars in a telescope, which hid their true nature for years.",
+      "sources": [
+        {
+          "title": "27.1 Quasars - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/27-1-quasars",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 27.1: Quasars",
+          "supportedClaims": [
+            "Hubble studies show quasars are far away and must produce enormous energy to appear as points much brighter than their galaxies."
+          ]
+        },
+        {
+          "title": "27.2 Supermassive Black Holes: What Quasars Really Are - Astronomy 2e | OpenStax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/astronomy-2e/pages/27-2-supermassive-black-holes-what-quasars-really-are",
+          "accessedOn": "2026-12-21",
+          "section": "Astronomy 2e 27.2: Supermassive Black Holes: What Quasars Really Are",
+          "supportedClaims": [
+            "Some quasars shoot out pairs of straight jets at close to the speed of light."
+          ]
+        }
+      ],
+      "notes": "Distance and brightness compared with host galaxies from OpenStax 27.1; jets from OpenStax 27.2. The black-hole power source is described in OpenStax 27.2 and is general background here."
+    },
+    "gameId": "fact_or_fiction",
+    "statement": "Quasars are extremely distant objects that can outshine their entire host galaxies.",
+    "isTrue": true,
+    "correctedStatement": null
+  }
+]

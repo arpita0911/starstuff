@@ -1,7 +1,9 @@
 # Question bank handoff
 
-**Engineering readiness: READY (staged pack `initial-v1`, 180 records).**
-**Full-bank readiness: INCOMPLETE (180 / 500).**
+**Engineering readiness: READY (`initial-v1`, 180 records, plus extension packs `ext-20261222-1`..`-4`, 80 records each).**
+**Full-bank readiness: COMPLETE (500 / 500; 100 per game, 30/45/25 each).**
+
+The 2026-12-22 extension packs are described in [Extension packs (2026-12-22)](#extension-packs-2026-12-22) below; the sections after it describe `initial-v1` as originally handed off.
 
 This handoff follows the owner's staged-content override of 2026-12-21, recorded in [STAGED_CONTENT_PLAN.md](STAGED_CONTENT_PLAN.md). Where the original Stage 0 specification in `docs/spec/` conflicts with that override, the override wins: the original requires five complete 200-record games before backend work. The original specification files are unchanged.
 
@@ -12,6 +14,68 @@ Phase 1 (backend) may start against `initial-v1`. It must follow the requirement
 - the frozen `guesses-v1` dictionary
 
 The next step is `docs/spec/PHASE_1_BACKEND_PROMPT.md`, read together with `STAGED_CONTENT_PLAN.md`.
+
+## Extension packs (2026-12-22)
+
+Four immutable, single-game extension packs complete the bank. Each manifest is `reviewed`, uses `dictionaryVersion: guesses-v1`, and declares zero records for the other four games (their files are `[]`).
+
+| Pack | Game | IDs | Records | Easy/Med/Hard | Balance |
+|---|---|---|---:|---|---|
+| `ext-20261222-1` | Name That Space | nts-0021..nts-0100 | 80 | 24/36/20 | positions a/b/c/d 20 each; 80 images |
+| `ext-20261222-2` | Fact or Fiction | fof-0021..fof-0100 | 80 | 24/36/20 | 40 true / 40 false (50/50 over the game) |
+| `ext-20261222-3` | Event Horizon | et-0021..et-0100 | 80 | 24/36/20 | positions 20 each; 4 calculations (2 Medium, 2 Hard) |
+| `ext-20261222-4` | Starspell | ss-0021..ss-0100 | 80 | 24/36/20 | 80 new unique words, all in frozen guesses-v1 |
+
+Per game after all packs: 100 records, 30/45/25. Event Horizon has 5 calculations in total (et-0007, et-0033, et-0054 Medium; et-0079, et-0100 Hard). `content/content-targets.json` declares the four packs (batches 2–5) and `calculationHardFromBatch: 4`.
+
+**Media:** 80 new WebP files `public/astro/nts-0021-*.webp` … `nts-0100-*.webp`, about 11.7 MB in total, largest 425 KB, 1,200 px or less on the long edge, EXIF stripped. Licenses: 57 NASA media usage guidelines; 23 CC BY 4.0 with partner credit (22 ESA, 1 ESO) shown with the image. Credits, ledger hashes and source URLs are in `content/licenses/media-credits.json` and `content/evidence/asset-ledger.jsonl` (100 entries).
+
+**Dictionary:** unchanged. `guesses-v1` and its lock were not modified; no new dictionary version is needed.
+
+### Importing the extension packs
+
+1. **Deploy the static images first.** The 80 new `public/astro/nts-*.webp` files must be live on the hosted frontend before `ext-20261222-1` is imported, because a new question can be scheduled for the next unassigned day immediately after import.
+2. Import in order, after `initial-v1`:
+   ```
+   npm run content:import -- --pack ext-20261222-1
+   npm run content:import -- --pack ext-20261222-2
+   npm run content:import -- --pack ext-20261222-3
+   npm run content:import -- --pack ext-20261222-4
+   ```
+   Add `--dry-run` first to see what would change. A non-localhost target needs `--remote --confirm`; do this only when you have decided to update the hosted database. Re-importing an identical pack is a no-op (`unchanged`).
+3. No rebuild, migration or progress reset is needed; existing daily assignments are not changed.
+
+### Verification run (2026-12-22)
+
+| Command | Result |
+|---|---|
+| `npm run content:validate -- --pack <ext pack> --game <g> --batch <n>` (16 batches) | PASS, 0 errors, 0 warnings, each checked against all previously passed records in every game |
+| `npm run content:validate -- --pack ext-20261222-1` … `-4` | PASS (all five game files, media, dictionary) |
+| `npm run content:media -- --pack ext-20261222-1 --batch 2..5` | PASS |
+| `npm run content:audit -- --pack ext-20261222-1` … `-4` | each pack READY; full bank 500/500 |
+| `npm run check` (lint, typecheck, `npm test`, initial-v1 validate and media) | PASS; 154 tests |
+| `npm run test:db` | 4/4 pgTAP files, 155 assertions |
+| `npm run test:integration` | 32 tests passed |
+| `npm run check:edge`, `npm run test:edge` | PASS; 4 Deno tests |
+| Isolated import (separate embedded cluster on its own port and data directory, throwaway database) | all five packs `imported` (180 + 4 × 80 = 500 questions); re-import of all five `unchanged`; counts identical; database dropped afterwards |
+
+SHA-256 of the extension pack files (empty `[]` game files are all `37517e5f…b570`):
+
+```
+addf3ed1f227a206e4ba4d9b617bcaa368136e66847ffb727a19f280b6448510  content/packs/ext-20261222-1/manifest.json
+ba72562087304cb6ffffc80c941e9ab2694551e4eaad816c2eca35162ef55733  content/packs/ext-20261222-1/name-that-space.json
+f1cd2faccc0d2e8c7090195466e738cb31b6e7bd326b8a29f309156ba559a31e  content/packs/ext-20261222-2/manifest.json
+7739f9dad830d8bd0c843862582ccb895e81711a507ea2aceb39a5d243af6f42  content/packs/ext-20261222-2/fact-or-fiction.json
+ce7cd127307a129e74b59268e78cb0f5b666c1baa91edf72da5fc6a9936c00c0  content/packs/ext-20261222-3/manifest.json
+e5656c035b3aa67d4ebaaac9569915d8422e43b9678f43dac76dcce9ff9d8d8a  content/packs/ext-20261222-3/space-trivia.json
+531fca2f0b2a275d98ebb26e9bb3911617b429b49e640dc4f2c930b1073c2986  content/packs/ext-20261222-4/manifest.json
+b5fa35852af4493d0beefdd7a3fd712fdcc0ca3b0aa9140c68fe64bce0287867  content/packs/ext-20261222-4/starspell.json
+b9418bc2b83e56e8b3bcc5932aa143ea82d444384e8272a6c6df410aedddc8c1  content/evidence/asset-ledger.jsonl
+27821cc52ed953c4d38b8c3d7c20e1163ac0db0d7289c97414fc723f1bda8a27  content/licenses/media-credits.json
+89e6668bc5e7e05ef3c8c89c1e98d8ec3df1f11998badc52885e795e0ade68e5  content/content-targets.json
+```
+
+The source ledger now has 688 section entries across 284 distinct pages.
 
 ## Contents of `initial-v1`
 
@@ -102,13 +166,8 @@ Every claim is tied to a quoted anchor phrase that the builder verifies against 
 ## Limitations (please read)
 
 - **Fact checking is AI-assisted.** It was a review by Claude Code against the retrieved pages. It is not an independent or expert human review, and no record should be presented as expert-verified.
-- **The full bank is incomplete.** These IDs are not written:
-  - nts-0021..0100 (with their 80 images)
-  - fof-0021..0100
-  - et-0021..0100
-  - ss-0021..0100
-
-  They are to be added later as immutable extension packs, following `STAGED_CONTENT_PLAN.md`.
+- **The full bank is complete** (500 / 500) as of 2026-12-22. The extension packs are not deployed or imported into any hosted database; only the isolated local import test was run.
+- **Cross-game subject overlap is allowed, fact overlap is not.** The same answer can appear in different games (for example Saturn in Cosmic Mystery, Name That Space and Starspell), as in `initial-v1`. Facts were checked across all games and near-duplicates were rewritten. Some new Event Horizon questions touch subjects that Cosmic Mystery also answers (see `CONTENT_AUDIT.md`).
 - **Some images are small.** 8 of the 20 images encode below the 150 KB target size, mostly because they have dark backgrounds. The target is not a gate.
 - **Profanity filtering relies on upstream.** Only SCOWL's own taboo lists were used, so some rare offensive words may remain.
 - **Source availability was not re-checked online.** Source pages were not re-fetched at handoff time; the evidence is the dated cache taken during research.
